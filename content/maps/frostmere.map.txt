@@ -1,0 +1,79 @@
+# name: frostmere
+# title: Frostmere Ridge
+# mood: snow
+# sky: sky_marches
+# par: 900
+
+// MYTHERIAL RETRO — M2 map. See docs/engine-architecture.md section 3.
+
+[zones]
+frost  = wall:wall_snow_rock
+forest = wall:wall_pine
+camp   = wall:wall_palisade
+tent   = wall:wall_wood
+shelter = wall:wall_wood
+
+[legend]
+s = floor:floor_snow ceil:ceil_dark floorH:0 ceilH:256 light:0.93 zone:frost sky
+r = floor:floor_snow_path ceil:ceil_dark floorH:0 ceilH:256 light:0.96 zone:frost sky
+a = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:frost sky
+p = floor:floor_pine ceil:ceil_dark floorH:0 ceilH:256 light:0.86 zone:forest sky
+f = floor:floor_ice ceil:ceil_dark floorH:-8 ceilH:256 light:0.96 zone:frost sky
+c = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:camp sky
+C = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.6 zone:tent
+T = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:100 light:0.54 zone:tent
+H = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.58 zone:shelter
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:100 light:0.55 zone:tent door:door_wood
+
+[things]
+player_start 21 24 angle:270
+spawn_point 18 26 id:from_greyford angle:270
+spawn_point 12 26 id:from_stonebridge angle:270
+spawn_point 42 2 id:from_barrow angle:90
+portal 18 27 to:greyford spawn:from_frostmere
+portal 12 27 to:stonebridge spawn:from_frostmere
+portal 42 1 to:barrow_hollow spawn:from_frostmere
+interact 26 17 id:ambush_tracks
+interact 27 17 id:ambush_cargo
+interact 15 8 id:pinewatch_totem
+brazier 10 9
+brazier 9 10
+barrel 11 11
+barrel 12 7
+chest 5 6
+chest 4 11
+chest 33 23
+barrel 30 23
+bones 25 18
+torch 34 13
+torch 39 18
+
+[map]
+################################################
+#########################################rr#####
+#########################################rr#####
+#########################################rr#####
+####CCCCC#sssssssssssssssssssssssssssssssrrsss##
+####CCCCC#cccccccssssssssssssssssssssssssrrsss##
+####CCCCCDcccccccssssssssssssssssssssssssrrsss##
+####CCCCC#cccccccssssssssssssssssssssssssrrsss##
+##########cccccccssssssssssssssssssssssssrrsss##
+#########ccccccccssssssssssssssssssssssssrrsss##
+###TTTTT#ccccccccssssssssssssssspppppppppppppp##
+###TTTTTDccccccccssssssssssssssspppppppppppppp##
+###TTTTT#ccccccccssssssssssssssspppppppppppppp##
+#########ssssrrrrssssssssssssssspppppppppppppp##
+########sssssrrrrssssssssssssssspppppppppppppp##
+########sssssrrrrsssssssaaaaaasspppppppppppppp##
+########sssssrrrrsssssssaaaaaasspppppppppppppp##
+########sssssrrrrsssssssaaaaaasspppppppppppppp##
+########sssssrrrrsssssssaaaaaasspppppppppppppp##
+########sssssrrrrsssssrraaaaaasspppppppppppppp##
+########sssssrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrsss##
+########sssrrrrrrrrrrrrrrsss###D###ppppppsssss##
+########sfffffffrrrrrrrrrsss#HHHHH#ppppppsssss##
+########sfffffffrrrrrrrrrsss#HHHHH#ppppppsssss##
+########sfffffffrrrrrrrrrsss#HHHHH#ppppppsssss##
+########sfffffffrrrrrrrrrsss#######ppppppsssss##
+########sssrrrssrrrrrrrrrsssssssssssssssssssss##
+###########rrr##rrrrrrrrr#######################

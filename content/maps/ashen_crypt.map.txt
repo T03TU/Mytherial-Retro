@@ -1,0 +1,288 @@
+# name: ashen_crypt
+# title: The Ashen Crypt
+# mood: crypt
+# par: 720
+
+// MYTHERIAL RETRO — M1 dungeon: The Ashen Crypt. See docs/engine-architecture.md section 3.
+// 26 areas. 3 tracked secrets (grotto '1', secret door '?', reliquary '3').
+// Progression: hub -> library (bow, secret switch #1 -> study -> lift #2 -> vault = gold key),
+//             prison (iron key in cell C -> iron door -> armory = axe + armor),
+//             gold door -> gallery -> antechamber -> Warden arena -> exit (opens when Warden dies).
+
+[zones]
+crypt     = wall:wall_crypt
+brick     = wall:wall_brick_grey
+brickmoss = wall:wall_brick_moss
+wood      = wall:wall_wood
+iron      = wall:wall_iron
+banner    = wall:wall_banner
+skull     = wall:wall_skull
+rock      = wall:wall_rock
+
+[legend]
+. = floor:floor_flag ceil:ceil_crypt floorH:0 ceilH:128 light:0.55 zone:crypt
+: = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:120 light:0.5 zone:brick
+, = floor:floor_cobble ceil:ceil_crypt floorH:0 ceilH:128 light:0.58 zone:brick
+~ = floor:water_0 ceil:ceil_rock floorH:-16 ceilH:120 light:0.48 zone:brickmoss anim:water water
+" = floor:floor_moss ceil:ceil_rock floorH:0 ceilH:112 light:0.46 zone:brickmoss
+; = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:120 light:0.46 zone:brick
+' = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.55 zone:wood
+% = floor:floor_wood ceil:ceil_crypt floorH:0 ceilH:112 light:0.5 zone:wood
++ = floor:floor_metal ceil:ceil_crypt floorH:0 ceilH:112 light:0.55 zone:iron flicker
+* = floor:floor_flag ceil:ceil_crypt floorH:0 ceilH:128 light:0.6 zone:banner
+& = floor:floor_flag ceil:ceil_crypt floorH:0 ceilH:128 light:0.62 zone:banner
+_ = floor:floor_blood ceil:ceil_dark floorH:0 ceilH:160 light:0.56 zone:skull
+E = floor:floor_flag ceil:ceil_crypt floorH:0 ceilH:160 light:0.82 zone:banner exit
+L = floor:floor_metal ceil:ceil_dark floorH:48 ceilH:112 light:0.5 zone:iron tag:2
+V = floor:floor_metal ceil:ceil_crypt floorH:48 ceilH:112 light:0.58 zone:banner
+K = floor:floor_metal ceil:ceil_rock floorH:32 ceilH:112 light:0.5 zone:brickmoss tag:3
+T = floor:floor_wood ceil:ceil_rock floorH:32 ceilH:112 light:0.55 zone:brickmoss
+1 = floor:floor_metal ceil:ceil_rock floorH:0 ceilH:120 light:0.55 zone:iron secret
+3 = floor:floor_metal ceil:ceil_crypt floorH:0 ceilH:120 light:0.55 zone:banner secret
+D = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:128 light:0.5 zone:wood door:door_wood
+i = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:120 light:0.5 zone:iron door:door_wood key:iron
+g = floor:floor_flag ceil:ceil_crypt floorH:0 ceilH:128 light:0.6 zone:banner door:door_gold key:gold
+? = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:112 light:0.5 zone:wood door:door_secret manual:no tag:1 secret
+
+[actions]
+1 = open_door
+2 = move_floor -48 75 wait=8
+3 = move_floor -32 65 wait=8
+
+[things]
+player_start 7 37 angle:270
+ghoul 9 25
+ghoul 14 26
+ghoul 8 23.5
+skeleton 16 23.4
+spider 4 14
+spider 7 13 ambush
+spider 8 16
+ghoul 3 19.4
+spider 6 8 ambush
+spider 6 10
+spider 9 8
+spider 8 10 ambush
+cultist 20 8.3
+cultist 12 15.4
+ghoul 12 8.3
+ghoul 20 15.4
+skeleton 16 15.3
+cultist 24 13
+skeleton 28 13.2
+ghoul 24 10.5
+cultist 19 19.3
+ghoul 23 19.2
+ghoul 27 18.3
+cultist 30 18.4
+skeleton 35 15
+skeleton 42 16
+ghoul 42 13.5
+cultist 39 13.4
+cultist 35 18.3
+warden 38 6 angle:270
+ghoul 32 5
+ghoul 42 8
+ghoul 25.5 28.5
+ghoul 36 26.5
+skeleton 30 30
+cultist 34 25.5
+ghoul 31 21.5
+skeleton 36 21.5
+ghoul 29 34.5
+ghoul 34.5 34.5
+skeleton 28.5 37.5
+cultist 35 37.2
+potion_health 9 38.5
+potion_health 6 28.5
+arrows_bundle 17 22.5
+gold_pile 6.5 22.5
+mana_crystal 2 14.5
+mana_crystal 8.5 16.5
+potion_health 4 16
+gold_pile 2 12.5
+gold_pile 7 19.5 amount:25
+potion_health 8.5 19
+mana_crystal 9 20.2
+arrows_bundle 6.5 19
+mana_crystal 5 10.5
+gold_pile 9 11.2
+potion_health 7 5.5
+arrows_bundle 8.5 5.4
+mana_crystal 9 6.5
+gold_pile 7.5 6.4 amount:20
+weapon_bow 16 12
+arrows_bundle 20 8.5
+arrows_bundle 12 15.5
+mana_crystal 12 8.5
+mana_crystal 20 15.5
+potion_health 16 8
+gold_pile 11.5 12.5
+tome_heal 24 11.5
+potion_health 28 10.5
+arrows_bundle 23.5 13.5
+mana_crystal 28 14.2
+gold_pile 27.5 12.5 amount:15
+key_gold 25 4.5
+gold_pile 26.5 4.2 amount:30
+arrows_bundle 24 5.5
+mana_crystal 27 5.5
+potion_health 26 5.2
+mana_crystal 22 18.4
+arrows_bundle 30.5 19.5
+potion_health 17 19.4
+gold_pile 28 18.3
+potion_health 34.5 13.5
+potion_health 42 18.3
+mana_crystal 42.5 13.5
+mana_crystal 34.2 18.5
+arrows_bundle 38 17.5
+arrows_bundle 40.5 17.5
+gold_pile 40 13.5
+potion_health 25.5 30.5
+mana_crystal 24.5 25.5
+arrows_bundle 37 26.5
+gold_pile 27.5 27.5
+potion_health 25.5 21.5
+gold_pile 27 21.5 amount:15
+arrows_bundle 30.5 21.5
+mana_crystal 32 21.5
+key_iron 36 21.5
+potion_health 37 22.3
+armor_chain 39 28.5
+potion_health 38.5 29.5
+mana_crystal 40 29.5
+arrows_bundle 40 27.5
+mana_crystal 38.5 27.5
+gold_pile 39.5 30.2 amount:30
+weapon_axe 31 36
+armor_chain 34 36
+potion_health 29.5 36.2
+arrows_bundle 33.5 37.5
+arrows_bundle 32.5 37.5
+gold_pile 36 33.3
+mana_crystal 27.5 33.5
+torch 4.2 35.2
+torch 11.7 35.2
+barrel 10.6 39.4
+bones 5.3 39.3
+torch 6.2 33.2
+torch 9.7 33.2
+brazier 6.2 23.2
+brazier 17.7 23.2
+torch 5.2 22.2
+torch 18.7 22.2
+torch 5.2 29.7
+torch 18.7 29.7
+barrel 17.6 28.6
+bones 8.5 23.5
+torch 2.2 21.3
+barrel 4.4 20.5
+bones 1.3 16.5
+bones 8.5 12.4
+chest 9 18.4
+torch 6.2 18.2
+bones 5.4 11.4
+torch 5.3 7.3
+bones 9.4 9.5
+torch 7.2 5.2
+chest 9.4 5.4
+torch 11.2 17.2
+torch 21.7 7.3
+torch 11.3 7.3
+torch 21.7 16.6
+torch 11.3 16.6
+brazier 16 10.4
+barrel 20.6 16.4
+torch 23.2 14.6
+brazier 27.6 13.6
+chest 23.3 10.2
+torch 23.3 3.3
+torch 28.6 3.3
+chest 23.4 6.4
+torch 17 18.15
+torch 24 18.15
+torch 31.5 18.15
+bones 21 19.6
+bones 29 19.6
+brazier 35 13
+brazier 41 13
+brazier 35 18.5
+brazier 41 18.5
+torch 33.2 12.2
+torch 43.7 12.2
+chest 43.4 19.3
+brazier 31 4
+brazier 42 4
+brazier 31 9.6
+brazier 42 9.6
+bones 33 8
+bones 41 8.6
+bones 35 3.4
+bones 39 10.3
+torch 37.2 1.2
+brazier 40 1.6
+brazier 37 2.4
+torch 20.2 24.2
+torch 23.7 24.2
+barrel 26 24.4
+bones 33 27
+bones 25.5 22.4
+bones 35.5 22.4
+barrel 32 22.4
+torch 24.2 31.6
+chest 40.4 28.2
+bones 38.3 30.4
+torch 27.2 33.2
+torch 36.7 33.2
+torch 27.2 38.7
+torch 36.7 38.7
+chest 35.4 33.4
+barrel 27.5 38.4
+switch 21 10 e tag:1 tex:switch_off alt:switch_on
+switch 25 14 s tag:2 tex:switch_off alt:switch_on
+switch 5 9 w tag:3 tex:switch_off alt:switch_on
+
+[map]
+##############################################
+#####################################EEEE#####
+#####################################EEEE#####
+#######################VVVVVV#______________##
+#######################VVVVVV#______________##
+#######TTT#############VVVVVV#______________##
+#######TTT#############VVVVVV#______________##
+#####""KK"#'''''''''''###LL###______________##
+#####""KK"#'''''''''''###LL###______________##
+#####"""""#'''''''''''#%%%%%%#______________##
+#####"""""#'''#'''#'''#%%%%%%#______________##
+#####"""""#'''''''''''#%%%%%%#########____####
+#~~~~~~~~~#'''''''''''?%%%%%%####&&&&&&&&&&&##
+#~~~~~~~~~#'''''''''''#%%%%%%####&&&&&&&&&&&##
+#~~~~~~~~~#'''#'''#'''#%%%%%%####&&&&&&&&&&&##
+#~~~~~~~~~#'''''''''''###########&&&&&&&&&&&##
+#~~~~~~~~~#'''''''''''###########&&&&&&&&&&&##
+#~~~~~~~~~#::####################&&&&&&&&&&&##
+#~~~~#1111#::###*****************&&&&&&&&&&&##
+#~~~~#1111#::###*****************&&&&&&&&&&&##
+#~~~~~1111#::###:#############################
+##::########D###g########;;;##;;;##;;;########
+##::#,,,,,,,,,,,,,,######;;;##;;;##;;;########
+##::#,,,,,,,,,,,,,,#######D####D####D#########
+##::#,,,,,,,,,,,,,,#::::;;;;;;;;;;;;;;########
+##::D,,,,,,,,,,,,,,D::::;;;;;;;;;;;;;;########
+##::#,,,,,,,,,,,,,,#::::;;;;;;;;;;;;;;########
+#####,,,,,,,,,,,,,,#####;;;;;;;;;;;;;#333#####
+#####,,,,,,,,,,,,,,#####;;;;;;;;;;;;;;333#####
+#####,,,,,,,,,,,,,,#####;;;;;;;;;;;;;;333#####
+#######D################;;;;;;;;;;;;;#333#####
+######::::##############;;;;;;;;;;;;;;########
+######::::#####################i##############
+######::::#################++++++++++#########
+######::::#################++++++++++#########
+####........###############++++++++++#########
+####........###############++++++++++#########
+####........###############++++++++++#########
+####........###############++++++++++#########
+####........##################################
+####........##################################
+##############################################

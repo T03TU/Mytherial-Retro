@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MYTHERIAL — Greyford Marches</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23120e1c'/%3E%3Cpath d='M3 12V4l5 5 5-5v8' fill='none' stroke='%23e8c24a' stroke-width='2'/%3E%3C/svg%3E" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #000;
+        overflow: hidden;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #screen {
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+        background: #000;
+        width: min(100vw, 160vh);
+        height: auto;
+        aspect-ratio: 16 / 10;
+        max-height: 100vh;
+        cursor: default;
+        outline: none;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #b8b0a0;
+        font: 14px monospace;
+        letter-spacing: 2px;
+        background: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="screen" width="320" height="200" tabindex="0"></canvas>
+    <div id="boot">LOADING MYTHERIAL...</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

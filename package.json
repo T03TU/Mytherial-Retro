@@ -1,0 +1,22 @@
+{
+  "name": "mytherial-retro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mytherial Retro - a DOOM-inspired retro fantasy open-world RPG built on a custom from-scratch engine.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/*.test.ts\"",
+    "art:contact": "node tools/art/contact-sheet.ts",
+    "audio:check": "node tools/audio/check-audio.ts",
+    "assets:check": "node tools/check-assets.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "maps": [
+    {
+      "id": "greyford",
+      "name": "Greyford",
+      "region": "Greyford Marches",
+      "outdoor": true,
+      "wx": 30,
+      "wy": 46,
+      "links": ["stonebridge", "frostmere"],
+      "desc": "A walled border town of wet stone, market noise and careful politics. The garrison holds the north road; the clan envoy drinks at the Gilded Hart."
+    },
+    {
+      "id": "stonebridge",
+      "name": "Stonebridge Hamlet",
+      "region": "Greyford Marches",
+      "outdoor": true,
+      "wx": 48,
+      "wy": 68,
+      "links": ["greyford", "frostmere", "mire"],
+      "desc": "A mill, a stone bridge and fields that feed Greyford. The convoy's loss is felt here first: empty carts and anxious harvesters."
+    },
+    {
+      "id": "frostmere",
+      "name": "Frostmere Ridge",
+      "region": "Frostmere Ridge",
+      "outdoor": true,
+      "wx": 72,
+      "wy": 18,
+      "links": ["greyford", "stonebridge", "barrow_hollow"],
+      "desc": "Pine, snow and old stone. The Pinewatch camp crouches under the ridge while the burned convoy lies below, its tracks pointing the wrong way."
+    },
+    {
+      "id": "barrow_hollow",
+      "name": "Old Barrow & Hollow Hermitage",
+      "region": "Old Barrow",
+      "outdoor": true,
+      "wx": 88,
+      "wy": 40,
+      "links": ["frostmere"],
+      "desc": "A hill of standing stones and a sealed barrow older than the border. Odrin Vale keeps his hermitage here and listens to the dead."
+    },
+    {
+      "id": "mire",
+      "name": "The Mire",
+      "region": "Mire Lowlands",
+      "outdoor": true,
+      "wx": 44,
+      "wy": 90,
+      "links": ["stonebridge"],
+      "desc": "Reeds, stinking water and stilt paths that only locals trust. The Mire Hollow Band hides in the caves, and Red Cass knows every way in."
+    }
+  ],
+  "startMap": "greyford",
+  "startSpawn": "arrival"
+}

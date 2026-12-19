@@ -1,0 +1,74 @@
+# name: barrow_hollow
+# title: Old Barrow & Hollow Hermitage
+# mood: day
+# sky: sky_marches
+# par: 900
+
+// MYTHERIAL RETRO — M2 map. See docs/engine-architecture.md section 3.
+
+[zones]
+moor = wall:wall_hedge
+garden = wall:wall_hedge
+barrow_out = wall:wall_barrow
+barrow = wall:wall_barrow
+hermitage = wall:wall_plaster
+study = wall:wall_wood
+
+[legend]
+g = floor:floor_grass ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:moor sky
+z = floor:floor_grass ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:garden sky
+r = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.93 zone:moor sky
+b = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:barrow_out sky
+B = floor:floor_barrow ceil:ceil_rock floorH:0 ceilH:128 light:0.5 zone:barrow
+m = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.62 zone:hermitage
+u = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:108 light:0.58 zone:study
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.55 zone:hermitage door:door_wood
+
+[things]
+player_start 6 25 angle:270
+spawn_point 6 25 id:from_frostmere angle:270
+portal 6 27 to:frostmere spawn:from_barrow
+interact 22 8 id:barrow_tablet
+interact 22 14 id:barrow_seal
+chest 20 8
+chest 21 11
+chest 37 24
+chest 34 19
+barrel 33 18
+torch 13 18
+torch 14 18
+torch 21 14
+torch 23 14
+torch 32 19
+brazier 30 20
+bones 23 10
+
+[map]
+############################################
+############################################
+############################################
+############################################
+###ggggggggggggggggggggggggggggggggggggggg##
+###ggggggggggggggggggggggggggggggggggggggg##
+###ggggggggggggggg#########ggggggggggggggg##
+###ggggggggggggggg#BBBBBBB#ggggggggggggggg##
+###ggggggggggggggg#BBBBBBB#ggggggggggggggg##
+###ggggggggggggggg#BBBBBBB#ggggggggggggggg##
+###ggggggggggggggg#BBBBBBB#ggggggggggggggg##
+###ggggggggggggggg#BBBBBBB#ggggggggggggggg##
+###ggggggggggggggg####D####ggggggggggggggg##
+###gggggggggggggggggbbbbbggggggggggggggggg##
+###gggggggggggggggggbbbbbggggggggggggggggg##
+###gggggggggggggggggbbbbbggggggggggggggggg##
+###gggggggggggggggggbbbbbgggggg######ggggg##
+###gggggggggrrrrrrrrrrrrrrrrrrr#mmmm#ggggg##
+###gggggggggrrrrrrrrrrrrrrrrrrr#mmmm#ggggg##
+###gggggggggrrrgggggggggrrrrrrr#mmmm#ggggg##
+###gggggggggrrrgggggggggrrrrrrrDmmmm#ggggg##
+###ggrrrrrrrrrrgggggggggggggggz#########gg##
+###ggrrrrrrrrrrgggggggggggggggzzg#uuuuu#gg##
+###ggrrrggggggggggggggggggggggzzg#uuuuuDgg##
+###ggrrrggggggggggggggggggggggggg#uuuuu#gg##
+###ggrrrggggggggggggggggggggggggg#######gg##
+###ggrrrgggggggggggggggggggggggggggggggggg##
+#####rrr####################################

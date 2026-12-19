@@ -1,0 +1,76 @@
+# name: stonebridge
+# title: Stonebridge Hamlet
+# mood: day
+# sky: sky_marches
+# par: 780
+
+// MYTHERIAL RETRO — M2 map. See docs/engine-architecture.md section 3.
+
+[zones]
+field = wall:wall_hedge
+green = wall:wall_brick_grey
+river = wall:wall_rock
+store = wall:wall_wood
+hut   = wall:wall_plaster
+mill  = wall:wall_brick_grey
+
+[legend]
+g = floor:floor_grass ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:field sky
+r = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.95 zone:field sky
+, = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.95 zone:green sky
+w = floor:water_0 ceil:ceil_dark floorH:-16 ceilH:256 light:0.88 zone:river anim:water water sky
+o = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.56 zone:store
+e = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.6 zone:hut
+m = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:128 light:0.64 zone:mill
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.55 zone:green door:door_wood
+
+[things]
+player_start 21 2 angle:90
+spawn_point 21 2 id:from_frostmere angle:90
+spawn_point 3 14 id:from_greyford angle:0
+spawn_point 30 22 id:from_mire angle:180
+portal 21 1 to:frostmere spawn:from_stonebridge
+portal 1 14 to:greyford spawn:from_stonebridge
+portal 31 23 to:mire spawn:from_stonebridge
+interact 17 11 id:stonebridge_well
+brazier 14 9
+brazier 19 12
+barrel 28 10
+barrel 24 11
+barrel 20 10
+chest 27 4
+chest 12 8
+barrel 10 4
+barrel 30 9
+chest 34 6
+barrel 33 12
+torch 16 14
+bones 32 17
+
+[map]
+########################################
+#####################r##################
+##gggggggggggggggggggrggggggggggggggggg#
+##ggggg#######gggggggr#######gggggggggg#
+##ggggg#eeeee#gggggggr#ooooo########ggg#
+##ggggg#eeeee#gggggggr#ooooo##mmmmm#ggg#
+##ggggg#eeeee#gggggggrDooooo##mmmmm#ggg#
+##ggggg#eeeee#gggggggr#ooooo##mmmmm#ggg#
+##ggggg#eeeee#gggggggr#ooooo##mmmmm#ggg#
+##ggggg###D###,,,,,,,,########mmmmm#ggg#
+#wwwwwwwwgggg,,,,,,,,,,,,,,,,####D##ggg#
+#wwwwwwwwgggg,,,,,,,,,,,,,,,,,,,,,,gggg#
+#wwwwwwwwgggg,,,,,,,,,,,,,,,,,,,,,,gggg#
+#wwwwwwwwgggggggrrrggggggggggrrrggggggg#
+#rrrrrrrrrrrrrrrrrrrrggggggggrrrggggggg#
+#wwwwwwwwgggggggrrrggggggggggrrrggggggg#
+#wwwwwwwwgggggggrrrggggggggggrrrggggggg#
+#wwwwwwwwgggggggggrrgggggggggrrrggggggg#
+#wwwwwwwwgggggggggrrgggggggggrrrggggggg#
+##ggggggggggggggggrrgggggggggrrrggggggg#
+##ggggggggggggggggrrgggggggggrrrggggggg#
+##ggggggggggggrrrrrrrrrrrrrrgrrrggggggg#
+##gggggggggggggggggggggggggggrrrggggggg#
+##gggggggggggggggggggggggggggrrrggggggg#
+##gggggggggggggggggggggggggggrrrggggggg#
+########################################

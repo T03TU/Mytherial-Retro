@@ -1,0 +1,75 @@
+# name: mire
+# title: The Mire
+# mood: fog
+# sky: sky_marches
+# par: 960
+
+// MYTHERIAL RETRO — M2 map. See docs/engine-architecture.md section 3.
+
+[zones]
+marsh = wall:wall_reeds
+stilt = wall:wall_wood
+shrine_old = wall:wall_barrow
+cave = wall:wall_rock
+
+[legend]
+m = floor:floor_marsh ceil:ceil_dark floorH:0 ceilH:256 light:0.82 zone:marsh sky
+d = floor:floor_reed ceil:ceil_dark floorH:0 ceilH:256 light:0.88 zone:marsh sky
+r = floor:floor_wood ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:stilt sky
+w = floor:water_0 ceil:ceil_dark floorH:-16 ceilH:256 light:0.78 zone:marsh anim:water water sky
+S = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:shrine_old sky
+c = floor:floor_cave ceil:ceil_rock floorH:0 ceilH:112 light:0.44 zone:cave
+C = floor:floor_cave ceil:ceil_rock floorH:0 ceilH:104 light:0.36 zone:cave flicker
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.5 zone:stilt door:door_wood
+
+[things]
+player_start 4 15 angle:0
+spawn_point 4 15 id:from_stonebridge angle:0
+portal 2 15 to:stonebridge spawn:from_mire
+interact 5 15 id:mire_paths
+interact 15 21 id:mire_shrine
+interact 42 4 id:mire_cache_ore
+interact 44 5 id:mire_cache_gold
+brazier 28 13
+brazier 30 13
+barrel 26 14
+barrel 30 14
+chest 41 8
+barrel 42 9
+chest 45 4
+barrel 44 6
+torch 37 10
+torch 39 7
+torch 43 10
+bones 43 10
+torch 14 20
+
+[map]
+################################################
+################################################
+################################################
+##########################################CCCC##
+##mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm#######CCCC##
+##mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm####CCCCCCC##
+##mmmmmmmmmmmmmwwwwmmmmmmmmmmmmmmmm####CCCCCCC##
+##mmmmmmddddddmwwwwmwwwwwwwwmmmmmmm####CCCCC####
+##mmmmmmddddddmwwwwmwwwwwwwwmmmmmmm####CCCCC####
+##mmmmmmddddddmmmmmmwwwwwwwwmmmmmmm####CCCCC####
+##mmmmmmddddddmmmmmmwwwwwwwwmmmmmmmmcccCCCCC####
+##mmmmmmmrrrrmmmmmmmmmmmmmmmmmmrrrrmcccCCCCC####
+##mmmmmmmrrrrmmmmmmmmmmmmddddddrmmmmccc#########
+##mmmmmmmrrrrmmmmmmmmmmmmddddddrmmm#############
+##mmmmmmmrrrrmmmmmmmmmmmmddddddrmmmmmmmmmmmmmm##
+##rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrmmmmwwwwwmmmmm##
+##rrrmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmwwwwwmmmmm##
+##mmmmmmmmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwmmmmm##
+##mmmwwwwmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmmwwwwmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmmwwwwmmmmSSSSSmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmmwwwwmmmmSSSSSmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmmmmmmmmmmSSSSSrrrrrmmmmmmmmwwwwmwwwwwwwwww##
+##mmmmmmmmmmmSSSSSddddddddmmmmmwwwwmwwwwwmmmmm##
+##mmmmmmmmmmmmmmmmddddddddmmmmmwwwwmwwwwwmmmmm##
+##mmmmmmmmmmmmmmmmddddddddmmmmmwwwwmmmmmmmmmmm##
+##mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm##
+################################################

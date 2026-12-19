@@ -1,0 +1,104 @@
+# name: greyford
+# title: Greyford
+# mood: day
+# sky: sky_marches
+# par: 900
+
+// MYTHERIAL RETRO — M2 map. See docs/engine-architecture.md section 3.
+
+[zones]
+town_stone = wall:wall_brick_grey
+town_green = wall:wall_hedge
+river  = wall:wall_rock
+inn    = wall:wall_plaster
+smithy = wall:wall_brick_grey
+house  = wall:wall_plaster
+garrison = wall:wall_brick_grey
+depot  = wall:wall_wood
+shrine = wall:wall_banner
+shack  = wall:wall_wood
+stable = wall:wall_wood
+
+[legend]
+. = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:town_stone sky
+, = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:256 light:0.96 zone:town_stone sky
+g = floor:floor_grass ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:town_green sky
+p = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.94 zone:town_green sky
+w = floor:water_0 ceil:ceil_dark floorH:-16 ceilH:256 light:0.85 zone:river anim:water water sky
+t = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.64 zone:inn
+b = floor:floor_cobble ceil:ceil_wood floorH:0 ceilH:112 light:0.66 zone:smithy
+h = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.6 zone:house
+y = floor:floor_flag ceil:ceil_wood floorH:0 ceilH:128 light:0.66 zone:garrison
+d = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.58 zone:depot
+s = floor:floor_flag ceil:ceil_wood floorH:0 ceilH:128 light:0.6 zone:shrine flicker
+k = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.56 zone:shack
+S = floor:floor_dirt ceil:ceil_wood floorH:0 ceilH:112 light:0.6 zone:stable
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.55 zone:town_stone door:door_wood
+
+[things]
+player_start 24 18 angle:270
+spawn_point 24 18 id:arrival angle:270
+spawn_point 24 2 id:from_frostmere angle:90
+spawn_point 12 25 id:from_stonebridge angle:270
+portal 24 1 to:frostmere spawn:from_greyford
+portal 12 27 to:stonebridge spawn:from_greyford
+interact 25 8 id:notice_board
+interact 22 16 id:wanted_posters
+interact 31 22 id:supply_ledger
+interact 39 21 id:garrison_orders
+interact 4 18 id:dock_ledger
+interact 4 20 id:dock_crates
+torch 23 2
+torch 25 2
+brazier 20 8
+brazier 28 8
+brazier 20 16
+brazier 28 16
+brazier 15 12
+brazier 36 12
+barrel 29 22
+barrel 32 24
+chest 28 24
+barrel 8 5
+barrel 11 9
+chest 42 25
+barrel 43 25
+torch 12 21
+torch 12 25
+barrel 7 18
+chest 4 20
+barrel 31 4
+torch 36 23
+torch 38 22
+
+[map]
+################################################
+######################.....#####################
+######################.....###................##
+######################.....###....########....##
+######################.....####...#bbbbbb#....##
+######ttttttt#....####.....####...#bbbbbb#....##
+######ttttttt#....####.....####...Dbbbbbb#....##
+######tttttttD.............####...#bbbbb##D#####
+ww####ttttttt#....#,,,,,,,,,,,#...#bbbbb#hhhh###
+ww####ttttttt#....#,,,,,,,,,,,#...#######hhhh###
+wwg###########....#,,,,,,,,,,,#...g######hhhh###
+wwg#######.............................#########
+ww...#####.............................#########
+ww...#SSS#.............................#########
+ww...#SSSD.............................#########
+ww...#SSS##........,,,,,,,,,...###gggggggggggg##
+ww....................,,,,,,...###gggggggggggg##
+ww#####...#...gggggggg.....#...###gggggggggggg##
+ww#kkkD...#...gggggggg.....g...###gggggggggggg##
+ww#kkk#...#...gggggggg.....g...###gggggggggggg##
+ww#kkk######..gggggggg.....###D###########gggg##
+ww#####ssss#..gggggggg.....#ddddd#yyyyyyy#....##
+wwggg#sssss#..gggggggg.....#ddddd#yyyyyyy#....##
+wwggg#sssssD..gggggggg.....#ddddd#yyyyyyyD....##
+wwggg#sssss#..gggggggg.....#ddddd#yyyyyyy#....##
+wwggg#sssss#..gggggggg.....#ddddd#yyyyyyy#....##
+##ggg#######..gggggggg.....###############....##
+###########...................................##
+###########...##################################
+################################################

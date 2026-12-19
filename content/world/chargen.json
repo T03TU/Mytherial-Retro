@@ -1,0 +1,183 @@
+{
+  "appearance": {
+    "genders": [
+      { "id": "woman", "name": "Woman" },
+      { "id": "man", "name": "Man" },
+      { "id": "unbound", "name": "Unbound" }
+    ],
+    "faces": [
+      { "id": "weathered", "name": "Weathered" },
+      { "id": "young", "name": "Young" },
+      { "id": "sharp", "name": "Sharp" },
+      { "id": "round", "name": "Round" }
+    ],
+    "hairs": [
+      { "id": "cropped", "name": "Cropped" },
+      { "id": "braided", "name": "Braided" },
+      { "id": "shorn", "name": "Shorn" },
+      { "id": "long", "name": "Long" },
+      { "id": "topknot", "name": "Topknot" }
+    ],
+    "skins": [
+      { "id": "pale", "name": "Pale" },
+      { "id": "russet", "name": "Russet" },
+      { "id": "olive", "name": "Olive" },
+      { "id": "deep", "name": "Deep" },
+      { "id": "ashen", "name": "Ashen" }
+    ],
+    "builds": [
+      { "id": "lithe", "name": "Lithe" },
+      { "id": "sturdy", "name": "Sturdy" },
+      { "id": "tall", "name": "Tall" },
+      { "id": "wiry", "name": "Wiry" }
+    ]
+  },
+  "origins": [
+    {
+      "id": "west",
+      "culture": "CULT_WESTERN_KINGDOM",
+      "name": "Western Kingdom",
+      "desc": "You grew up under the King's peace: stone walls, toll roads, and the garrison's law. The border is a far-off rumour until now.",
+      "intro": "The road north is cold and the King's writ is thin out here. Greyford's gate looms through the rain, and somewhere beyond it a convoy burns.",
+      "factionDeltas": [
+        { "faction": "FAC_GREYFORD_GARRISON", "delta": 8 },
+        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 5 },
+        { "faction": "FAC_PINEWATCH_CLAN", "delta": -4 }
+      ]
+    },
+    {
+      "id": "north",
+      "culture": "CULT_NORTHERN_CLANS",
+      "name": "Northern Clans",
+      "desc": "You grew up between pine and snow, where a promise is worth more than a coin and a blood feud can outlive a chief. The King's roads are strange ground.",
+      "intro": "South of the pines the air turns thick and the stone walls close in. Greyford smells of smoke, wet wool and old grievances. The clan envoy is waiting.",
+      "factionDeltas": [
+        { "faction": "FAC_PINEWATCH_CLAN", "delta": 10 },
+        { "faction": "FAC_GREYFORD_GARRISON", "delta": -5 },
+        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 3 }
+      ]
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "commoner",
+      "origin": "west",
+      "name": "Commoner",
+      "desc": "A woodcutter and field-hand with a strong back, a plain axe, and no patience for lords. You know how villages talk when they are afraid.",
+      "kitText": "Woodcutter's axe, hunting bow, patched clothes, bread, 22 gold",
+      "items": ["simple_clothes", "woodcutter_axe", "bread"],
+      "gold": 22,
+      "unlockWeapons": ["axe", "bow"],
+      "arrows": 12,
+      "armor": 0,
+      "skills": ["SKILL_TWO_HANDED_AXES", "SKILL_SPEECH_TRADE"],
+      "relationships": [{ "npc": "mira", "delta": 6 }],
+      "factionDeltas": [
+        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 10 },
+        { "faction": "FAC_PINEWATCH_CLAN", "delta": 3 }
+      ],
+      "lead": "Oswin Reed at Stonebridge Mill needs help after the convoy attack disrupted supplies.",
+      "leadHint": "Ask for Oswin at the mill in Stonebridge Hamlet, south of Greyford."
+    },
+    {
+      "id": "merchant",
+      "origin": "west",
+      "name": "Travelling Merchant",
+      "desc": "You have bargained in six ports and been cheated in seven. A missing manifest smells like profit, or a knife in the dark.",
+      "kitText": "Travel cloak, dagger, merchant's ledger, trade bundle, 55 gold",
+      "items": ["travel_cloak", "dagger", "merchant_ledger", "trade_goods_bundle"],
+      "gold": 55,
+      "unlockWeapons": ["sword", "bow"],
+      "arrows": 10,
+      "armor": 0,
+      "skills": ["SKILL_SPEECH_TRADE", "SKILL_SNEAK_INFILTRATION"],
+      "relationships": [{ "npc": "bram", "delta": 12 }],
+      "factionDeltas": [
+        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 8 },
+        { "faction": "FAC_GREYFORD_GARRISON", "delta": 3 }
+      ],
+      "lead": "A missing cargo manifest suggests the ambush was not a simple raid.",
+      "leadHint": "Bram Hollow at the Greyford smithy trades in more than iron."
+    },
+    {
+      "id": "soldier",
+      "origin": "west",
+      "name": "Former Soldier",
+      "desc": "You served the King until the orders stopped making sense. You still know a formed line from a rout, and a lie from a bad report.",
+      "kitText": "Worn gambeson, arming sword, round shield, old insignia, 35 gold",
+      "items": ["worn_gambeson", "arming_sword", "small_round_shield", "old_insignia"],
+      "gold": 35,
+      "unlockWeapons": ["sword", "bow"],
+      "arrows": 12,
+      "armor": 2,
+      "skills": ["SKILL_SWORD_SHIELD", "SKILL_SURVIVAL_TRACKING"],
+      "relationships": [{ "npc": "elric", "delta": 20 }],
+      "factionDeltas": [
+        { "faction": "FAC_GREYFORD_GARRISON", "delta": 12 },
+        { "faction": "FAC_PINEWATCH_CLAN", "delta": -3 }
+      ],
+      "lead": "Captain Elric asks you to inspect the ambush site before panic spreads.",
+      "leadHint": "Report to Captain Elric Vane at the Greyford market or garrison hall."
+    },
+    {
+      "id": "hunter",
+      "origin": "north",
+      "name": "Hunter",
+      "desc": "You read snow, mud and fear the way priests read books. The tracks near Frostmere are wrong, and wrong tracks mean a lie.",
+      "kitText": "Fur cloak, hunting bow, skinning knife, snares, 28 gold",
+      "items": ["fur_cloak", "hunting_bow", "skinning_knife", "snare_traps"],
+      "gold": 28,
+      "unlockWeapons": ["bow", "axe"],
+      "arrows": 30,
+      "armor": 0,
+      "skills": ["SKILL_ARCHERY", "SKILL_SURVIVAL_TRACKING"],
+      "relationships": [{ "npc": "ylva", "delta": 12 }],
+      "factionDeltas": [
+        { "faction": "FAC_PINEWATCH_CLAN", "delta": 12 },
+        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 2 }
+      ],
+      "lead": "Tracks near Frostmere Ridge do not match a clan raiding party.",
+      "leadHint": "Find Ylva Storm-Eye on the ridge or at the Pinewatch camp."
+    },
+    {
+      "id": "sailor",
+      "origin": "north",
+      "name": "Sailor",
+      "desc": "River and sea taught you rope, currents and when a man is lying about cargo. Jorin Pike owes you a favour, or you owe him one.",
+      "kitText": "Seafarer's garb, hand axe, rope, river charm, 30 gold",
+      "items": ["seafarers_garb", "hand_axe", "rope", "river_charm"],
+      "gold": 30,
+      "unlockWeapons": ["axe", "bow"],
+      "arrows": 10,
+      "armor": 0,
+      "skills": ["SKILL_TWO_HANDED_AXES", "SKILL_SNEAK_INFILTRATION"],
+      "relationships": [{ "npc": "jorin", "delta": 15 }],
+      "factionDeltas": [
+        { "faction": "FAC_PINEWATCH_CLAN", "delta": 5 },
+        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 5 }
+      ],
+      "lead": "Jorin Pike hints the stolen goods moved by river, not by clan trail.",
+      "leadHint": "Jorin works the Greyford river dock by day; at night he sleeps in the dock shack."
+    },
+    {
+      "id": "retainer",
+      "origin": "north",
+      "name": "Clan Retainer",
+      "desc": "You carried a shield for a Pinewatch chief. Now Envoy Hrold needs a neutral witness with a strong arm before the border drinks blood.",
+      "kitText": "Clan tunic, round shield, bearded axe, clan token, 40 gold",
+      "items": ["clan_tunic", "round_shield", "bearded_axe", "clan_token"],
+      "gold": 40,
+      "unlockWeapons": ["axe", "sword", "bow"],
+      "arrows": 12,
+      "armor": 1,
+      "skills": ["SKILL_SWORD_SHIELD", "SKILL_SPEECH_TRADE"],
+      "relationships": [{ "npc": "hrold", "delta": 20 }],
+      "factionDeltas": [
+        { "faction": "FAC_PINEWATCH_CLAN", "delta": 16 },
+        { "faction": "FAC_GREYFORD_GARRISON", "delta": -4 }
+      ],
+      "lead": "Envoy Hrold Fenrick needs a neutral witness to prevent a blood feud.",
+      "leadHint": "Hrold takes the evening air at the Gilded Hart when he is not at the Pinewatch camp."
+    }
+  ]
+}

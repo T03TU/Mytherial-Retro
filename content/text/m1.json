@@ -1,0 +1,58 @@
+{
+  "title": "MYTHERIAL",
+  "subtitle": "THE ASHEN CRYPT",
+  "levelName": "The Ashen Crypt",
+  "intro": [
+    "The Greyford Marches sleep uneasily beneath a low autumn sky. Here the Western Kingdom's writ frays at the edges, and old roads end at barrows no living hand has tended for an age. You come on foot, a wanderer with purpose in your boots and no banner but your own.",
+    "Beneath these hills lies the Ashen Crypt, raised long before Greyford had a name. Its builders meant it as a prison, not a tomb. Deep in its vaults they bound the Ashen Warden: a thing of charred armour, old fire, and a grudge that outlived its own heart.",
+    "Now the iron doors stand open and ash drifts down the stair like snow. Ghouls prowl the cisterns, skeletons keep their rusted watch, and hooded cultists whisper to the coals. They are digging something out from under the hill, and the March folk have begun to dream of fire.",
+    "Take up iron and ember, wanderer. Cut your way through the dark, break the Warden's vigil, and carry what you find back to Greyford. The road beyond the barrow is long, and it begins here, with one cold crown and one torch against the night."
+  ],
+  "victory": [
+    "The Ashen Warden falls. His greatsword slips from charred fingers, the fire in his breast cracks and dims, and the vaults let out a long, cold sigh. For the first time since the Ashfall, nothing burns beneath the hill.",
+    "On the black throne lies the Ashen Crown, and it is cold. No ember glows in its iron band. Take it, bury it, or carry it to the scholars of the Mountain Academy in the far north. Only never wear it.",
+    "Above the barrow, the road runs down through the Marches to Greyford town, where a tax convoy has been ambushed and an old truce is fraying. The garrison blames the clans. The clans blame the garrison. Someone there will want to know what you carry. Rest first, wanderer. The road is long."
+  ],
+  "defeat": [
+    "The dark closes over you. The Ashen Crypt keeps another wanderer.",
+    "Your torch gutters out beneath the hill. Rise, and face the dark again."
+  ],
+  "intermission": "The Warden's fire is out. Count what you carried from the dark.",
+  "weaponDescriptions": {
+    "sword": "An honest iron blade: quick in the hand, steady in the guard, and deadly at arm's length.",
+    "axe": "A bearded war axe that bites through bone and shield alike, though it is slow to come back to guard.",
+    "bow": "A tall hunting bow that strikes from afar, so long as your quiver holds arrows.",
+    "ember": "A bolt of kindled Veil-fire that bursts on impact and spends your mana in the casting.",
+    "heal": "A pulse of golden light that knits flesh and closes wounds, drawn through the Veil at the cost of mana."
+  },
+  "enemyNames": {
+    "ghoul": "Ghoul",
+    "skeleton": "Skeleton Warrior",
+    "spider": "Crypt Spider",
+    "cultist": "Ash Cultist",
+    "warden": "The Ashen Warden"
+  },
+  "enemyLore": {
+    "ghoul": "Barrow-starved dead that hunt by sound and hunger, fast as they are frail.",
+    "skeleton": "The Warden's old honour guard, still keeping a watch no living captain remembers.",
+    "spider": "Pale, eight-legged things drawn by the warmth of the old fire; they nest where the cistern water runs.",
+    "cultist": "Hooded Kindled pilgrims who whisper to dead flame and hurl dark bolts at intruders.",
+    "warden": "The oath-bound champion of the Ashen King: charred iron and ember, sworn to stand vigil until the crown goes cold."
+  },
+  "tipStrings": [
+    "Hold Shift to run. Standing still is how wanderers die young.",
+    "F5 quick-saves and F9 quick-loads. Use them before a locked door.",
+    "Walls that look too clean may hide secret doors. Search for a switch.",
+    "Cultists chant before they cast. An arrow ends the sermon early.",
+    "The Bearded Axe is slow but brutal: strike, then step back.",
+    "Ember Bolt bursts on impact. Aim for the middle of a pack.",
+    "Save a little mana for Healing Light. It is cheaper than a coffin.",
+    "The Warden is bound, not dead. When he raises his blade, move."
+  ],
+  "secretMessages": [
+    "Secret found: a hidden alcove, untouched since the crypt was sealed.",
+    "Secret found: a mason's stash, walled up and forgotten.",
+    "Secret found: a way the Warden's builders meant no one to take.",
+    "Secret found: old stone remembers what living minds forget."
+  ]
+}
