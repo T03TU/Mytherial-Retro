@@ -218,6 +218,7 @@ export interface PoliticsOutcomeApplied {
   unrestDelta: number;
   tensionDelta: number;
   priceShockDelta: number;
+  priceShockConsequence?: number;
   faction?: FactionId;
   factionDelta: number;
   flag?: string;
@@ -401,6 +402,10 @@ export function performPoliticsAction(
   if (def.skill) practiceSkill(char.skills, def.skill, success ? 22 : 10);
 
   const events: SimEvent[] = [{ type: "message", text }];
+  // Compute consequence based on action ID (no dependency on action definition type).
+  let priceShockConsequence = 0;
+  if (actionId === "garrison_relief") priceShockConsequence = -0.1;
+  if (actionId === "scout_frontier") priceShockConsequence = -0.05;
   const applied: PoliticsOutcomeApplied = {
     realm: realmDef.id,
     success,
@@ -408,6 +413,7 @@ export function performPoliticsAction(
     unrestDelta: out.unrest ?? 0,
     tensionDelta: out.tension ?? 0,
     priceShockDelta: out.priceShock ?? 0,
+    priceShockConsequence,
     faction: realmDef.faction,
     factionDelta: out.factionDelta ?? 0,
     flag: out.flag,

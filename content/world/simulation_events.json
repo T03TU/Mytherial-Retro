@@ -1,0 +1,112 @@
+{
+  "events": [
+    {
+      "id": "politics_garrison_relief",
+      "type": "politics_consequence",
+      "trigger": "garrison_relief_action",
+      "description": "Realm relief action reduces price shock and spawns supply ledger.",
+      "effects": {
+        "priceShockDelta": -0.1,
+        "durationMinutes": 240,
+        "spawns": [
+          {
+            "id": "supply_ledger",
+            "kind": "interact",
+            "category": "evidence",
+            "maps": ["tsukimori_castle", "greyford", "crownspine_pass"],
+            "placement": "random_walkable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "politics_scout_frontier",
+      "type": "politics_consequence",
+      "trigger": "scout_frontier_action",
+      "description": "Frontier scouting reveals hidden areas and reduces deep-water severity.",
+      "effects": {
+        "priceShockDelta": -0.05,
+        "durationMinutes": 360,
+        "territoryChanges": [
+          {
+            "kind": "deep_water_gating",
+            "reduction": 0.2,
+            "realm": "lanyu_tsukimori",
+            "description": "Deep water sectors become marginally safer for travel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "underworld_docklift",
+      "type": "underworld_consequence",
+      "trigger": "docklift_job_completed",
+      "description": "Docklift job increases Greyford dock fees and spawns extra patrol.",
+      "effects": {
+        "priceShockDelta": 0.05,
+        "durationMinutes": 240,
+        "heatDelta": {
+          "greyford": 2
+        },
+        "spawns": [
+          {
+            "id": "patrol_rat1",
+            "kind": "npc",
+            "maps": ["greyford"],
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "underworld_smuggle_iron",
+      "type": "underworld_consequence",
+      "trigger": "smuggle_iron_job_completed",
+      "description": "Smuggle iron increases bandit patrols on Crownspine roads.",
+      "effects": {
+        "priceShockDelta": 0.08,
+        "durationMinutes": 300,
+        "heatDelta": {
+          "crownspine_pass": 3
+        },
+        "spawns": [
+          {
+            "id": "bandit_raider1",
+            "kind": "enemy",
+            "maps": ["crownspine_pass"],
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "underworld_sell_rumour",
+      "type": "underworld_consequence",
+      "trigger": "sell_rumour_job_completed",
+      "description": "Sell rumour increases heat in target region; may trigger arrest if excessive.",
+      "effects": {
+        "priceShockDelta": 0.03,
+        "durationMinutes": 120,
+        "heatDelta": {
+          "target": "random"
+        },
+        "arrestChance": 0.15,
+        "arrestEffect": {
+          "bountyDelta": -1,
+          "message": "Rumour: your old bounty has been forgotten."
+        }
+      }
+    },
+    {
+      "id": "gang_territory_feud",
+      "type": "world_state_change",
+      "trigger": "heat_decay_tick",
+      "description": "When heat decays, patrol patterns reset; when heat spikes, patrols increase.",
+      "effects": {
+        "patrolAdjustment": "reset_on_decay",
+        "increaseOnSpike": true,
+        "realmsAffected": ["greyford", "crownspine_pass", "lanyu_tsukimori"]
+      }
+    }
+  ]
+}

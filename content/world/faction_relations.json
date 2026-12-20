@@ -1,0 +1,120 @@
+{
+  "factions": [
+    {
+      "id": "FAC_GREYFORD_GUARD",
+      "name": "Greyford Garrison",
+      "alignment": "order",
+      "hostileTo": ["FAC_GREYFORD_UNDERWORLD"],
+      "patrolRegions": ["greyford"],
+      "patrolFrequency": "medium",
+      "relations": {
+        "FAC_GREYFORD_UNDERWORLD": -20,
+        "FAC_CROWNSPINE_GUARD": 0,
+        "FAC_LANYU_GUARD": 0
+      }
+    },
+    {
+      "id": "FAC_GREYFORD_UNDERWORLD",
+      "name": "Greyford Underworld (Wharf Rats)",
+      "alignment": "crime",
+      "hostileTo": ["FAC_GREYFORD_GUARD"],
+      "patrolRegions": ["greyford"],
+      "patrolFrequency": "medium",
+      "relations": {
+        "FAC_GREYFORD_GUARD": -20,
+        "FAC_CROWNSPINE_GUARD": 5,
+        "FAC_LANYU_GUARD": 2
+      }
+    },
+    {
+      "id": "FAC_CROWNSPINE_GUARD",
+      "name": "Crownspine Guard",
+      "alignment": "order",
+      "hostileTo": ["FAC_CROWNSPINE_OUTLAWS"],
+      "patrolRegions": ["crownspine_pass", "wardstone_depths"],
+      "patrolFrequency": "medium",
+      "relations": {
+        "FAC_GREYFORD_GUARD": 0,
+        "FAC_GREYFORD_UNDERWORLD": -5,
+        "FAC_LANYU_GUARD": 3
+      }
+    },
+    {
+      "id": "FAC_CROWNSPINE_OUTLAWS",
+      "name": "Crownspine Outlaws",
+      "alignment": "crime",
+      "hostileTo": ["FAC_CROWNSPINE_GUARD"],
+      "patrolRegions": ["crownspine_pass", "wardstone_depths"],
+      "patrolFrequency": "high",
+      "relations": {
+        "FAC_GREYFORD_GUARD": 0,
+        "FAC_GREYFORD_UNDERWORLD": -5,
+        "FAC_LANYU_GUARD": -2
+      }
+    },
+    {
+      "id": "FAC_LANYU_GUARD",
+      "name": "Lanyu Imperial Guard",
+      "alignment": "order",
+      "hostileTo": ["FAC_LANYU_REBELS"],
+      "patrolRegions": ["lanyu_tsukimori"],
+      "patrolFrequency": "low",
+      "relations": {
+        "FAC_GREYFORD_GUARD": 0,
+        "FAC_GREYFORD_UNDERWORLD": -2,
+        "FAC_CROWNSPINE_GUARD": -3
+      }
+    },
+    {
+      "id": "FAC_LANYU_REBELS",
+      "name": "Lanyu Rebels",
+      "alignment": "crime",
+      "hostileTo": ["FAC_LANYU_GUARD"],
+      "patrolRegions": ["lanyu_tsukimori"],
+      "patrolFrequency": "low",
+      "relations": {
+        "FAC_GREYFORD_GUARD": 0,
+        "FAC_GREYFORD_UNDERWORLD": 2,
+        "FAC_CROWNSPINE_GUARD": 3
+      }
+    }
+  ],
+  "territoryEffects": [
+    {
+      "region": "greyford",
+      "heatEffects": {
+        "patrolIncreasePerHeat": 1,
+        "priceShockPerHeat": 0.02,
+        "arrestThreshold": 5
+      },
+      "bountyEffects": {
+        "decayPerDay": 1,
+        "clearMessage": "Rumour: your old bounty has been forgotten."
+      }
+    },
+    {
+      "region": "crownspine_pass",
+      "heatEffects": {
+        "patrolIncreasePerHeat": 2,
+        "priceShockPerHeat": 0.03,
+        "arrestThreshold": 4
+      },
+      "bountyEffects": {
+        "decayPerDay": 1,
+        "clearMessage": "Rumour: your old bounty has been forgotten."
+      }
+    },
+    {
+      "region": "lanyu_tsukimori",
+      "heatEffects": {
+        "patrolIncreasePerHeat": 1,
+        "priceShockPerHeat": 0.01,
+        "arrestThreshold": 6
+      },
+      "bountyEffects": {
+        "decayPerDay": 1,
+        "clearMessage": "Rumour: your old bounty has been forgotten."
+      }
+    }
+  ]
+}

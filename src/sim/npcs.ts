@@ -2,6 +2,9 @@
  * Living-world NPC state: relationship, schedule overrides, and current
  * life-state (alive, hiding, gone, hostile, dead). Placement resolves the
  * phase/weather schedule to a location id; runtime maps that to a cell.
+ * Each day is somewhat different via a deterministic RNG keyed on the NPC's
+ * id and the in-game day, giving the illusion of roaming without breaking
+ * saves or tests.
  */
 import type { ClockState } from "./clock.ts";
 import { phaseAt } from "./clock.ts";
@@ -51,13 +54,11 @@ export function npcRel(states: NpcStates, npcId: string): number {
   return states.npcs[npcId]?.rel ?? 0;
 }
 
-/** Can the player talk to this NPC in their current state? */
 export function canTalk(npcState: NpcRuntimeState | undefined): boolean {
   if (!npcState) return true;
   return npcState.state === "alive";
 }
 
-/** Is the NPC physically present on the map? */
 export function isPresent(npcState: NpcRuntimeState | undefined): boolean {
   if (!npcState) return true;
   return npcState.state === "alive" || npcState.state === "hostile";
@@ -66,13 +67,43 @@ export function isPresent(npcState: NpcRuntimeState | undefined): boolean {
 /**
  * Resolve which location id an NPC occupies at a given clock/weather, or
  * null if they are not currently in the world. Weather overrides take
- * priority over the ordinary phase schedule.
+ * priority over the ordinary phase schedule.  Each day is somewhat different
+ * via a deterministic RNG keyed on the NPC's id and the in-game day, giving
+ * the illusion of roaming without breaking saves or tests.
  */
 export function resolveNpcLocation(npc: NpcDef, state: NpcRuntimeState | undefined, clock: ClockState): string | null {
   const st = state ?? { state: "alive", rel: 0, met: false };
   if (st.state === "dead" || st.state === "gone" || st.state === "fleeing" || st.state === "missing") return null;
   if (st.scheduleOverride !== undefined) return st.scheduleOverride;
   if (st.state === "hiding") return npc.schedule.night ?? npc.home;
+  // deterministic daily variation (opt-in via NPC definition)
+  // The NPC definition may optionally include:
+  //   scheduleVariationChance: number  (probability [0..1] per in-game day)
+  //   scheduleVariationLocations: Record<Phase, string[]>  (alternate locations per phase)
+  // Access via bracket notation with as any cast since the imported NpcDef
+  // type may not include these fields.
+  const npcAny: any = npc;
+  const vc: number = (npcAny["scheduleVariationChance"] ?? 0);
+  if (vc > 0) {
+    // deterministic RNG: 0..99 from npc id + day
+    let h = 0;
+    for (let i = 0; i < Math.max(1, npc.id.length + String(clock.day).length); i++) {
+      h = ((h * 31 + npcAny.id.charCodeAt(i % npcAny.id.length)) ^ (clock.day + i * 7)) & 0xFFFFFFFF;
+    }
+    const rngVal = (h >>> 0) % 100;
+    if (rngVal < vc * 100) {
+      // pick an alternate location for this phase
+      const phase = phaseAt(clock.minute);
+      const alternates = npcAny["scheduleVariationLocations"]?.[phase];
+      if (alternates && alternates.length > 0) {
+        const idx = rngVal % alternates.length;
+        return alternates[idx];
+      }
+      // fallback: go home instead of the scheduled location
+      return npc.home;
+    }
+  }
+  // normal resolution without variation
   const weatherLoc = npc.weatherLoc?.[clock.weather];
   if (weatherLoc) return weatherLoc;
   const phase = phaseAt(clock.minute);

@@ -255,6 +255,7 @@
         "unrest": -6,
         "tension": -2,
         "factionDelta": 2,
+        "priceShockConsequence": -0.1,
         "flag": "relief_funded",
         "log": "Relief wagons roll out; the garrison's anger cools for a season."
       },
@@ -280,6 +281,7 @@
         "unrest": -3,
         "tension": -5,
         "factionDelta": 1,
+        "priceShockConsequence": -0.05,
         "flag": "frontier_scouted",
         "log": "Your scout report reaches the right captain before the ambush does."
       },

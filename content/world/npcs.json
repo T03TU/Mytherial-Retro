@@ -48,7 +48,15 @@
         "maxLevel": 5,
         "fee": 30
       },
-      "desc": "A grey-eyed captain holding a border with too few soldiers and too many orders. He wants the truth before the clans force his hand."
+      "desc": "A grey-eyed captain holding a border with too few soldiers and too many orders. He wants the truth before the clans force his hand.",
+      "scheduleVariationChance": 0.15,
+      "scheduleVariationLocations": {
+        "day": [
+          "market_square",
+          "tavern_room",
+          "garrison_hall"
+        ]
+      }
     },
     {
       "id": "sera",
@@ -91,7 +99,15 @@
       ],
       "core": true,
       "merchant": "sera_quartermaster",
-      "desc": "Elric's sister and the garrison's keeper of stores. Her ledgers are immaculate, which makes the missing page a wound."
+      "desc": "Elric's sister and the garrison's keeper of stores. Her ledgers are immaculate, which makes the missing page a wound.",
+      "scheduleVariationChance": 0.15,
+      "scheduleVariationLocations": {
+        "day": [
+          "supply_depot",
+          "tavern_room",
+          "garrison_hall"
+        ]
+      }
     },
     {
       "id": "mira",
@@ -139,7 +155,15 @@
         "maxLevel": 4,
         "fee": 25
       },
-      "desc": "The Gilded Hart's keeper knows every rumour in Greyford and what each one costs. She feeds both garrison and clan, and judges neither aloud."
+      "desc": "The Gilded Hart's keeper knows every rumour in Greyford and what each one costs. She feeds both garrison and clan, and judges neither aloud.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "tavern_room",
+          "tavern_room",
+          "tavern_room"
+        ]
+      }
     },
     {
       "id": "bram",
@@ -186,7 +210,15 @@
         "maxLevel": 5,
         "fee": 28
       },
-      "desc": "A smith with forearms like fence posts and a lost ore shipment. He will trade words once he trusts your coin or your arm."
+      "desc": "A smith with forearms like fence posts and a lost ore shipment. He will trade words once he trusts your coin or your arm.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "smithy",
+          "smithy",
+          "bram_house"
+        ]
+      }
     },
     {
       "id": "hrold",
@@ -229,7 +261,15 @@
         "torvald"
       ],
       "core": true,
-      "desc": "The clan's voice at Greyford. Hrold wants a witness, an apology, and the garrison's patrols pulled back from the ridge. He will settle for two of the three."
+      "desc": "The clan's voice at Greyford. Hrold wants a witness, an apology, and the garrison's patrols pulled back from the ridge. He will settle for two of the three.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "camp_council",
+          "tavern_room",
+          "camp_tent"
+        ]
+      }
     },
     {
       "id": "ylva",
@@ -280,7 +320,15 @@
         "maxLevel": 5,
         "fee": 26
       },
-      "desc": "A hunter who reads the ridge like a page. She is certain the boot prints at the convoy are not clan work, and tired of being called a liar."
+      "desc": "A hunter who reads the ridge like a page. She is certain the boot prints at the convoy are not clan work, and tired of being called a liar.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "forest_ridge",
+          "camp_fires",
+          "camp_tent"
+        ]
+      }
     },
     {
       "id": "jorin",
@@ -332,7 +380,15 @@
         "maxLevel": 4,
         "fee": 30
       },
-      "desc": "A ferryman with quick hands and quicker excuses. He knows which crates moved at night and who paid him not to write it down."
+      "desc": "A ferryman with quick hands and quicker excuses. He knows which crates moved at night and who paid him not to write it down.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "river_dock",
+          "tavern_room",
+          "dock_shack"
+        ]
+      }
     },
     {
       "id": "tamsin",
@@ -374,7 +430,15 @@
         "oswin"
       ],
       "core": true,
-      "desc": "The only survivor of the convoy who saw more than fire. She clutches a carved bird and speaks in half-sentences until someone listens properly."
+      "desc": "The only survivor of the convoy who saw more than fire. She clutches a carved bird and speaks in half-sentences until someone listens properly.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "greyford_shrine",
+          "tavern_room",
+          "tavern_room"
+        ]
+      }
     },
     {
       "id": "cass",
@@ -413,7 +477,15 @@
         "sedge"
       ],
       "core": true,
-      "desc": "A deserter with a red sash and a garrison grievance. Cass planned the convoy ambush, and he is willing to bargain with anyone who reaches his cave alive."
+      "desc": "A deserter with a red sash and a garrison grievance. Cass planned the convoy ambush, and he is willing to bargain with anyone who reaches his cave alive.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "mire_cave",
+          "mire_camp",
+          "mire_cave"
+        ]
+      }
     },
     {
       "id": "odrin",
@@ -452,7 +524,15 @@
         "father_alden"
       ],
       "core": true,
-      "desc": "A hermit who reads the barrow stones and mutters to the crows. He will teach the Ember Bolt to anyone who brings him a true barrow tablet."
+      "desc": "A hermit who reads the barrow stones and mutters to the crows. He will teach the Ember Bolt to anyone who brings him a true barrow tablet.",
+      "scheduleVariationChance": 0.1,
+      "scheduleVariationLocations": {
+        "day": [
+          "hermitage",
+          "ruin_study",
+          "hermitage"
+        ]
+      }
     },
     {
       "id": "father_alden",
@@ -491,7 +571,15 @@
         "odrin"
       ],
       "core": true,
-      "desc": "The shrine's keeper has buried too many border dead. He offers what healing he can and presses for a truce before the next funeral."
+      "desc": "The shrine's keeper has buried too many border dead. He offers what healing he can and presses for a truce before the next funeral.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "greyford_shrine",
+          "greyford_shrine",
+          "greyford_shrine"
+        ]
+      }
     },
     {
       "id": "edda",
@@ -541,7 +629,15 @@
         "maxLevel": 3,
         "fee": 20
       },
-      "desc": "The herb-woman of Stonebridge treated a wounded man with a red sash three nights ago. She remembers what he paid with, and where he was going."
+      "desc": "The herb-woman of Stonebridge treated a wounded man with a red sash three nights ago. She remembers what he paid with, and where he was going.",
+      "scheduleVariationChance": 0.1,
+      "scheduleVariationLocations": {
+        "day": [
+          "stonebridge_green",
+          "stonebridge_herb_hut",
+          "stonebridge_herb_hut"
+        ]
+      }
     },
     {
       "id": "garrick",
@@ -588,7 +684,15 @@
         "maxLevel": 4,
         "fee": 22
       },
-      "desc": "The drillmaster wants the clans blamed and a punitive march. He is not evil, only certain, which is worse."
+      "desc": "The drillmaster wants the clans blamed and a punitive march. He is not evil, only certain, which is worse.",
+      "scheduleVariationChance": 0.15,
+      "scheduleVariationLocations": {
+        "day": [
+          "garrison_yard",
+          "market_square",
+          "garrison_hall"
+        ]
+      }
     },
     {
       "id": "marta",
@@ -630,7 +734,15 @@
         "old_hal"
       ],
       "merchant": "marta_market",
-      "desc": "Marta sells fish, cloth and rumours. Her prices rise with the roads' danger, and she is happy to explain why."
+      "desc": "Marta sells fish, cloth and rumours. Her prices rise with the roads' danger, and she is happy to explain why.",
+      "scheduleVariationChance": 0.12,
+      "scheduleVariationLocations": {
+        "day": [
+          "market_stall",
+          "market_stall",
+          "tavern_room"
+        ]
+      }
     },
     {
       "id": "ned",
@@ -665,7 +777,15 @@
         "marta",
         "garrick"
       ],
-      "desc": "Ned mucks out the stables and saw riders leave at odd hours. He will talk for a drink and forget he spoke."
+      "desc": "Ned mucks out the stables and saw riders leave at odd hours. He will talk for a drink and forget he spoke.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "greyford_stables",
+          "greyford_stables",
+          "tavern_room"
+        ]
+      }
     },
     {
       "id": "wren",
@@ -701,7 +821,15 @@
         "father_alden",
         "tamsin"
       ],
-      "desc": "Wren keeps the shrine's candles and its list of the dead. She hears more confessions than the priest."
+      "desc": "Wren keeps the shrine's candles and its list of the dead. She hears more confessions than the priest.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "greyford_shrine",
+          "greyford_shrine",
+          "tavern_room"
+        ]
+      }
     },
     {
       "id": "brannoc",
@@ -741,7 +869,15 @@
         "ned",
         "elric"
       ],
-      "desc": "Brannoc logs every cart through the north gate. His ledger is dull, precise, and suddenly interesting."
+      "desc": "Brannoc logs every cart through the north gate. His ledger is dull, precise, and suddenly interesting.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "town_gatehouse",
+          "town_gatehouse",
+          "garrison_hall"
+        ]
+      }
     },
     {
       "id": "old_hal",
@@ -782,7 +918,15 @@
         "jorin",
         "ned"
       ],
-      "desc": "Hal has slept under the same dock for nine winters. Nobody notices him, which is why he sees everything."
+      "desc": "Hal has slept under the same dock for nine winters. Nobody notices him, which is why he sees everything.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "market_square",
+          "beggar_corner",
+          "dock_shack"
+        ]
+      }
     },
     {
       "id": "oswin",
@@ -822,7 +966,15 @@
         "rolf"
       ],
       "merchant": "oswin_mill",
-      "desc": "Tamsin's uncle and Stonebridge's stubborn elder. The convoy carried his mill's new stones, and he cannot feed the hamlet on anger."
+      "desc": "Tamsin's uncle and Stonebridge's stubborn elder. The convoy carried his mill's new stones, and he cannot feed the hamlet on anger.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "stonebridge_mill",
+          "stonebridge_green",
+          "stonebridge_mill"
+        ]
+      }
     },
     {
       "id": "greta",
@@ -864,7 +1016,15 @@
         "rolf",
         "pim"
       ],
-      "desc": "Greta was in the fields when the convoy smoke rose. She saw which way the riders went, and it was not toward the clan camp."
+      "desc": "Greta was in the fields when the convoy smoke rose. She saw which way the riders went, and it was not toward the clan camp.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "stonebridge_fields",
+          "stonebridge_green",
+          "stonebridge_herb_hut"
+        ]
+      }
     },
     {
       "id": "rolf",
@@ -901,7 +1061,15 @@
         "jorin",
         "greta"
       ],
-      "desc": "Rolf has watched the bridge for twenty years. He remembers every cart that crossed at night, and the ruts they left."
+      "desc": "Rolf has watched the bridge for twenty years. He remembers every cart that crossed at night, and the ruts they left.",
+      "scheduleVariationChance": 0.2,
+      "scheduleVariationLocations": {
+        "day": [
+          "stonebridge_bridge",
+          "stonebridge_bridge",
+          "stonebridge_green"
+        ]
+      }
     },
     {
       "id": "pim",
@@ -942,7 +1110,15 @@
         "oswin",
         "rolf"
       ],
-      "desc": "A hamlet child who saw men with red cloth carrying boxes into the reeds. Pim will trade the story for honey cakes."
+      "desc": "A hamlet child who saw men with red cloth carrying boxes into the reeds. Pim will trade the story for honey cakes.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "stonebridge_green",
+          "stonebridge_bridge",
+          "stonebridge_green"
+        ]
+      }
     },
     {
       "id": "ulf",
@@ -989,7 +1165,15 @@
         "maxLevel": 4,
         "fee": 20
       },
-      "desc": "Ulf decides who enters Pinewatch. He has buried two cousins this season and blames Greyford for both."
+      "desc": "Ulf decides who enters Pinewatch. He has buried two cousins this season and blames Greyford for both.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "camp_gate",
+          "camp_gate",
+          "camp_fires"
+        ]
+      }
     },
     {
       "id": "skadi",
@@ -1033,7 +1217,15 @@
         "maxLevel": 4,
         "fee": 22
       },
-      "desc": "Skadi laughs like a rockslide and shoots like one. She will spar with any southerner who can hold a bow."
+      "desc": "Skadi laughs like a rockslide and shoots like one. She will spar with any southerner who can hold a bow.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "camp_fires",
+          "camp_fires",
+          "camp_tent"
+        ]
+      }
     },
     {
       "id": "torvald",
@@ -1073,7 +1265,15 @@
         "ulf",
         "skadi"
       ],
-      "desc": "Torvald wants to burn Greyford's gate. His brother died on the last patrol, and grief has sharpened him into a weapon."
+      "desc": "Torvald wants to burn Greyford's gate. His brother died on the last patrol, and grief has sharpened him into a weapon.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "camp_fires",
+          "forest_ridge",
+          "camp_tent"
+        ]
+      }
     },
     {
       "id": "eiric",
@@ -1122,7 +1322,15 @@
         "maxLevel": 4,
         "fee": 24
       },
-      "desc": "Eiric watched the ambush from his blind and has not slept since. He knows the raiders were not clan, but saying so could get him killed."
+      "desc": "Eiric watched the ambush from his blind and has not slept since. He knows the raiders were not clan, but saying so could get him killed.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "hunter_blind",
+          "frostmere_shelter",
+          "frostmere_shelter"
+        ]
+      }
     },
     {
       "id": "ysolt",
@@ -1158,7 +1366,15 @@
         "odrin",
         "galen"
       ],
-      "desc": "Ysolt tends Odrin's garden and warns travellers away from the barrow after dark. She is not sure the dead are sleeping."
+      "desc": "Ysolt tends Odrin's garden and warns travellers away from the barrow after dark. She is not sure the dead are sleeping.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "hermitage",
+          "hermitage",
+          "hermitage"
+        ]
+      }
     },
     {
       "id": "galen",
@@ -1197,7 +1413,15 @@
         "odrin",
         "ysolt"
       ],
-      "desc": "Galen is digging where he should not, looking for a relic to sell. He knows the barrow's layout and will share it for a price."
+      "desc": "Galen is digging where he should not, looking for a relic to sell. He knows the barrow's layout and will share it for a price.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "barrow_mouth",
+          "standing_stones",
+          "hollow_path"
+        ]
+      }
     },
     {
       "id": "red_jenny",
@@ -1234,7 +1458,15 @@
         "jorin",
         "sedge"
       ],
-      "desc": "Cass's second-in-command watches the mire camp. She trusts no one from Greyford, and she is the only one who can get you to Cass alive."
+      "desc": "Cass's second-in-command watches the mire camp. She trusts no one from Greyford, and she is the only one who can get you to Cass alive.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "mire_camp",
+          "mire_cave",
+          "mire_cave"
+        ]
+      }
     },
     {
       "id": "sedge",
@@ -1276,7 +1508,15 @@
         "cass"
       ],
       "merchant": "sedge_mire",
-      "desc": "Sedge knows which mire paths hold and which swallow a person. He trades eels, bog iron and warnings."
+      "desc": "Sedge knows which mire paths hold and which swallow a person. He trades eels, bog iron and warnings.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "mire_stilt",
+          "mire_shrine",
+          "reed_hollow"
+        ]
+      }
     },
     {
       "id": "idris",
@@ -1311,7 +1551,15 @@
         "orin"
       ],
       "core": true,
-      "desc": "The rector of the Mountain Academy, keeper of the Wardstone oaths."
+      "desc": "The rector of the Mountain Academy, keeper of the Wardstone oaths.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "veyl_registry",
+          "veyl_library",
+          "veyl_dorms"
+        ]
+      }
     },
     {
       "id": "thessa",
@@ -1352,7 +1600,15 @@
         "maxLevel": 5,
         "fee": 35
       },
-      "desc": "A light mage who treats healing as discipline, not miracle."
+      "desc": "A light mage who treats healing as discipline, not miracle.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "veyl_library",
+          "veyl_dorms",
+          "veyl_dorms"
+        ]
+      }
     },
     {
       "id": "orin",
@@ -1394,7 +1650,15 @@
         "maxLevel": 4,
         "fee": 30
       },
-      "desc": "An ember master with singed cuffs and no patience for excuses."
+      "desc": "An ember master with singed cuffs and no patience for excuses.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "veyl_sparring",
+          "veyl_court",
+          "veyl_dorms"
+        ]
+      }
     },
     {
       "id": "bramwell",
@@ -1428,7 +1692,15 @@
         "idris"
       ],
       "core": false,
-      "desc": "The vault keeper who knows which books bite back. (Uses inn stock as a simple stand-in.)"
+      "desc": "The vault keeper who knows which books bite back. (Uses inn stock as a simple stand-in.)",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "veyl_library",
+          "veyl_registry",
+          "veyl_dorms"
+        ]
+      }
     },
     {
       "id": "cassia_arena",
@@ -1460,7 +1732,15 @@
         "drusus"
       ],
       "core": true,
-      "desc": "She tracks odds, bruises and debts with the same neat hand."
+      "desc": "She tracks odds, bruises and debts with the same neat hand.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "marvona_board",
+          "marvona_market",
+          "marvona_barracks"
+        ]
+      }
     },
     {
       "id": "drusus",
@@ -1500,7 +1780,15 @@
         "maxLevel": 4,
         "fee": 25
       },
-      "desc": "A retired champion who runs the Iron Ring like a war camp."
+      "desc": "A retired champion who runs the Iron Ring like a war camp.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "marvona_board",
+          "marvona_ring",
+          "marvona_barracks"
+        ]
+      }
     },
     {
       "id": "safiya",
@@ -1533,7 +1821,15 @@
         "khal"
       ],
       "core": true,
-      "desc": "A Saffron Road caravan mistress with maps in her head and knives in her boots."
+      "desc": "A Saffron Road caravan mistress with maps in her head and knives in her boots.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "saffron_yard",
+          "saffron_inn",
+          "saffron_inn"
+        ]
+      }
     },
     {
       "id": "khal",
@@ -1571,7 +1867,15 @@
         "maxLevel": 4,
         "fee": 20
       },
-      "desc": "A caravan smith who can fix a blade, a pot or a bad decision."
+      "desc": "A caravan smith who can fix a blade, a pot or a bad decision.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "saffron_workbench",
+          "saffron_yard",
+          "saffron_inn"
+        ]
+      }
     },
     {
       "id": "halla",
@@ -1621,7 +1925,15 @@
         "maxLevel": 4,
         "fee": 22
       },
-      "desc": "The Academy's pass apothecary. She keeps the palisade camp's shelter stocked with poultices, thawed ink and opinions about students who climb the pass in wet boots."
+      "desc": "The Academy's pass apothecary. She keeps the palisade camp's shelter stocked with poultices, thawed ink and opinions about students who climb the pass in wet boots.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "pass_camp",
+          "pass_shelter",
+          "pass_shelter"
+        ]
+      }
     },
     {
       "id": "tobin",
@@ -1670,7 +1982,15 @@
         "maxLevel": 4,
         "fee": 24
       },
-      "desc": "A Pinewatch guide who knows every snow bridge on Crownspine Pass. His best surveyor went up to the Wardstone cave mouth two days ago and has not come back down."
+      "desc": "A Pinewatch guide who knows every snow bridge on Crownspine Pass. His best surveyor went up to the Wardstone cave mouth two days ago and has not come back down.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "pass_cavemouth",
+          "pass_camp",
+          "pass_camp"
+        ]
+      }
     },
     {
       "id": "elowen",
@@ -1711,7 +2031,15 @@
         "tobin"
       ],
       "core": false,
-      "desc": "A shrine-keeper who tends the wind-bitten stones above the pass. She believes the Wardstone is not an engine but a promise, and that promises answer when they are kept."
+      "desc": "A shrine-keeper who tends the wind-bitten stones above the pass. She believes the Wardstone is not an engine but a promise, and that promises answer when they are kept.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "pass_windshrine",
+          "pass_windshrine",
+          "pass_shelter"
+        ]
+      }
     },
     {
       "id": "corvin",
@@ -1759,7 +2087,15 @@
         "maxLevel": 5,
         "fee": 30
       },
-      "desc": "Carries three chalk stubs and a permanent frown. Corvin keeps the ward-lights burning over Veylcrest and has been watching them dim for a week."
+      "desc": "Carries three chalk stubs and a permanent frown. Corvin keeps the ward-lights burning over Veylcrest and has been watching them dim for a week.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "veyl_library",
+          "veyl_library",
+          "veyl_dorms"
+        ]
+      }
     },
     {
       "id": "mirelle",
@@ -1798,7 +2134,15 @@
         "halla"
       ],
       "core": false,
-      "desc": "A junior ward-runner who would rather walk the pass with a lantern than copy sigils in the library. She knows every shortcut through the Academy court."
+      "desc": "A junior ward-runner who would rather walk the pass with a lantern than copy sigils in the library. She knows every shortcut through the Academy court.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "veyl_court",
+          "veyl_library",
+          "veyl_dorms"
+        ]
+      }
     },
     {
       "id": "varga",
@@ -1846,7 +2190,15 @@
         "maxLevel": 4,
         "fee": 26
       },
-      "desc": "A Pinewatch warden posted where the snow gives way to the Wardstone cave. She has not let a scholar past the mouth in three days, and something below has been knocking."
+      "desc": "A Pinewatch warden posted where the snow gives way to the Wardstone cave. She has not let a scholar past the mouth in three days, and something below has been knocking.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "pass_cavemouth",
+          "pass_camp",
+          "pass_camp"
+        ]
+      }
     },
     {
       "id": "legate_varro",
@@ -1891,7 +2243,15 @@
         "maxLevel": 5,
         "fee": 30
       },
-      "desc": "The Empire's governor in Marvona. He holds the Brass Gate road with two under-strength cohorts and a stack of reports about ash-preachers that he does not believe are only preachers."
+      "desc": "The Empire's governor in Marvona. He holds the Brass Gate road with two under-strength cohorts and a stack of reports about ash-preachers that he does not believe are only preachers.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "marvona_barracks",
+          "marvona_ring",
+          "marvona_barracks"
+        ]
+      }
     },
     {
       "id": "tribune_lyra",
@@ -1929,7 +2289,15 @@
         "drusus"
       ],
       "core": false,
-      "desc": "A tribune with a senator's eye for talent and a bookmaker's smile. She sponsors fighters who win — and remembers exactly how much she paid for them."
+      "desc": "A tribune with a senator's eye for talent and a bookmaker's smile. She sponsors fighters who win — and remembers exactly how much she paid for them.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "marvona_market",
+          "marvona_ring",
+          "marvona_barracks"
+        ]
+      }
     },
     {
       "id": "maeva",
@@ -1975,7 +2343,15 @@
         "maxLevel": 4,
         "fee": 24
       },
-      "desc": "Half the Iron Ring's fighters owe her their knees. She sells bandages and draughts from a fold-out stall and treats ash-burns she cannot explain."
+      "desc": "Half the Iron Ring's fighters owe her their knees. She sells bandages and draughts from a fold-out stall and treats ash-burns she cannot explain.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "marvona_market",
+          "marvona_barracks",
+          "marvona_barracks"
+        ]
+      }
     },
     {
       "id": "vek",
@@ -2013,7 +2389,15 @@
         "ruhi"
       ],
       "core": false,
-      "desc": "A grey-robed preacher who keeps the wayhouse on the Brass Gate road warm for travellers. He speaks of the Wardstone as a promise that fire intends to keep, and he is never seen without a cold brazier burning."
+      "desc": "A grey-robed preacher who keeps the wayhouse on the Brass Gate road warm for travellers. He speaks of the Wardstone as a promise that fire intends to keep, and he is never seen without a cold brazier burning.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "brass_wayhouse",
+          "brass_oasis",
+          "brass_wayhouse"
+        ]
+      }
     },
     {
       "id": "ruhi",
@@ -2052,7 +2436,15 @@
       ],
       "core": false,
       "merchant": "ruhi_water",
-      "desc": "Her family has sold water at the Saffron oasis for four generations. This season the pool tastes of ash and she has begun to ration what used to be free."
+      "desc": "Her family has sold water at the Saffron oasis for four generations. This season the pool tastes of ash and she has begun to ration what used to be free.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "dune_oasis",
+          "dune_oasis",
+          "dune_tent"
+        ]
+      }
     },
     {
       "id": "tariq",
@@ -2097,7 +2489,15 @@
         "maxLevel": 5,
         "fee": 26
       },
-      "desc": "A farrier who keeps a string of field horses at the dune camp. He trades in mounts, shoeing and carefully chosen advice about what lies under the sand."
+      "desc": "A farrier who keeps a string of field horses at the dune camp. He trades in mounts, shoeing and carefully chosen advice about what lies under the sand.",
+      "scheduleVariationChance": 0.08,
+      "scheduleVariationLocations": {
+        "day": [
+          "dune_ruins",
+          "dune_camp",
+          "dune_tent"
+        ]
+      }
     }
   ]
 }
