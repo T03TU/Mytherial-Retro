@@ -1,29 +1,263 @@
-{"fighters":[
-  {"id":"cassius_spur","name":"Cassius \"Spur\"","style":"hook","home":"sestara","rank":1,"hp":70,"damage":10,"bounty":40,"desc":"A quick hook-blade fighter from the Sunbowl's lower bills."},
-  {"id":"vela_net","name":"Vela of Vessara","style":"net","home":"vessara","rank":1,"hp":65,"damage":9,"bounty":45,"desc":"A net fighter who smiles before she tangles ankles."},
-  {"id":"brutus_shield","name":"Brutus the Wall","style":"shield","home":"marvona","rank":2,"hp":95,"damage":11,"bounty":70,"desc":"A Marvona shield-man, patient as a siege."},
-  {"id":"sable_spear","name":"Sable Aster","style":"spear","home":"sestara","rank":2,"hp":80,"damage":12,"bounty":75,"desc":"A spear stylist with crowd-favourite footwork."},
-  {"id":"orn_iron","name":"Orn Ironback","style":"shield","home":"oronthos","rank":3,"hp":110,"damage":13,"bounty":120,"desc":"An Oronthian exile whose shield has seen a real phalanx."},
-  {"id":"red_lion","name":"The Red Lion","style":"hook","home":"sestara","rank":3,"hp":100,"damage":15,"bounty":160,"desc":"A Sunbowl champion with a sponsor in every senator's pocket."},
-  {"id":"gar_maul","name":"Gar Maul","style":"shield","home":"oronthos","rank":2,"hp":92,"damage":12,"bounty":85,"desc":"A carter's son who learned to wrestle oxen before he learned to hold a shield."},
-  {"id":"ysolde_net","name":"Ysolde Three-Knots","style":"net","home":"vessara","rank":2,"hp":74,"damage":10,"bounty":80,"desc":"Her net is patched in three harbours and her patience is worse than her throw."},
-  {"id":"kestrel_beast","name":"Kestrel and the Ash-Hound","style":"beast","home":"marvona","rank":3,"hp":120,"damage":14,"bounty":150,"desc":"A pit-fighter and a scarred ash-hound that fights only when the crowd is loud."}
-],
-"events":[
-  {"id":"bout_marvona_rookie","name":"Rookie Bout at the Iron Ring","arena":"marvona","tier":1,"purse":35,"rep":5,"foes":["cassius_spur"],"desc":"A first-bloodless-to-first-yield bout before a hard Marvona crowd."},
-  {"id":"bout_vessara_net","name":"Harbour Nets at Vessara","arena":"vessara","tier":1,"purse":45,"rep":6,"foes":["vela_net"],"desc":"A net-and-trident exhibition where the crowd bets on the first fall."},
-  {"id":"bout_marvona_shield","name":"Shield Night at Marvona","arena":"marvona","tier":2,"purse":80,"rep":10,"foes":["brutus_shield"],"desc":"A shield duel under torchlight. Endurance decides it."},
-  {"id":"bout_sestara_spear","name":"Sunbowl Undercard","arena":"sestara","tier":2,"purse":90,"rep":12,"foes":["sable_spear"],"desc":"An undercard spear bout in the Sunbowl. The crowd is loud enough to shake sand."},
-  {"id":"bout_marvona_beast","name":"Hound Night","arena":"marvona","tier":3,"purse":150,"rep":20,"foes":["kestrel_beast"],"desc":"A pit bout against a fighter and his ash-hound. The crowd bays for blood."},
-  {"id":"bout_sestara_champion","name":"Champion's Challenge","arena":"sestara","tier":3,"purse":180,"rep":25,"foes":["red_lion"],"desc":"A sanctioned champion bout. Win and sponsors learn your name."},
-  {"id":"bout_sestara_gauntlet","name":"Two Gates Gauntlet","arena":"sestara","tier":4,"purse":260,"rep":36,"foes":["orn_iron","red_lion"],"desc":"Two fighters, one sand, no second bell. The Sunbowl's hardest card."}
-],
-"contracts":[
-  {"id":"guild_stipend","name":"Arena Guild Stipend","sponsor":"FAC_GLADIATOR_GUILDS","minFame":15,"advance":25,"perWin":8,"desc":"The Guild pays a modest retainer to fighters who draw a crowd, plus a bonus for every sanctioned win."},
-  {"id":"saffron_purse","name":"Saffron Purse","sponsor":"FAC_SARVANDI_CARAVANS","minFame":30,"advance":45,"perWin":12,"desc":"Caravan money wants a famous name in the sand. They pay well and expect you to be seen winning."},
-  {"id":"imperial_patron","name":"Imperial Patronage","sponsor":"FAC_SESTARAN_EMPIRE","minFame":55,"advance":80,"perWin":18,"desc":"A senator's mark on your shoulder. The Sunbowl crowd either loves it or spits."}
-],
-"tournaments":[
-  {"id":"tourn_iron_gate","name":"The Iron Gate Tournament","arena":"marvona","tier":2,"rounds":["cassius_spur","brutus_shield","gar_maul"],"purse":200,"rep":30,"desc":"Three rounds of Marvona steel: a quick hook, a wall of a shield and a cart-puncher."},
-  {"id":"tourn_sunbowl_elite","name":"Sunbowl Elite Invitational","arena":"sestara","tier":3,"rounds":["sable_spear","ysolde_net","orn_iron","red_lion"],"purse":420,"rep":55,"desc":"Four rounds in the great Sunbowl. Win it and the whole south learns your name."}
-]}
+{
+  "fighters": [
+    {
+      "id": "cassius_spur",
+      "name": "Cassius \"Spur\"",
+      "style": "hook",
+      "home": "sestara",
+      "rank": 1,
+      "hp": 70,
+      "damage": 10,
+      "bounty": 40,
+      "desc": "A quick hook-blade fighter from the Sunbowl's lower bills."
+    },
+    {
+      "id": "vela_net",
+      "name": "Vela of Vessara",
+      "style": "net",
+      "home": "vessara",
+      "rank": 1,
+      "hp": 65,
+      "damage": 9,
+      "bounty": 45,
+      "desc": "A net fighter who smiles before she tangles ankles."
+    },
+    {
+      "id": "brutus_shield",
+      "name": "Brutus the Wall",
+      "style": "shield",
+      "home": "marvona",
+      "rank": 2,
+      "hp": 95,
+      "damage": 11,
+      "bounty": 70,
+      "desc": "A Marvona shield-man, patient as a siege."
+    },
+    {
+      "id": "sable_spear",
+      "name": "Sable Aster",
+      "style": "spear",
+      "home": "sestara",
+      "rank": 2,
+      "hp": 80,
+      "damage": 12,
+      "bounty": 75,
+      "desc": "A spear stylist with crowd-favourite footwork."
+    },
+    {
+      "id": "orn_iron",
+      "name": "Orn Ironback",
+      "style": "shield",
+      "home": "oronthos",
+      "rank": 3,
+      "hp": 110,
+      "damage": 13,
+      "bounty": 120,
+      "desc": "An Oronthian exile whose shield has seen a real phalanx."
+    },
+    {
+      "id": "red_lion",
+      "name": "The Red Lion",
+      "style": "hook",
+      "home": "sestara",
+      "rank": 3,
+      "hp": 100,
+      "damage": 15,
+      "bounty": 160,
+      "desc": "A Sunbowl champion with a sponsor in every senator's pocket."
+    },
+    {
+      "id": "gar_maul",
+      "name": "Gar Maul",
+      "style": "shield",
+      "home": "oronthos",
+      "rank": 2,
+      "hp": 92,
+      "damage": 12,
+      "bounty": 85,
+      "desc": "A carter's son who learned to wrestle oxen before he learned to hold a shield."
+    },
+    {
+      "id": "ysolde_net",
+      "name": "Ysolde Three-Knots",
+      "style": "net",
+      "home": "vessara",
+      "rank": 2,
+      "hp": 74,
+      "damage": 10,
+      "bounty": 80,
+      "desc": "Her net is patched in three harbours and her patience is worse than her throw."
+    },
+    {
+      "id": "kestrel_beast",
+      "name": "Kestrel and the Ash-Hound",
+      "style": "beast",
+      "home": "marvona",
+      "rank": 3,
+      "hp": 120,
+      "damage": 14,
+      "bounty": 150,
+      "desc": "A pit-fighter and a scarred ash-hound that fights only when the crowd is loud."
+    }
+  ],
+  "events": [
+    {
+      "id": "bout_marvona_rookie",
+      "name": "Rookie Bout at the Iron Ring",
+      "arena": "marvona",
+      "tier": 1,
+      "purse": 35,
+      "rep": 5,
+      "foes": [
+        "cassius_spur"
+      ],
+      "desc": "A first-bloodless-to-first-yield bout before a hard Marvona crowd."
+    },
+    {
+      "id": "bout_vessara_net",
+      "name": "Harbour Nets at Vessara",
+      "arena": "vessara",
+      "tier": 1,
+      "purse": 45,
+      "rep": 6,
+      "foes": [
+        "vela_net"
+      ],
+      "desc": "A net-and-trident exhibition where the crowd bets on the first fall."
+    },
+    {
+      "id": "bout_marvona_shield",
+      "name": "Shield Night at Marvona",
+      "arena": "marvona",
+      "tier": 2,
+      "purse": 80,
+      "rep": 10,
+      "foes": [
+        "brutus_shield"
+      ],
+      "desc": "A shield duel under torchlight. Endurance decides it."
+    },
+    {
+      "id": "bout_sestara_spear",
+      "name": "Sunbowl Undercard",
+      "arena": "sestara",
+      "tier": 2,
+      "purse": 90,
+      "rep": 12,
+      "foes": [
+        "sable_spear"
+      ],
+      "desc": "An undercard spear bout in the Sunbowl. The crowd is loud enough to shake sand."
+    },
+    {
+      "id": "bout_marvona_beast",
+      "name": "Hound Night",
+      "arena": "marvona",
+      "tier": 3,
+      "purse": 150,
+      "rep": 20,
+      "foes": [
+        "kestrel_beast"
+      ],
+      "desc": "A pit bout against a fighter and his ash-hound. The crowd bays for blood."
+    },
+    {
+      "id": "bout_sestara_champion",
+      "name": "Champion's Challenge",
+      "arena": "sestara",
+      "tier": 3,
+      "purse": 180,
+      "rep": 25,
+      "foes": [
+        "red_lion"
+      ],
+      "desc": "A sanctioned champion bout. Win and sponsors learn your name."
+    },
+    {
+      "id": "bout_sestara_gauntlet",
+      "name": "Two Gates Gauntlet",
+      "arena": "sestara",
+      "tier": 4,
+      "purse": 260,
+      "rep": 36,
+      "foes": [
+        "orn_iron",
+        "red_lion"
+      ],
+      "desc": "Two fighters, one sand, no second bell. The Sunbowl's hardest card."
+    },
+    {
+      "id": "bout_vessara_pairs",
+      "name": "Vessara Pairs Night",
+      "arena": "vessara",
+      "tier": 2,
+      "purse": 110,
+      "rep": 14,
+      "foes": [
+        "vela_net",
+        "gar_maul"
+      ],
+      "desc": "A noisy harbour-card pairing net and shield. The crowd loves a messy fall."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "guild_stipend",
+      "name": "Arena Guild Stipend",
+      "sponsor": "FAC_GLADIATOR_GUILDS",
+      "minFame": 15,
+      "advance": 25,
+      "perWin": 8,
+      "desc": "The Guild pays a modest retainer to fighters who draw a crowd, plus a bonus for every sanctioned win."
+    },
+    {
+      "id": "saffron_purse",
+      "name": "Saffron Purse",
+      "sponsor": "FAC_SARVANDI_CARAVANS",
+      "minFame": 30,
+      "advance": 45,
+      "perWin": 12,
+      "desc": "Caravan money wants a famous name in the sand. They pay well and expect you to be seen winning."
+    },
+    {
+      "id": "imperial_patron",
+      "name": "Imperial Patronage",
+      "sponsor": "FAC_SESTARAN_EMPIRE",
+      "minFame": 55,
+      "advance": 80,
+      "perWin": 18,
+      "desc": "A senator's mark on your shoulder. The Sunbowl crowd either loves it or spits."
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "tourn_iron_gate",
+      "name": "The Iron Gate Tournament",
+      "arena": "marvona",
+      "tier": 2,
+      "rounds": [
+        "cassius_spur",
+        "brutus_shield",
+        "gar_maul"
+      ],
+      "purse": 200,
+      "rep": 30,
+      "desc": "Three rounds of Marvona steel: a quick hook, a wall of a shield and a cart-puncher."
+    },
+    {
+      "id": "tourn_sunbowl_elite",
+      "name": "Sunbowl Elite Invitational",
+      "arena": "sestara",
+      "tier": 3,
+      "rounds": [
+        "sable_spear",
+        "ysolde_net",
+        "orn_iron",
+        "red_lion"
+      ],
+      "purse": 420,
+      "rep": 55,
+      "desc": "Four rounds in the great Sunbowl. Win it and the whole south learns your name."
+    }
+  ]
+}

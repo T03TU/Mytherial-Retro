@@ -741,16 +741,7 @@ export class WorldSim {
     if (nowAbs < ws.nextEventAt) return events;
     ws.nextEventAt = nowAbs + this.rng.int(240, 720); // 4-12 hours
 
-    // Decay crime heat/bounty slowly.
-    if (this.state.crime.bounty > 0) {
-      const decay = this.rng.int(1, 3);
-      this.state.crime.bounty = Math.max(0, this.state.crime.bounty - decay);
-      if (this.state.crime.bounty === 0) events.push({ type: "message", text: "Rumour: your old bounty has been forgotten." });
-    }
-    for (const k of Object.keys(this.state.crime.heat)) {
-      this.state.crime.heat[k] = Math.max(0, (this.state.crime.heat[k] ?? 0) - 1);
-      if (this.state.crime.heat[k] === 0) delete this.state.crime.heat[k];
-    }
+    // Crime heat/bounty decay is handled by the daily underworld tick.
 
     // Dynamic faction/world events (M3 lightweight simulation).
     const pool: Array<{ id: string; text: string; tension?: number; priceShock?: number; factions?: Array<[import("./content.ts").FactionId, number]>; war?: string; crisis?: string }> = [

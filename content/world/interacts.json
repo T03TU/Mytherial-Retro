@@ -1266,6 +1266,17 @@
       "speaker": "Water-Scribes' Relief",
       "prompt": "Study the relief",
       "text": "A carved relief shows the oasis pool with a sealed spring at its heart. The old water-scribes marked the island as the pool's 'throat' — and a flame-sign scratched beside it is fresh. Someone has been using the deep pool as a hiding place."
+    },
+    "fence_greyford": {
+      "speaker": "Wharf Rat Fence",
+      "prompt": "Use the trapdoor fence",
+      "text": "A dock crate shifts aside to reveal a trapdoor and a pair of quick hands. \"No names. No questions. Goods go in, coin comes out.\"",
+      "effects": [
+        {
+          "type": "service",
+          "service": "fence"
+        }
+      ]
     }
   },
   "triggers": {

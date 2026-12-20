@@ -48,6 +48,7 @@ interact 31 22 id:supply_ledger
 interact 39 21 id:garrison_orders
 interact 4 18 id:dock_ledger
 interact 4 20 id:dock_crates
+interact 5 20 id:fence_greyford
 torch 23 2
 torch 25 2
 brazier 20 8

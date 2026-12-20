@@ -752,8 +752,13 @@ export class GameRuntime {
     }
     let maxSpeed: number = input.run && !input.walk ? PLAYER.runSpeed : PLAYER.walkSpeed;
     if (p.crouch) maxSpeed = PLAYER.crouchSpeed;
-    if (inWater) maxSpeed *= PLAYER.waterFactor;
-    else if (!p.crouch) maxSpeed *= this.mountSpeedMul;
+    if (inWater) {
+      // Boats make water travel viable; swimming skill alone is slower but possible.
+      const waterMul = this.hasBoat ? Math.max(PLAYER.waterFactor, 0.78) : (this.canSwim ? Math.max(PLAYER.waterFactor, 0.62) : PLAYER.waterFactor);
+      maxSpeed *= waterMul;
+    } else if (!p.crouch) {
+      maxSpeed *= this.mountSpeedMul;
+    }
     const accel = p.onGround ? PLAYER.accel : PLAYER.airAccel;
     if (wl > 0) {
       p.vx += (wx * maxSpeed - p.vx) * Math.min(1, accel * dt);
@@ -1020,7 +1025,9 @@ export class GameRuntime {
     }
     let first = true;
     for (const h of hits) {
-      const dmg = rollDamage(w.damageMin, w.damageMax, this.rng.next());
+      let dmg = rollDamage(w.damageMin, w.damageMax, this.rng.next());
+      // Mounted charge: a small melee bonus when fighting from horseback on solid ground.
+      if (this.mountSpeedMul > 1 && p.onGround && !p.inWater && !p.crouch) dmg = Math.round(dmg * 1.15);
       this.damageEnemy(h.e, dmg, p.x, p.y);
       if (first && w.soundHit) {
         this.sfx(w.soundHit, h.e.x, h.e.y, 0.95, 0.95 + this.rng.next() * 0.1);

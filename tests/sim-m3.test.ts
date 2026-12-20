@@ -462,3 +462,26 @@ test("M3 save v3 round-trips schools, equipment, guilds, politics and underworld
   assert.equal(migrated.state.character.equipment.melee, 0);
   assert.ok(migrated.state.politics.realms.marches, "politics rebuilt");
 });
+
+
+test("M3 depth content: underworld fence/jobs and politics actions are usable", () => {
+  const sim = makeSim("m3-depth");
+  // Greyford Wharf Rat fence exists and can price/sell a carried contraband item.
+  sim.state.currentMap = "greyford";
+  sim.state.character.items["silver_ring"] = 1;
+  const inv = sim.fenceInventory();
+  assert.ok(inv.some((r: { itemId: string; offer: { price: number } }) => r.itemId === "silver_ring" && r.offer.price > 0));
+  const sold = sim.sellToFence("silver_ring", 1);
+  assert.equal(sold.ok, true);
+  assert.equal(sim.state.character.items["silver_ring"] ?? 0, 0);
+  assert.ok((sim.state.crime.heat["greyford"] ?? 0) > 0);
+
+  // Underworld jobs include the new Greyford/Mire/Saffron jobs.
+  const jobs = sim.underworldJobs().map((j: { id: string }) => j.id);
+  for (const id of ["docklift", "smuggle_iron", "sell_rumour"]) assert.ok(jobs.includes(id), id);
+
+  // Politics actions cover all crisis kinds plus a general action.
+  const actions = sim.content.politics.actionList;
+  const kinds = new Set(actions.map((a: { crisis?: string }) => a.crisis ?? "any"));
+  for (const k of ["war", "succession", "rebellion", "conspiracy", "tradeDispute", "any"]) assert.ok(kinds.has(k), k);
+});

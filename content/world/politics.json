@@ -242,6 +242,54 @@
         "factionDelta": -1,
         "log": "The villages think you are a tax collector and throw stones."
       }
+    },
+    {
+      "id": "garrison_relief",
+      "name": "Fund garrison relief",
+      "desc": "Pay for grain, boots and bandages before hunger becomes a mutiny. Costs 25 gold.",
+      "crisis": "any",
+      "goldCost": 25,
+      "cooldownMin": 1080,
+      "success": {
+        "stability": 7,
+        "unrest": -6,
+        "tension": -2,
+        "factionDelta": 2,
+        "flag": "relief_funded",
+        "log": "Relief wagons roll out; the garrison's anger cools for a season."
+      },
+      "fail": {
+        "stability": -2,
+        "unrest": 3,
+        "tension": 1,
+        "factionDelta": -1,
+        "log": "The relief coin vanishes into purses that were already full."
+      }
+    },
+    {
+      "id": "scout_frontier",
+      "name": "Scout the frontier",
+      "desc": "Walk the bad roads and bring back names, numbers and smoke. Survival & Tracking 2+.",
+      "crisis": "war",
+      "skill": "SKILL_SURVIVAL_TRACKING",
+      "skillMin": 2,
+      "goldCost": 0,
+      "cooldownMin": 720,
+      "success": {
+        "stability": 6,
+        "unrest": -3,
+        "tension": -5,
+        "factionDelta": 1,
+        "flag": "frontier_scouted",
+        "log": "Your scout report reaches the right captain before the ambush does."
+      },
+      "fail": {
+        "stability": -3,
+        "unrest": 2,
+        "tension": 3,
+        "factionDelta": -1,
+        "log": "Your scouting misses the real column; rumours grow teeth."
+      }
     }
   ]
 }
