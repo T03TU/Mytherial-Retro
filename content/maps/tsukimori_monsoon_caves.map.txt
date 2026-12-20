@@ -1,0 +1,89 @@
+# name: tsukimori_monsoon_caves
+# title: The Monsoon Caves
+# mood: dark
+# sky: sky_marches
+# par: 780
+// MYTHERIAL RETRO — M4 Lanyu Tsukimori map.
+// Underground caves with deep water river, shallow pools, side chambers.
+
+[zones]
+town_stone = wall:wall_brick_grey
+town_green = wall:wall_hedge
+river  = wall:wall_rock
+inn    = wall:wall_plaster
+smithy = wall:wall_brick_grey
+house  = wall:wall_plaster
+garrison = wall:wall_brick_grey
+depot  = wall:wall_wood
+shrine = wall:wall_banner
+shack  = wall:wall_wood
+stable = wall:wall_wood
+cave   = wall:wall_rock
+
+[legend]
+. = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:town_stone sky
+, = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:256 light:0.96 zone:town_stone sky
+g = floor:floor_grass ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:town_green sky
+p = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.94 zone:town_green sky
+w = floor:water_0 ceil:ceil_dark floorH:-16 ceilH:256 light:0.85 zone:river anim:water water sky
+t = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.64 zone:inn
+b = floor:floor_cobble ceil:ceil_wood floorH:0 ceilH:112 light:0.66 zone:smithy
+h = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.6 zone:house
+y = floor:floor_flag ceil:ceil_wood floorH:0 ceilH:128 light:0.66 zone:garrison
+d = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.58 zone:depot
+s = floor:floor_flag ceil:ceil_wood floorH:0 ceilH:128 light:0.6 zone:shrine flicker
+k = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.56 zone:shack
+S = floor:floor_dirt ceil:ceil_wood floorH:0 ceilH:112 light:0.6 zone:stable
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.55 zone:town_stone door:door_wood
+W = floor:water_0 ceil:ceil_dark floorH:-48 ceilH:256 light:0.32 zone:town_stone anim:water water sky
+c = floor:floor_cave ceil:ceil_rock floorH:0 ceilH:112 light:0.34 zone:cave flicker
+
+[things]
+player_start 2 22 angle:0
+samurai1 5 15
+samurai2 38 15
+monk1 10 12
+monk2 34 12
+rat1 3 9
+rat2 40 9
+rat3 15 9
+rat4 28 9
+torch1 3 24
+torch2 40 24
+torch3 25 12
+torch4 8 12
+chest1 12 18
+chest2 32 18
+barrel1 5 15
+barrel2 38 15
+[map]
+################################################
+################################################
+################################################
+################################################
+################################################
+################################################
+################################################
+################################################
+####WWWWWWWW##WWWWWWWW##WWWWWWWW##WWWWWW########
+####WWWWWWWW##WWWWWWWW##WWWWWWWW##WWWWWW########
+####WWWWWWWW##WWWWWWWW##WWWWWWWW##WWWWWW########
+####WWWWWWWW##WWWWWWWW##WWWWWWWW##WWWWWW########
+####WwccccWW##Wwwwcccc##WwwwWWWWccccwwWW########
+####WwccccWW##Wwwwcccc##WwwwWWWWccccwwWW########
+####WWccccWW##WWWWcccc##WWWWWWWWccccWWWW########
+####WWccccWW##WWWWcccc##WWWWWWWWccccWWWW########
+####WWccccWW##WWWWcccc##WWWWWWWWccccWWWW########
+####WWccccWW##WWWWcccc##WWWWWWWWccccWWWW########
+####WWccccWW##WWWWcccc##WWWWWWWWccccWWWW########
+####WWccccWW##WWWWcccc##WWWWWWWWccccWWWW########
+####WWWWWWWW##WWWWWWWW##WWWWWWWW##WWWWWW########
+####WWWWWWWW##WWWWWWWW##WWWWWWWW##WWWWWW########
+##cccccccccccccccccccccccccccccccccccccccccccc##
+##cccccccccccccccccccccccccccccccccccccccccccc##
+##cccccccccccccccccccccccccccccccccccccccccccc##
+##cccccccccccccccccccccccccccccccccccccccccccc##
+##cccccccccccccccccccccccccccccccccccccccccccc##
+##cccccccccccccccccccccccccccccccccccccccccccc##
+################################################
+################################################
