@@ -4,24 +4,78 @@
       "speaker": "Notice Board",
       "prompt": "Read the notices",
       "text": [
-        { "cond": { "outcome": "OUT_GARRISON_ORDER" }, "text": "BY ORDER OF CAPTAIN VANE: Red Cass is wanted, alive, for the convoy ambush. Clan traffic on the north road is suspended. All carts are searched at the gate." },
-        { "cond": { "outcome": "OUT_CLAN_JUSTICE" }, "text": "BY CLAN LAW: Red Cass is named oath-breaker. Pinewatch holds the north gate and the market watch. Greyford's garrison keeps to its hall." },
-        { "cond": { "outcome": "OUT_NEGOTIATED_TRUCE" }, "text": "REWARD: 60 gold for evidence of the convoy ambush. Joint patrols will escort carts on the south road. The Hart thanks both colours for keeping the peace." },
-        { "cond": { "outcome": "OUT_CHAOS_EXPLOITED" }, "text": "TOWN COUNCIL WARNING: Do not pay the men in red at the gate. Do not travel the south road after dark. The council no longer guarantees either." },
-        { "cond": { "outcome": "OUT_DEFAULT_ESCALATION" }, "text": "TRAVEL AT YOUR OWN RISK. The south road is closed. The north road is closed. The shrine is open. The garrison is not answering." },
-        { "text": "The board is crowded with old notices and fresh fear: a missing cart, a reward for a red-sashed deserter, and a shrine service for the convoy dead. Someone has written 'WHO PROFITS?' in charcoal beneath the garrison seal." }
+        {
+          "cond": {
+            "outcome": "OUT_GARRISON_ORDER"
+          },
+          "text": "BY ORDER OF CAPTAIN VANE: Red Cass is wanted, alive, for the convoy ambush. Clan traffic on the north road is suspended. All carts are searched at the gate."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_CLAN_JUSTICE"
+          },
+          "text": "BY CLAN LAW: Red Cass is named oath-breaker. Pinewatch holds the north gate and the market watch. Greyford's garrison keeps to its hall."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_NEGOTIATED_TRUCE"
+          },
+          "text": "REWARD: 60 gold for evidence of the convoy ambush. Joint patrols will escort carts on the south road. The Hart thanks both colours for keeping the peace."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_CHAOS_EXPLOITED"
+          },
+          "text": "TOWN COUNCIL WARNING: Do not pay the men in red at the gate. Do not travel the south road after dark. The council no longer guarantees either."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_DEFAULT_ESCALATION"
+          },
+          "text": "TRAVEL AT YOUR OWN RISK. The south road is closed. The north road is closed. The shrine is open. The garrison is not answering."
+        },
+        {
+          "text": "The board is crowded with old notices and fresh fear: a missing cart, a reward for a red-sashed deserter, and a shrine service for the convoy dead. Someone has written 'WHO PROFITS?' in charcoal beneath the garrison seal."
+        }
       ]
     },
     "wanted_posters": {
       "speaker": "Wanted Posters",
       "prompt": "Read the posters",
       "text": [
-        { "cond": { "outcome": "OUT_GARRISON_ORDER" }, "text": "WANTED: RED CASS — 40 GOLD. Alive for questioning. By order of Captain Vane. Beneath it, a smaller hand has added: 'Ask him who copied the manifest.'" },
-        { "cond": { "outcome": "OUT_CLAN_JUSTICE" }, "text": "WANTED BY PINEWATCH: RED CASS — 50 GOLD. Clan law applies. A garrison notice beside it has been torn down to a corner." },
-        { "cond": { "outcome": "OUT_NEGOTIATED_TRUCE" }, "text": "WANTED: RED CASS — 60 GOLD. Evidence of the convoy ambush. Reward on conviction. Someone has drawn a red sash crossed out beneath the seal." },
-        { "cond": { "outcome": "OUT_CHAOS_EXPLOITED" }, "text": "WANTED: THE GREYFORD MEDDLER — 60 GOLD. For extortion and conspiracy. By order of the town council. Two men in red laugh as they read it." },
-        { "cond": { "outcome": "OUT_DEFAULT_ESCALATION" }, "text": "WANTED: RED CASS — 60 GOLD. NO REWARD PAID. The garrison no longer answers for the south road. The poster's ink has run in the rain." },
-        { "text": "A dozen posters overlap: a red-sashed deserter, a missing ferryman, a stolen cart. The newest one still smells of paste. Nobody has written a reward for the truth." }
+        {
+          "cond": {
+            "outcome": "OUT_GARRISON_ORDER"
+          },
+          "text": "WANTED: RED CASS — 40 GOLD. Alive for questioning. By order of Captain Vane. Beneath it, a smaller hand has added: 'Ask him who copied the manifest.'"
+        },
+        {
+          "cond": {
+            "outcome": "OUT_CLAN_JUSTICE"
+          },
+          "text": "WANTED BY PINEWATCH: RED CASS — 50 GOLD. Clan law applies. A garrison notice beside it has been torn down to a corner."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_NEGOTIATED_TRUCE"
+          },
+          "text": "WANTED: RED CASS — 60 GOLD. Evidence of the convoy ambush. Reward on conviction. Someone has drawn a red sash crossed out beneath the seal."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_CHAOS_EXPLOITED"
+          },
+          "text": "WANTED: THE GREYFORD MEDDLER — 60 GOLD. For extortion and conspiracy. By order of the town council. Two men in red laugh as they read it."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_DEFAULT_ESCALATION"
+          },
+          "text": "WANTED: RED CASS — 60 GOLD. NO REWARD PAID. The garrison no longer answers for the south road. The poster's ink has run in the rain."
+        },
+        {
+          "text": "A dozen posters overlap: a red-sashed deserter, a missing ferryman, a stolen cart. The newest one still smells of paste. Nobody has written a reward for the truth."
+        }
       ]
     },
     "ambush_tracks": {
@@ -29,15 +83,42 @@
       "prompt": "Study the tracks",
       "once": true,
       "text": [
-        { "cond": { "skill": { "id": "SKILL_SURVIVAL_TRACKING", "min": 2 } }, "text": "You crouch low. The mud holds two kinds of print: nailed garrison boots and bare-footed mire walkers. The raiders came up from the reed country, not down from the clan ridge. A snapped arrow shaft carries no clan mark." },
-        { "cond": { "flag": ["ylva_tracks_hint"] }, "text": "Ylva's warning makes sense now. The heavy prints are garrison issue, but the deep, splayed tracks beside them belong to mire walkers. The raiders came from the south." },
-        { "text": "The rain has blurred most of the prints, but one clear line of nailed boots leads away from the convoy — south, toward the reeds, not north toward the clan camp." }
+        {
+          "cond": {
+            "skill": {
+              "id": "SKILL_SURVIVAL_TRACKING",
+              "min": 2
+            }
+          },
+          "text": "You crouch low. The mud holds two kinds of print: nailed garrison boots and bare-footed mire walkers. The raiders came up from the reed country, not down from the clan ridge. A snapped arrow shaft carries no clan mark."
+        },
+        {
+          "cond": {
+            "flag": [
+              "ylva_tracks_hint"
+            ]
+          },
+          "text": "Ylva's warning makes sense now. The heavy prints are garrison issue, but the deep, splayed tracks beside them belong to mire walkers. The raiders came from the south."
+        },
+        {
+          "text": "The rain has blurred most of the prints, but one clear line of nailed boots leads away from the convoy — south, toward the reeds, not north toward the clan camp."
+        }
       ],
       "repeatText": "The tracks still point south, toward the Mire.",
       "effects": [
-        { "type": "evidence", "id": "EV_AMBUSH_TRACKS" },
-        { "type": "practice", "skill": "SKILL_SURVIVAL_TRACKING", "xp": 15 },
-        { "type": "message", "text": "Evidence: the raiders came from the Mire." }
+        {
+          "type": "evidence",
+          "id": "EV_AMBUSH_TRACKS"
+        },
+        {
+          "type": "practice",
+          "skill": "SKILL_SURVIVAL_TRACKING",
+          "xp": 15
+        },
+        {
+          "type": "message",
+          "text": "Evidence: the raiders came from the Mire."
+        }
       ]
     },
     "ambush_cargo": {
@@ -45,64 +126,155 @@
       "prompt": "Search the crates",
       "once": true,
       "text": [
-        { "cond": { "skill": { "id": "SKILL_SNEAK_INFILTRATION", "min": 2 } }, "text": "The seals are garrison-issue, but the rope knots are dockwork. Inside: stones, sawdust and one sack of bog-iron ore. Someone swapped the cargo in Greyford before the convoy ever left." },
-        { "text": "The crate seals carry the garrison stamp, but the wood inside is packed with stones. A sack of bog-iron ore has been thrown in the mud, still stamped with Bram's mark. The convoy was carrying weight, not value." }
+        {
+          "cond": {
+            "skill": {
+              "id": "SKILL_SNEAK_INFILTRATION",
+              "min": 2
+            }
+          },
+          "text": "The seals are garrison-issue, but the rope knots are dockwork. Inside: stones, sawdust and one sack of bog-iron ore. Someone swapped the cargo in Greyford before the convoy ever left."
+        },
+        {
+          "text": "The crate seals carry the garrison stamp, but the wood inside is packed with stones. A sack of bog-iron ore has been thrown in the mud, still stamped with Bram's mark. The convoy was carrying weight, not value."
+        }
       ],
       "repeatText": "Nothing else in the wreck is worth carrying.",
       "effects": [
-        { "type": "evidence", "id": "EV_SWAPPED_CARGO" },
-        { "type": "item", "id": "ore_bundle", "amount": 1 },
-        { "type": "flag", "id": "ore_found" },
-        { "type": "quest", "quest": "Q_SMITH_DEBT", "action": "step" },
-        { "type": "message", "text": "Found Bram's ore bundle among the swapped crates." }
+        {
+          "type": "evidence",
+          "id": "EV_SWAPPED_CARGO"
+        },
+        {
+          "type": "item",
+          "id": "ore_bundle",
+          "amount": 1
+        },
+        {
+          "type": "flag",
+          "id": "ore_found"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_SMITH_DEBT",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "Found Bram's ore bundle among the swapped crates."
+        }
       ]
     },
     "supply_ledger": {
       "speaker": "Supply Ledger",
       "prompt": "Examine the ledger",
       "once": true,
-      "cond": { "skill": { "id": "SKILL_SNEAK_INFILTRATION", "min": 2 } },
+      "cond": {
+        "skill": {
+          "id": "SKILL_SNEAK_INFILTRATION",
+          "min": 2
+        }
+      },
       "text": "Sera keeps two ledgers: one for the captain, one for the stores. The second has a torn page and a faint impression of the convoy route. You copy the impression before the lamp gutters.",
       "elseText": "Sera's ledger sits in an iron box. The key hangs at her belt, and her eyes follow you across the depot.",
       "repeatText": "The copied manifest is safe in your coat.",
       "effects": [
-        { "type": "evidence", "id": "EV_LEDGER_COPY" },
-        { "type": "item", "id": "garrison_manifest" },
-        { "type": "flag", "id": "stole_ledger" },
-        { "type": "faction", "faction": "FAC_GREYFORD_GARRISON", "delta": -4 },
-        { "type": "message", "text": "Copied the altered convoy manifest." }
+        {
+          "type": "evidence",
+          "id": "EV_LEDGER_COPY"
+        },
+        {
+          "type": "item",
+          "id": "garrison_manifest"
+        },
+        {
+          "type": "flag",
+          "id": "stole_ledger"
+        },
+        {
+          "type": "faction",
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": -4
+        },
+        {
+          "type": "message",
+          "text": "Copied the altered convoy manifest."
+        }
       ]
     },
     "dock_ledger": {
       "speaker": "Dock Shack",
       "prompt": "Search the shack",
       "once": true,
-      "cond": { "skill": { "id": "SKILL_SNEAK_INFILTRATION", "min": 1 } },
+      "cond": {
+        "skill": {
+          "id": "SKILL_SNEAK_INFILTRATION",
+          "min": 1
+        }
+      },
       "text": "Under a loose board you find a letter sealed with a red thread. Cass's hand is blunt and certain: the convoy route, the changed manifest, and the promise of coin for the ferryman who asks no questions.",
       "elseText": "The shack door is wedged shut with a wet oar. You would need quieter hands to get inside unseen.",
       "repeatText": "You have already taken the red-sashed letter.",
       "effects": [
-        { "type": "evidence", "id": "EV_RED_SASH_LETTER" },
-        { "type": "item", "id": "cass_letter" },
-        { "type": "flag", "id": "found_cass_letter" },
-        { "type": "quest", "quest": "Q_RIVER_DEBT", "action": "step" },
-        { "type": "faction", "faction": "FAC_MIRE_HOLLOW_BAND", "delta": -2 },
-        { "type": "message", "text": "Found Cass's letter in the dock shack." }
+        {
+          "type": "evidence",
+          "id": "EV_RED_SASH_LETTER"
+        },
+        {
+          "type": "item",
+          "id": "cass_letter"
+        },
+        {
+          "type": "flag",
+          "id": "found_cass_letter"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_RIVER_DEBT",
+          "action": "step"
+        },
+        {
+          "type": "faction",
+          "faction": "FAC_MIRE_HOLLOW_BAND",
+          "delta": -2
+        },
+        {
+          "type": "message",
+          "text": "Found Cass's letter in the dock shack."
+        }
       ]
     },
     "dock_crates": {
       "speaker": "Dock Crates",
       "prompt": "Check the crates",
       "once": true,
-      "cond": { "skill": { "id": "SKILL_SNEAK_INFILTRATION", "min": 1 } },
+      "cond": {
+        "skill": {
+          "id": "SKILL_SNEAK_INFILTRATION",
+          "min": 1
+        }
+      },
       "text": "A crate behind the ferry post has been opened and re-nailed. Inside are salt, thread and a purse of coppers — the kind of cargo that never appears on a manifest.",
       "elseText": "The crates are nailed shut and watched by a dockhand with a boat hook.",
       "repeatText": "The dockhand is watching the empty crate now.",
       "effects": [
-        { "type": "item", "id": "trade_goods_bundle" },
-        { "type": "gold", "amount": 8 },
-        { "type": "faction", "faction": "FAC_TOWNFOLK_GREYFORD", "delta": -1 },
-        { "type": "message", "text": "Found a little unmanifested cargo." }
+        {
+          "type": "item",
+          "id": "trade_goods_bundle"
+        },
+        {
+          "type": "gold",
+          "amount": 8
+        },
+        {
+          "type": "faction",
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": -1
+        },
+        {
+          "type": "message",
+          "text": "Found a little unmanifested cargo."
+        }
       ]
     },
     "garrison_orders": {
@@ -112,23 +284,51 @@
       "text": "Garrick's orders are dated before the convoy smoke had cleared. They name the Pinewatch camp as the culprit and authorise a punitive march. Someone wanted a war before the evidence was cold.",
       "repeatText": "The orders still name Pinewatch. The ink is very clean.",
       "effects": [
-        { "type": "evidence", "id": "EV_GARRISON_ORDERS" },
-        { "type": "faction", "faction": "FAC_GREYFORD_GARRISON", "delta": -2 },
-        { "type": "message", "text": "Evidence: the punitive orders predate the investigation." }
+        {
+          "type": "evidence",
+          "id": "EV_GARRISON_ORDERS"
+        },
+        {
+          "type": "faction",
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": -2
+        },
+        {
+          "type": "message",
+          "text": "Evidence: the punitive orders predate the investigation."
+        }
       ]
     },
     "mire_cache_ore": {
       "speaker": "Smuggler Cache",
       "prompt": "Recover the ore",
       "once": true,
-      "cond": { "questActive": "Q_SMITH_DEBT", "notFlag": ["ore_found"] },
+      "cond": {
+        "questActive": "Q_SMITH_DEBT",
+        "notFlag": [
+          "ore_found"
+        ]
+      },
       "text": "Bram's ore sacks are stacked behind a false wall, still tied with the mill's cord. The bandits were waiting for a buyer, not a smith.",
       "repeatText": "The ore is already back with Bram.",
       "effects": [
-        { "type": "item", "id": "ore_bundle" },
-        { "type": "flag", "id": "ore_found" },
-        { "type": "quest", "quest": "Q_SMITH_DEBT", "action": "step" },
-        { "type": "message", "text": "Recovered Bram's ore from the Mire cache." }
+        {
+          "type": "item",
+          "id": "ore_bundle"
+        },
+        {
+          "type": "flag",
+          "id": "ore_found"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_SMITH_DEBT",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "Recovered Bram's ore from the Mire cache."
+        }
       ]
     },
     "mire_cache_gold": {
@@ -138,12 +338,31 @@
       "text": "Behind the eel barrels: a lockbox of mixed coin, a smuggler's key, and a folded letter with a red thread. The Mire band keeps its accounts as carefully as any quartermaster.",
       "repeatText": "The cache has been picked clean.",
       "effects": [
-        { "type": "gold", "amount": 25 },
-        { "type": "item", "id": "old_coin" },
-        { "type": "item", "id": "smuggler_key" },
-        { "type": "evidence", "id": "EV_RED_SASH_LETTER" },
-        { "type": "faction", "faction": "FAC_MIRE_HOLLOW_BAND", "delta": -3 },
-        { "type": "message", "text": "Looted the Mire cache." }
+        {
+          "type": "gold",
+          "amount": 25
+        },
+        {
+          "type": "item",
+          "id": "old_coin"
+        },
+        {
+          "type": "item",
+          "id": "smuggler_key"
+        },
+        {
+          "type": "evidence",
+          "id": "EV_RED_SASH_LETTER"
+        },
+        {
+          "type": "faction",
+          "faction": "FAC_MIRE_HOLLOW_BAND",
+          "delta": -3
+        },
+        {
+          "type": "message",
+          "text": "Looted the Mire cache."
+        }
       ]
     },
     "barrow_tablet": {
@@ -153,10 +372,23 @@
       "text": "The slate is warm under your fingers. Its Ember script shifts when you look away, like coals breathing in a banked fire. Odrin will want to see this.",
       "repeatText": "The niche is empty now.",
       "effects": [
-        { "type": "item", "id": "barrow_tablet" },
-        { "type": "flag", "id": "barrow_tablet_found" },
-        { "type": "quest", "quest": "Q_BARROW_SEAL", "action": "step" },
-        { "type": "message", "text": "Found a warm barrow tablet covered in Ember script." }
+        {
+          "type": "item",
+          "id": "barrow_tablet"
+        },
+        {
+          "type": "flag",
+          "id": "barrow_tablet_found"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_BARROW_SEAL",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "Found a warm barrow tablet covered in Ember script."
+        }
       ]
     },
     "mire_shrine": {
@@ -164,31 +396,70 @@
       "prompt": "Pray at the shrine",
       "once": true,
       "text": [
-        { "cond": { "flag": ["barrow_tablet_found"] }, "text": "The old stone answers the tablet in your coat. Green light runs through the reeds, and the ache in your bones fades. The old gods are listening, or something is." },
-        { "text": "The shrine's face is half under the water. You leave a coin and a prayer. The mire is quiet for a moment, and your wounds close." }
+        {
+          "cond": {
+            "flag": [
+              "barrow_tablet_found"
+            ]
+          },
+          "text": "The old stone answers the tablet in your coat. Green light runs through the reeds, and the ache in your bones fades. The old gods are listening, or something is."
+        },
+        {
+          "text": "The shrine's face is half under the water. You leave a coin and a prayer. The mire is quiet for a moment, and your wounds close."
+        }
       ],
       "repeatText": "The shrine has gone quiet again.",
       "effects": [
-        { "type": "heal" },
-        { "type": "faction", "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 1 },
-        { "type": "message", "text": "The old gods grant a moment's peace." }
+        {
+          "type": "heal"
+        },
+        {
+          "type": "faction",
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 1
+        },
+        {
+          "type": "message",
+          "text": "The old gods grant a moment's peace."
+        }
       ]
     },
     "barrow_seal": {
       "speaker": "The Barrow Seal",
       "prompt": "Study the seal",
       "text": [
-        { "cond": { "flag": ["barrow_tablet_found"] }, "text": "With the tablet in hand the seal's pattern is legible: a warning, a promise, and a door. The dead are not angry. They are waiting." },
-        { "text": "A spiral of chipped runes rings the barrow door. The marks are older than the border and colder than the wind. Something inside is sealed, and the seal is not perfect." }
+        {
+          "cond": {
+            "flag": [
+              "barrow_tablet_found"
+            ]
+          },
+          "text": "With the tablet in hand the seal's pattern is legible: a warning, a promise, and a door. The dead are not angry. They are waiting."
+        },
+        {
+          "text": "A spiral of chipped runes rings the barrow door. The marks are older than the border and colder than the wind. Something inside is sealed, and the seal is not perfect."
+        }
       ]
     },
     "stonebridge_well": {
       "speaker": "The Hamlet Well",
       "prompt": "Look into the well",
       "text": [
-        { "cond": { "outcome": "OUT_DEFAULT_ESCALATION" }, "text": "The well is low and the bucket rope is cut. Someone left a garrison arrow on the stones, and someone else snapped it in half." },
-        { "cond": { "outcome": "OUT_NEGOTIATED_TRUCE" }, "text": "Fresh water, a new rope, and a joint watch posting nailed to the post. Small mercies." },
-        { "text": "Cold water, old stones, and a coin at the bottom that nobody dares fish out. The hamlet's gossip says it is a clan wishing-coin; the garrison says it is evidence." }
+        {
+          "cond": {
+            "outcome": "OUT_DEFAULT_ESCALATION"
+          },
+          "text": "The well is low and the bucket rope is cut. Someone left a garrison arrow on the stones, and someone else snapped it in half."
+        },
+        {
+          "cond": {
+            "outcome": "OUT_NEGOTIATED_TRUCE"
+          },
+          "text": "Fresh water, a new rope, and a joint watch posting nailed to the post. Small mercies."
+        },
+        {
+          "text": "Cold water, old stones, and a coin at the bottom that nobody dares fish out. The hamlet's gossip says it is a clan wishing-coin; the garrison says it is evidence."
+        }
       ]
     },
     "pinewatch_totem": {
@@ -200,15 +471,801 @@
       "speaker": "Mire Paths",
       "prompt": "Read the mire",
       "once": true,
-      "cond": { "skill": { "id": "SKILL_SURVIVAL_TRACKING", "min": 2 } },
+      "cond": {
+        "skill": {
+          "id": "SKILL_SURVIVAL_TRACKING",
+          "min": 2
+        }
+      },
       "text": "You find the safe line through the reeds: solid peat under the yellow grass, deep water under the green. Sedge's stilt marks confirm it. The cave path is shorter than it looks.",
       "elseText": "The reeds all look the same. One wrong step and the mire will take your boot, or worse.",
       "repeatText": "You know the safe line now.",
       "effects": [
-        { "type": "practice", "skill": "SKILL_SURVIVAL_TRACKING", "xp": 15 },
-        { "type": "flag", "id": "mire_shortcut" },
-        { "type": "message", "text": "Learned the safe mire path." }
+        {
+          "type": "practice",
+          "skill": "SKILL_SURVIVAL_TRACKING",
+          "xp": 15
+        },
+        {
+          "type": "flag",
+          "id": "mire_shortcut"
+        },
+        {
+          "type": "message",
+          "text": "Learned the safe mire path."
+        }
       ]
+    },
+    "academy_notice": {
+      "speaker": "Academy Notice Board",
+      "prompt": "Read the notices",
+      "text": "NOTICES: Lessons posted by hall. Ember at dawn bell. Light after bread. Ward after noon. \"Do not feed the wardstone.\"\nA smaller note: \"The Grey Quills seek evidence of old barrow signs.\""
+    },
+    "academy_registry": {
+      "speaker": "Registry Desk",
+      "prompt": "Enrol at Veylcrest",
+      "text": [
+        {
+          "cond": {
+            "flag": [
+              "academy_enrolled"
+            ]
+          },
+          "text": "The registry slate shows your name in fresh chalk. \"Lessons are posted. Do not die in the yard.\""
+        },
+        {
+          "text": "The registrar looks you over. \"Name, origin, and the sense to stop before veil-ache. The Academy teaches, it does not babysit.\""
+        }
+      ],
+      "effects": [
+        {
+          "type": "enrollAcademy"
+        },
+        {
+          "type": "flag",
+          "id": "met_registry"
+        },
+        {
+          "type": "message",
+          "text": "You are entered in the Academy rolls."
+        }
+      ],
+      "repeatText": "Your name is already on the slate."
+    },
+    "academy_library": {
+      "speaker": "Library of the Veil",
+      "prompt": "Study the shelves",
+      "text": "Shelves of copied sigils, travelogues and burnt-margin notes. A Grey Quill map marks the Greyford Marches with a red circle around the Old Barrow.",
+      "effects": [
+        {
+          "type": "practice",
+          "skill": "SKILL_SCHOLARSHIP_LORE",
+          "xp": 18
+        },
+        {
+          "type": "flag",
+          "id": "academy_library_read"
+        },
+        {
+          "type": "message",
+          "text": "You study veil theory and old maps."
+        }
+      ]
+    },
+    "academy_sparring": {
+      "speaker": "Practice Yard",
+      "prompt": "Train at the yard",
+      "text": "Chalk rings, blunt blades and a warded post scarred by ember. Students practice footwork between bells.",
+      "effects": [
+        {
+          "type": "service",
+          "service": "train",
+          "npc": "orin"
+        },
+        {
+          "type": "message",
+          "text": "Master Orin watches your stance."
+        }
+      ]
+    },
+    "arena_board": {
+      "speaker": "Arena Match Board",
+      "prompt": "Read the match board",
+      "text": [
+        {
+          "text": "IRON RING BOUTS\nRookie Bout - 35g purse\nHarbour Nets (Vessara road) - 45g\nShield Night - 80g\nSunbowl Undercard - 90g\nChampion's Challenge - 180g\n\"Win clean. Bleed pretty. Pay your healer.\""
+        }
+      ],
+      "effects": [
+        {
+          "type": "service",
+          "service": "arena"
+        }
+      ]
+    },
+    "arena_craft": {
+      "speaker": "Arena Smithy Bench",
+      "prompt": "Use the bench",
+      "text": "A battered forge-bench with tongs, oil and borrowed tools. Fighters mend blades and harnesses between bouts.",
+      "effects": [
+        {
+          "type": "service",
+          "service": "craft",
+          "station": "forge"
+        }
+      ]
+    },
+    "arena_notice": {
+      "speaker": "Arena Notice",
+      "prompt": "Read the notice",
+      "text": "By order of the Arena Guilds: no blades drawn outside sanctioned bouts. Healers report veil-ache cases to the Light students. Bets settled at Cassia's table."
+    },
+    "caravan_board": {
+      "speaker": "Caravan Notice Board",
+      "prompt": "Read the board",
+      "text": "SAFFRON ROAD NOTICES\nCaravan to Vessara seeks guards.\nWater shares disputed east of Keshmar.\nGrey Quill paying for barrow rubbings.\n\"No ash-preaching in the yard.\""
+    },
+    "caravan_workbench": {
+      "speaker": "Travellers Bench",
+      "prompt": "Use the workbench",
+      "text": "A road-worn workbench: mortar, pan, whetstone, needle. Enough for bench and field craft.",
+      "effects": [
+        {
+          "type": "service",
+          "service": "craft",
+          "station": "bench"
+        }
+      ]
+    },
+    "caravan_shrine": {
+      "speaker": "Roadside Shrine",
+      "prompt": "Pause at the shrine",
+      "text": "A small hearth-stone warm from travellers' hands. Someone left bread and a copper coin for luck.",
+      "effects": [
+        {
+          "type": "heal"
+        },
+        {
+          "type": "message",
+          "text": "You rest a moment by the road shrine."
+        }
+      ]
+    },
+    "sign_stonebridge_road": {
+      "speaker": "Road Sign",
+      "prompt": "Read the road sign",
+      "text": "STONEBRIDGE ROAD\nNorth: Greyford Gate / Frostmere Ridge\nEast: Mire Road (danger)\nSouth: Marvona Arena Road / Saffron Caravan Road\nWest: Mill & River Dock"
+    },
+    "sign_veylcrest_court": {
+      "speaker": "Courtyard Placard",
+      "prompt": "Read the placard",
+      "text": "VEYLCREST ACADEMY COURT\nWest: Gate & Mountain Path (to Barrow Hollow)\nNorth: Lecture Hall / Registry\nEast: Library of the Veil\nSouth: Practice Yard & Dorms"
+    },
+    "sign_marvona_ring": {
+      "speaker": "Arena Ward Sign",
+      "prompt": "Read the sign",
+      "text": "MARVONA ARENA WARD\nNorth: Market Hall / Fighters Barracks\nCenter: The Iron Ring\nSouth: City Gate (to Stonebridge)\n\"No blades outside sanctioned bouts.\""
+    },
+    "sign_saffron_yard": {
+      "speaker": "Caravan Yard Sign",
+      "prompt": "Read the sign",
+      "text": "SAFFRON ROAD CARAVANSERAI\nNorth: Wayfarers Hall / Shrine / Smith Bench\nCenter: Caravan Yard\nSouth: Gate (to Stonebridge)\nEast road: Saffron caravans. West road: Marches."
+    },
+    "bounty_board": {
+      "speaker": "Bounty Board",
+      "prompt": "Check bounty board",
+      "text": [
+        {
+          "cond": {},
+          "text": "The board lists petty thieves and a standing notice: \"Bounties may be cleared at the garrison desk.\""
+        }
+      ],
+      "effects": [
+        {
+          "type": "message",
+          "text": "A clerk nods: pay your debt, or carry it."
+        }
+      ]
+    },
+    "pay_bounty": {
+      "speaker": "Garrison Clerk",
+      "prompt": "Clear bounty",
+      "text": [
+        {
+          "cond": {},
+          "text": "\"If your name is on the slate, coin clears it. If not, move along.\""
+        }
+      ],
+      "effects": [
+        {
+          "type": "payBounty"
+        }
+      ]
+    },
+    "academy_exam": {
+      "speaker": "Exam Slate",
+      "prompt": "Take exam",
+      "text": "The exam slate lists veil-theory questions and a practical ward test.",
+      "effects": [
+        {
+          "type": "academyExam",
+          "id": "exam_apprentice"
+        }
+      ]
+    },
+    "academy_assignment": {
+      "speaker": "Assignment Desk",
+      "prompt": "Submit assignment",
+      "text": "A stack of essays and copied sigils awaits marking.",
+      "effects": [
+        {
+          "type": "academyAssignment",
+          "id": "asgn_first_copy"
+        }
+      ]
+    },
+    "underworld_contact": {
+      "speaker": "Shaded Contact",
+      "prompt": "Talk to contact",
+      "text": "A cloaked fixer whispers: \"Coin moves faster than law. Need heat gone? Work quiet.\"",
+      "effects": [
+        {
+          "type": "message",
+          "text": "The underworld watches, but keeps its distance for now."
+        },
+        {
+          "type": "flag",
+          "id": "met_underworld_contact"
+        }
+      ]
+    },
+    "stable_horse": {
+      "speaker": "Stablemaster",
+      "prompt": "Buy a horse (120g)",
+      "text": "A field horse nickers. \"120 gold and she's yours. Treat her well.\" ",
+      "effects": [
+        {
+          "type": "gold",
+          "amount": -120
+        },
+        {
+          "type": "mount",
+          "mount": "field_horse"
+        },
+        {
+          "type": "flag",
+          "id": "own_horse"
+        },
+        {
+          "type": "message",
+          "text": "You acquire a field horse. Travel is faster on roads."
+        }
+      ]
+    },
+    "camp_cookfire": {
+      "speaker": "Camp Cookfire",
+      "prompt": "Use the camp fire",
+      "text": "A ring of stones and a steady bed of embers. Good for stew, bandages and a moment's warmth.",
+      "effects": [
+        {
+          "type": "service",
+          "service": "craft",
+          "station": "camp"
+        }
+      ]
+    },
+    "realm_chancery": {
+      "speaker": "Realm Chancery Desk",
+      "prompt": "Review realm crises",
+      "text": "A clerk keeps three slates: one for each realm in crisis, one for the actions the crown will fund, and one for standing. \"Words move borders when swords are tired.\"",
+      "effects": [
+        {
+          "type": "service",
+          "service": "politics"
+        }
+      ]
+    },
+    "sestara_embassy": {
+      "speaker": "Sestaran Embassy",
+      "prompt": "Review realm crises",
+      "text": "Silk banners and iron seals. An undersecretary offers a stool and the latest word from the Sunbowl and the outer realms.",
+      "effects": [
+        {
+          "type": "service",
+          "service": "politics"
+        }
+      ]
+    },
+    "fence_marvona": {
+      "speaker": "Iron Ring Fence",
+      "prompt": "Talk to the fence",
+      "text": "A betting-stall runner with quick eyes and quicker hands. \"Everything has a price. Some things have a better one.\"",
+      "effects": [
+        {
+          "type": "service",
+          "service": "fence"
+        }
+      ]
+    },
+    "fence_saffron": {
+      "speaker": "Saffron Road Fence",
+      "prompt": "Talk to the fence",
+      "text": "A back room off the caravanserai yard, all tea and ledger-books. \"Where the manifest ends, my accounts begin.\"",
+      "effects": [
+        {
+          "type": "service",
+          "service": "fence"
+        }
+      ]
+    },
+    "fence_mire": {
+      "speaker": "Mire Ring Fence",
+      "prompt": "Talk to the fence",
+      "text": "A dry hollow behind the smuggler cache. A lantern, a scale and a patient smile. \"Bog-iron, keys, old coin. I buy what the road forgets.\"",
+      "effects": [
+        {
+          "type": "service",
+          "service": "fence"
+        }
+      ]
+    },
+    "mount_board": {
+      "speaker": "Stable Notice",
+      "prompt": "Read the stable notice",
+      "text": "Mounts carry you farther for the same minutes. Dismount when you want to slip through a doorway or stalk a mire path.",
+      "effects": [
+        {
+          "type": "message",
+          "text": "Mounts speed up world travel; field gear stays in your pack."
+        }
+      ]
+    },
+    "travel_guide": {
+      "speaker": "Wayfarer's Guide",
+      "prompt": "Read the wayfarer's guide",
+      "text": "A ladder climbs where a road will not. A boat crosses deep water that would swallow a swimmer. A swimmer crosses with the right training. Loose rock and shallow water only slow a walker.",
+      "effects": [
+        {
+          "type": "message",
+          "text": "Ladders, boats and swimming open new routes in the wilds."
+        }
+      ]
+    },
+    "swim_lessons": {
+      "speaker": "Old Fen, River Hand",
+      "prompt": "Ask about swimming",
+      "text": "An old river hand watches you eye the deep water. 'Kick, breathe, don't fight it. Ten minutes of bruised shins and the river stops being a wall.'",
+      "cond": {
+        "notFlag": [
+          "learned_swim"
+        ]
+      },
+      "elseText": "Old Fen spits into the reeds. 'You already float like a cork. Use it.'",
+      "effects": [
+        {
+          "type": "flag",
+          "id": "learned_swim"
+        },
+        {
+          "type": "unlockTravel",
+          "travel": "swim"
+        },
+        {
+          "type": "message",
+          "text": "Swim unlocked: deep water slows you now, but it no longer bars the way."
+        }
+      ]
+    },
+    "boat_rental": {
+      "speaker": "Marvona Boatman",
+      "prompt": "Rent a skiff",
+      "text": "A sun-browned boatman leans on a painted skiff. 'Twenty coins for the skiff and a pole. Deep channels stop being a problem when you are sitting on top of them.'",
+      "cond": {
+        "notFlag": [
+          "owns_boat"
+        ]
+      },
+      "elseText": "The boatman tips his hat. 'She's a good skiff. Keep her off the rocks.'",
+      "effects": [
+        {
+          "type": "flag",
+          "id": "owns_boat"
+        },
+        {
+          "type": "unlockTravel",
+          "travel": "boat"
+        },
+        {
+          "type": "message",
+          "text": "Boat unlocked: deep water no longer bars the way."
+        }
+      ]
+    },
+    "sign_crownspine_pass": {
+      "speaker": "Crownspine Waymarker",
+      "prompt": "Read the waymarker",
+      "text": "CROWNSPINE PASS — Veylcrest Academy below the west switchback. Wardstone mine ahead: KEEP OUT. By order of Rector Corvane and the Pinewatch wardens.\nChalked underneath: 'The cave is not empty. — T.'"
+    },
+    "pass_windshrine": {
+      "speaker": "Wind Shrine",
+      "prompt": "Kneel at the shrine",
+      "text": "A ring of wind-bitten stones around a shallow dish of meltwater. Someone has left a lace of pine twigs and a copper coin. The wind drops while you kneel, and the ache leaves your bones.",
+      "effects": [
+        {
+          "type": "heal"
+        },
+        {
+          "type": "message",
+          "text": "The wind shrine quiets your aches."
+        },
+        {
+          "type": "flag",
+          "id": "pass_shrine_visited"
+        }
+      ]
+    },
+    "pass_cookfire": {
+      "speaker": "Pass Cookfire",
+      "prompt": "Use the camp fire",
+      "text": "A ring of stones and a steady bed of embers, banked against the mountain wind. Good for stew, bandages and a moment's warmth.",
+      "effects": [
+        {
+          "type": "service",
+          "service": "craft",
+          "station": "camp"
+        }
+      ]
+    },
+    "pass_survey_pack": {
+      "speaker": "Torn Survey Pack",
+      "prompt": "Search the survey pack",
+      "cond": {
+        "notFlag": [
+          "survey_pack"
+        ]
+      },
+      "text": "A surveyor's pack, half-buried in pine needles. The straps were cut, not gnawed. A brass compass and two days of dried rations remain.",
+      "elseText": "Nothing else is left in the pack but pine needles and torn canvas.",
+      "effects": [
+        {
+          "type": "flag",
+          "id": "survey_pack"
+        },
+        {
+          "type": "evidence",
+          "id": "EV_FROST_SURVEY"
+        },
+        {
+          "type": "item",
+          "id": "travel_ration",
+          "amount": 2
+        },
+        {
+          "type": "quest",
+          "quest": "Q_CROWNSPINE_FROST",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "You recover Tobin's survey pack. Boot prints lead toward the cave mouth."
+        }
+      ]
+    },
+    "pass_survey_notes": {
+      "speaker": "Survey Notes",
+      "prompt": "Read the survey notes",
+      "cond": {
+        "notFlag": [
+          "survey_notes"
+        ]
+      },
+      "text": "Wedged under a cairn at the cave mouth: a waxed slate in a hurried hand. 'Ash-preachers on the pass — they are not digging for ore. They are listening to the wards. If we do not come back, tell Tobin the door is singing.'",
+      "elseText": "The cairn still holds the slate's wax dust. Tobin has the notes now.",
+      "effects": [
+        {
+          "type": "flag",
+          "id": "survey_notes"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_CROWNSPINE_FROST",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "You found the surveyor's notes at the cave mouth."
+        }
+      ]
+    },
+    "wardstone_shard": {
+      "speaker": "Wardstone Shard",
+      "prompt": "Take the ward-shard",
+      "cond": {
+        "notFlag": [
+          "got_ward_shard"
+        ]
+      },
+      "text": "A shard of pale wardstone the size of a knife-blade, still humming with cold light. The wall behind it has been scratched away from the inside.",
+      "elseText": "The alcove is empty save for a faint ring of chalk dust where the shard rested.",
+      "effects": [
+        {
+          "type": "item",
+          "id": "ward_shard"
+        },
+        {
+          "type": "flag",
+          "id": "got_ward_shard"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_WARDSTONE_FLICKER",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "You take a humming ward-shard from the nook."
+        }
+      ]
+    },
+    "depths_inscription": {
+      "speaker": "Ward Inscription",
+      "prompt": "Read the inscription",
+      "cond": {
+        "notFlag": [
+          "read_depths_inscription"
+        ],
+        "flag": [
+          "got_ward_shard"
+        ]
+      },
+      "text": "The shard in your hand lights the old script: 'A WARD IS A PROMISE KEPT. WHAT THE QUARRY WOKE, THE WARDEN KEEPS. BREAK NOT THE CHALK.' Beneath, newer scratches: the Kindled have been here, reading it aloud.",
+      "elseText": "Old ward-script runs under the ice. Without a ward-light of its own, the letters stay dark.",
+      "effects": [
+        {
+          "type": "flag",
+          "id": "read_depths_inscription"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_WARDSTONE_FLICKER",
+          "action": "step"
+        },
+        {
+          "type": "practice",
+          "skill": "SKILL_SCHOLARSHIP_LORE",
+          "xp": 8
+        },
+        {
+          "type": "message",
+          "text": "You read the ward inscription by shard-light."
+        }
+      ]
+    },
+    "depths_vault_cache": {
+      "speaker": "Sealed Vault",
+      "prompt": "Open the vault coffer",
+      "once": true,
+      "text": "Beyond the deep basin, a dry stone alcove holds a coffer wrapped in oilcloth. Inside: minted coin and a stoppered draught, untouched by the damp.",
+      "repeatText": "The vault coffer stands open and empty. The deep water behind you is still.",
+      "effects": [
+        {
+          "type": "gold",
+          "amount": 60
+        },
+        {
+          "type": "item",
+          "id": "mana_draught"
+        },
+        {
+          "type": "flag",
+          "id": "depths_vault_open"
+        },
+        {
+          "type": "message",
+          "text": "You recover the vault's untouched coffer."
+        }
+      ]
+    },
+    "sign_brass_gate": {
+      "speaker": "Brass Gate Milestone",
+      "prompt": "Read the milestone",
+      "text": "BRASS GATE ROAD — Marvona two hours west. Water-scribes' station and Saffron Dunes east. Aqueduct stair south.\nA legion seal has been stamped over older lettering: 'TRAVEL BY DAY. REPORT ASH-PREACHERS TO THE LEGATE.'"
+    },
+    "ash_preacher_lectern": {
+      "speaker": "Ash-Stained Lectern",
+      "prompt": "Examine the lectern",
+      "text": "A camp lectern of blackened oak, its top scorched in the shape of a flame. The pages pinned beneath are charcoal rubbings of Wardstone script, each underlined in red: 'THE WARD IS A PROMISE. FIRE KEEPS ITS WORD.'"
+    },
+    "brass_oasis_well": {
+      "speaker": "Road Oasis",
+      "prompt": "Rest by the oasis",
+      "text": "Reeds and cold water in the shade of a broken sandstone lip. A bucket on a rope waits for hands that still remember the road's manners.",
+      "effects": [
+        {
+          "type": "heal"
+        },
+        {
+          "type": "message",
+          "text": "You wash the dust from your face and rest by the oasis."
+        },
+        {
+          "type": "flag",
+          "id": "brass_oasis_rested"
+        }
+      ]
+    },
+    "brass_ruins_stele": {
+      "speaker": "Brass Gate Stele",
+      "prompt": "Read the stele",
+      "text": "The old gate stele still stands between two broken pillars: 'AND THE TWO GATES SHALL KNOW EACH OTHER BY THE ROAD BETWEEN.' Someone has chiselled a flame beneath it, fresh and bright."
+    },
+    "brass_kindled_cipher": {
+      "speaker": "Kindled Cipher",
+      "prompt": "Take the brass cipher",
+      "cond": {
+        "notFlag": [
+          "got_ash_cipher"
+        ]
+      },
+      "text": "Wedged into a ruined pillar: a brass cipher-slate, its teeth cut to match Wardstone signs. It reads like a hymn and a set of directions at once.",
+      "elseText": "The shattered pillar where the cipher sat is only rubble now.",
+      "effects": [
+        {
+          "type": "item",
+          "id": "ash_cipher"
+        },
+        {
+          "type": "flag",
+          "id": "got_ash_cipher"
+        },
+        {
+          "type": "evidence",
+          "id": "EV_KINDLED_CIPHER"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_BRASS_KINDLED",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "You recover a Kindled brass cipher."
+        }
+      ]
+    },
+    "aqueduct_inscription": {
+      "speaker": "Aqueduct Dedication",
+      "prompt": "Read the dedication",
+      "text": "A marble dedication, its letters filled with green silt: 'VESSA'S THANKS TO THE FRONTIER. DRINK, AND REMEMBER THE ROAD.' Beneath, a fresh charcoal mark: a flame over the deep basin."
+    },
+    "aqueduct_hoard": {
+      "speaker": "Flooded Vault",
+      "prompt": "Open the vault strongbox",
+      "once": true,
+      "text": "Beyond the flooded basin, a dry plinth holds a bronze strongbox. The lock is corroded but yields; legion coin and a sealed draught sit inside.",
+      "repeatText": "The strongbox lid is open and empty. Water laps at the edge of the dry plinth.",
+      "effects": [
+        {
+          "type": "gold",
+          "amount": 80
+        },
+        {
+          "type": "item",
+          "id": "mana_draught"
+        },
+        {
+          "type": "flag",
+          "id": "aqueduct_hoard_open"
+        },
+        {
+          "type": "message",
+          "text": "You open the flooded vault's strongbox."
+        }
+      ]
+    },
+    "aqueduct_kindled_mark": {
+      "speaker": "Kindled Fire-Mark",
+      "prompt": "Examine the fire-mark",
+      "cond": {
+        "notFlag": [
+          "aqueduct_mark"
+        ]
+      },
+      "text": "A charcoal flame three spans high on the cistern wall, circled in ash. Inside the circle, a scrawled line: 'THE DEEP WATER KEEPS THE OLD DOOR. WE HAVE ONLY TO ASK IT NICELY.'",
+      "elseText": "The charcoal flame on the cistern wall has already been copied into your notes.",
+      "effects": [
+        {
+          "type": "flag",
+          "id": "aqueduct_mark"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_BRASS_KINDLED",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "You copy the Kindled fire-mark and its message."
+        }
+      ]
+    },
+    "sign_saffron_dunes": {
+      "speaker": "Dune Trail Post",
+      "prompt": "Read the trail post",
+      "text": "SAFFRON DUNES — Water-scribes' station east. Oasis pool: DEEP CENTRE, DO NOT SWIM ALONE. Raider tent sighted beyond the south ridge.\nA caravan hand has added: 'Boat or strong arm, or stay on the sand.'"
+    },
+    "dune_island_cache": {
+      "speaker": "Oasis Island Spring",
+      "prompt": "Cleanse the spring with the well-seal",
+      "cond": {
+        "questActive": "Q_SAFFRON_WELLS",
+        "flag": [
+          "got_well_seal"
+        ],
+        "notFlag": [
+          "oasis_cleansed"
+        ]
+      },
+      "text": "The island spring is warm as a fever and greasy to the touch. You press the fired-clay well-seal into the sand at its lip. The seal cracks; cold water pushes up through the wound and the pool clears from the centre outward.",
+      "elseText": "The island spring is clear and cold. Mud and ash from the cleansing still stain the sand at its lip.",
+      "effects": [
+        {
+          "type": "removeItem",
+          "id": "well_seal"
+        },
+        {
+          "type": "flag",
+          "id": "oasis_cleansed"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_SAFFRON_WELLS",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "You cleanse the oasis spring with the well-seal."
+        }
+      ]
+    },
+    "raider_camp_ledger": {
+      "speaker": "Raider Ledger Chest",
+      "prompt": "Search the raider ledger chest",
+      "cond": {
+        "notFlag": [
+          "got_well_seal"
+        ]
+      },
+      "text": "Under a pile of empty waterskins: a salt-stained ledger and a fired-clay seal stamped with a Kindled flame. The last entry reads 'Delivered to the deep pool. The water will turn, and the caravans will pay for clean.'",
+      "elseText": "The ledger chest is splintered and empty now; only salt and ash remain.",
+      "effects": [
+        {
+          "type": "item",
+          "id": "well_seal"
+        },
+        {
+          "type": "flag",
+          "id": "got_well_seal"
+        },
+        {
+          "type": "evidence",
+          "id": "EV_OASIS_TALISMAN"
+        },
+        {
+          "type": "quest",
+          "quest": "Q_SAFFRON_WELLS",
+          "action": "step"
+        },
+        {
+          "type": "message",
+          "text": "You recover the Kindled well-seal from the raider camp."
+        }
+      ]
+    },
+    "dune_ruins_rubbing": {
+      "speaker": "Water-Scribes' Relief",
+      "prompt": "Study the relief",
+      "text": "A carved relief shows the oasis pool with a sealed spring at its heart. The old water-scribes marked the island as the pool's 'throat' — and a flame-sign scratched beside it is fresh. Someone has been using the deep pool as a hiding place."
     }
   },
   "triggers": {
@@ -216,64 +1273,128 @@
       "map": "greyford",
       "onEnter": true,
       "once": true,
-      "effects": [{ "type": "flag", "id": "arrived_greyford" }],
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_greyford"
+        }
+      ],
       "message": "Greyford's gate closes behind you. The town smells of rain, smoke and rumour."
     },
     "arrive_stonebridge": {
       "map": "stonebridge",
       "onEnter": true,
       "once": true,
-      "effects": [{ "type": "flag", "id": "arrived_stonebridge" }],
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_stonebridge"
+        }
+      ],
       "message": "Stonebridge Hamlet: a mill wheel, wet fields and too many empty carts."
     },
     "arrive_frostmere": {
       "map": "frostmere",
       "onEnter": true,
       "once": true,
-      "effects": [{ "type": "flag", "id": "arrived_frostmere" }],
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_frostmere"
+        }
+      ],
       "message": "The ridge wind carries pine smoke and the smell of burnt canvas."
     },
     "arrive_barrow_hollow": {
       "map": "barrow_hollow",
       "onEnter": true,
       "once": true,
-      "effects": [{ "type": "flag", "id": "arrived_barrow_hollow" }],
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_barrow_hollow"
+        }
+      ],
       "message": "The standing stones lean against a sky the colour of old iron. The barrow door waits."
     },
     "arrive_mire": {
       "map": "mire",
       "onEnter": true,
       "once": true,
-      "effects": [{ "type": "flag", "id": "arrived_mire" }],
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_mire"
+        }
+      ],
       "message": "The mire breathes under the stilts. Somewhere to the east, someone is watching."
     },
     "spark_dock_fire_notice": {
       "map": "greyford",
       "onEnter": true,
-      "cond": { "flag": ["spark_dock_fire"], "notFlag": ["heard_dock_fire"] },
+      "cond": {
+        "flag": [
+          "spark_dock_fire"
+        ],
+        "notFlag": [
+          "heard_dock_fire"
+        ]
+      },
       "effects": [
-        { "type": "flag", "id": "heard_dock_fire" },
-        { "type": "tension", "delta": 2 }
+        {
+          "type": "flag",
+          "id": "heard_dock_fire"
+        },
+        {
+          "type": "tension",
+          "delta": 2
+        }
       ],
       "message": "A crowd stands around the burnt dock shack. The garrison is asking questions; the ferryman is nowhere."
     },
     "spark_gate_standoff_notice": {
       "map": "greyford",
       "onEnter": true,
-      "cond": { "flag": ["spark_gate_standoff"], "notFlag": ["heard_gate_standoff"] },
+      "cond": {
+        "flag": [
+          "spark_gate_standoff"
+        ],
+        "notFlag": [
+          "heard_gate_standoff"
+        ]
+      },
       "effects": [
-        { "type": "flag", "id": "heard_gate_standoff" },
-        { "type": "tension", "delta": 2 }
+        {
+          "type": "flag",
+          "id": "heard_gate_standoff"
+        },
+        {
+          "type": "tension",
+          "delta": 2
+        }
       ],
       "message": "The gate is ringed with clan spears and garrison shields. Nobody has drawn blood yet."
     },
     "spark_mire_raid_notice": {
       "map": "stonebridge",
       "onEnter": true,
-      "cond": { "flag": ["spark_mire_raid"], "notFlag": ["heard_mire_raid"] },
+      "cond": {
+        "flag": [
+          "spark_mire_raid"
+        ],
+        "notFlag": [
+          "heard_mire_raid"
+        ]
+      },
       "effects": [
-        { "type": "flag", "id": "heard_mire_raid" },
-        { "type": "tension", "delta": 2 }
+        {
+          "type": "flag",
+          "id": "heard_mire_raid"
+        },
+        {
+          "type": "tension",
+          "delta": 2
+        }
       ],
       "message": "A burnt cart smoulders on the south road. Clan-marked arrows lie in the ashes, too clean to be real."
     },
@@ -281,36 +1402,106 @@
       "map": "greyford",
       "onEnter": true,
       "once": true,
-      "cond": { "outcome": "OUT_GARRISON_ORDER" },
+      "cond": {
+        "outcome": "OUT_GARRISON_ORDER"
+      },
       "message": "Garrison patrols march the market. Clan colours are gone from the Hart, and every cart is stopped at the gate."
     },
     "outcome_clan_notice": {
       "map": "greyford",
       "onEnter": true,
       "once": true,
-      "cond": { "outcome": "OUT_CLAN_JUSTICE" },
+      "cond": {
+        "outcome": "OUT_CLAN_JUSTICE"
+      },
       "message": "Pinewatch axes stand at the gate. Garrison soldiers keep to their hall, and the market speaks in northern accents."
     },
     "outcome_truce_notice": {
       "map": "greyford",
       "onEnter": true,
       "once": true,
-      "cond": { "outcome": "OUT_NEGOTIATED_TRUCE" },
+      "cond": {
+        "outcome": "OUT_NEGOTIATED_TRUCE"
+      },
       "message": "Garrison and clan guards share the market watch. Carts are moving again, and Mira is pouring for both colours."
     },
     "outcome_chaos_notice": {
       "map": "greyford",
       "onEnter": true,
       "once": true,
-      "cond": { "outcome": "OUT_CHAOS_EXPLOITED" },
+      "cond": {
+        "outcome": "OUT_CHAOS_EXPLOITED"
+      },
       "message": "Men in red swagger through the market. Shutters stay closed, prices are chalked high, and the gate guards look away."
     },
     "outcome_escalation_notice": {
       "map": "greyford",
       "onEnter": true,
       "once": true,
-      "cond": { "outcome": "OUT_DEFAULT_ESCALATION" },
+      "cond": {
+        "outcome": "OUT_DEFAULT_ESCALATION"
+      },
       "message": "Smoke hangs over the south road. The market is half-empty, the shrine is full, and every gate has a spear behind it."
+    },
+    "arrive_crownspine_pass": {
+      "map": "crownspine_pass",
+      "onEnter": true,
+      "once": true,
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_crownspine_pass"
+        }
+      ],
+      "message": "Crownspine Pass: wind, packed snow and a cave mouth that should not be humming."
+    },
+    "arrive_wardstone_depths": {
+      "map": "wardstone_depths",
+      "onEnter": true,
+      "once": true,
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_wardstone_depths"
+        }
+      ],
+      "message": "The Wardstone Depths breathe cold around you. Somewhere ahead, chalk-light flickers on old stone."
+    },
+    "arrive_brass_gate": {
+      "map": "brass_gate",
+      "onEnter": true,
+      "once": true,
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_brass_gate"
+        }
+      ],
+      "message": "Brass Gate Road: sun-bleached stone, dust on your tongue and the smell of a cold brazier burning."
+    },
+    "arrive_sunken_aqueduct": {
+      "map": "sunken_aqueduct",
+      "onEnter": true,
+      "once": true,
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_sunken_aqueduct"
+        }
+      ],
+      "message": "The Sunken Aqueduct: dripping marble, still water and the echo of something chanting far off."
+    },
+    "arrive_saffron_dunes": {
+      "map": "saffron_dunes",
+      "onEnter": true,
+      "once": true,
+      "effects": [
+        {
+          "type": "flag",
+          "id": "arrived_saffron_dunes"
+        }
+      ],
+      "message": "Saffron Dunes: the oasis glints green in the heat, and a deep ring of water guards its island."
     }
   }
 }

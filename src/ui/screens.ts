@@ -255,6 +255,7 @@ export function settingsItems(s: Settings): MenuItem[] {
     { label: "SFX Volume", value: `${Math.round(s.sfxVolume * 100)}%` },
     { label: "Music Volume", value: `${Math.round(s.musicVolume * 100)}%` },
     { label: "Show FPS", value: s.showFps ? "ON" : "OFF" },
+    { label: "Text Outline", value: s.textContrast ? "ON" : "OFF" },
     { label: "Back", value: "" },
   ];
 }
@@ -264,9 +265,9 @@ export function drawSettingsScreen(fb: Framebuffer, font: UiSheet, s: Settings, 
   fb.fillRect(0, 0, SCREEN_W, 22, pal(RAMP.GREY, 2));
   fb.fillRect(0, 22, SCREEN_W, 1, pal(RAMP.GOLD, 7));
   drawText(fb, font, "SETTINGS", 160, 7, { color: COL.goldBright, align: "center" });
-  const panel = drawPanel(fb, 34, 44, 252, 104);
+  const panel = drawPanel(fb, 34, 40, 252, 120);
   const items = settingsItems(s);
-  drawMenuList(fb, font, items, index, panel.x + panel.w / 2, panel.y + 14, 18, panel.w - 16);
+  drawMenuList(fb, font, items, index, panel.x + panel.w / 2, panel.y + 12, 17, panel.w - 16);
   const help =
     index === 0
       ? "LEFT / RIGHT: adjust mouse sensitivity."
@@ -276,9 +277,11 @@ export function drawSettingsScreen(fb: Framebuffer, font: UiSheet, s: Settings, 
           ? "LEFT / RIGHT: adjust music volume."
           : index === 3
             ? "LEFT / RIGHT / ENTER: toggle the FPS counter."
-            : "ENTER or ESC: return to the previous menu.";
-  drawWrapped(fb, font, help, 40, 160, 240, 10, { color: COL.grey });
-  drawText(fb, font, "UP/DOWN select    LEFT/RIGHT adjust", 160, 186, { color: COL.dim, align: "center" });
+            : index === 4
+              ? "LEFT / RIGHT / ENTER: toggle high-contrast text outline."
+              : "ENTER or ESC: return to the previous menu.";
+  drawWrapped(fb, font, help, 40, 166, 240, 10, { color: COL.light });
+  drawText(fb, font, "UP/DOWN select    LEFT/RIGHT adjust", 160, 190, { color: COL.grey, align: "center" });
 }
 
 // ---------------------------------------------------------------------------

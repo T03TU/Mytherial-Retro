@@ -146,6 +146,11 @@ export function drawHud(fb: Framebuffer, atlas: ArtAtlas, rt: GameRuntime, wr?: 
   }
   // Keep the most recent lines that fit in the rows above the HUD.
   const visible = msgLines.slice(wr ? -6 : -8);
+  if (visible.length > 0) {
+    const maxW = Math.max(...visible.map((ln) => textWidth(font, ln.text)));
+    fb.fillRect(3, msgTop - 2, Math.min(SCREEN_W - 6, maxW + 8), visible.length * 9 + 4, pal(RAMP.GREY, 0));
+    fb.fillRect(3, msgTop - 2, 1, visible.length * 9 + 4, pal(RAMP.GOLD, 6));
+  }
   visible.forEach((ln, row) => drawText(fb, font, ln.text, 6, msgTop + row * 9, { color: ln.color }));
 
   // ---- Banner ----
@@ -185,6 +190,18 @@ export function drawHud(fb: Framebuffer, atlas: ArtAtlas, rt: GameRuntime, wr?: 
     fb.fillRect(bx, 143, tw + 8, 13, pal(RAMP.GREY, 0));
     fb.outlineRect(bx, 143, tw + 8, 13, pal(RAMP.GOLD, 6));
     drawText(fb, font, prompt, SCREEN_W / 2, 146, { color: COL.goldBright, align: "center" });
+  }
+
+  // ---- Area/street label (navigation aid) ----
+  if (wr && !wr.reading && !wr.dialogue) {
+    const area = wr.nearbyLocationName();
+    if (area) {
+      const label = area.toUpperCase().slice(0, 28);
+      const tw = Math.min(140, textWidth(font, label));
+      fb.fillRect(SCREEN_W - 6 - tw, 154, tw + 6, 13, pal(RAMP.GREY, 0));
+      fb.fillRect(SCREEN_W - 6 - tw, 154, 1, 13, pal(RAMP.GOLD, 6));
+      drawText(fb, font, label, SCREEN_W - 4, 158, { color: COL.sand, align: "right", maxWidth: 140 });
+    }
   }
 }
 

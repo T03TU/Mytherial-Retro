@@ -20,7 +20,7 @@ test("art manifest covers textures, sprites, UI and weapon overlays used by the 
   const art = readManifest<ArtManifest>("assets/art/manifest.json");
   assert.equal(art.version, 1);
   const textures = Object.keys(art.textures);
-  assert.equal(textures.length, 45);
+  assert.equal(textures.length, 49);
   for (const req of [
     "wall_brick_grey", "wall_brick_moss", "wall_crypt", "wall_wood", "wall_iron", "wall_banner", "wall_skull", "wall_rock",
     "door_wood", "door_gold", "door_secret", "switch_off", "switch_on",
@@ -30,6 +30,8 @@ test("art manifest covers textures, sprites, UI and weapon overlays used by the 
     "floor_grass", "floor_reed", "floor_marsh", "floor_snow", "floor_snow_path", "floor_pine", "floor_ice",
     "floor_barrow", "floor_cave", "wall_plaster", "wall_hedge", "wall_palisade", "wall_pine", "wall_snow_rock",
     "wall_reeds", "wall_barrow", "sky_marches",
+    // M3 regional textures (Sestara marble, Sarvandi sand and sandstone).
+    "floor_sand", "wall_sandstone", "floor_marble", "wall_marble",
   ]) {
     assert.ok(art.textures[req], `texture ${req}`);
     assert.match(art.textures[req]!.file, /^textures\/.+\.png$/);

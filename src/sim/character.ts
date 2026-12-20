@@ -3,6 +3,8 @@
  */
 import type { BackgroundDef, OriginId, SkillId, WorldContent } from "./content.ts";
 import { createSkillState, type SkillState } from "./skills.ts";
+import { cloneSchoolState, createSchoolState, type SchoolState } from "./spells.ts";
+import { defaultKnownRecipes, defaultUpgrades, ensureUpgrades, type EquipmentUpgrades } from "./crafting.ts";
 
 export interface AppearanceState {
   gender: string;
@@ -29,6 +31,20 @@ export interface CharacterState {
   skills: SkillState;
   lead: string;
   created: boolean;
+  /** M3: known recipe ids. */
+  recipes: string[];
+  /** M3: companion NPC ids currently following the player. */
+  companions: string[];
+  /** M3: owned mount ids / tokens. */
+  mounts: string[];
+  /** M3: active mount id, or null. */
+  activeMount: string | null;
+  /** M3: unlocked travel modes/keys (boat, swim, ladder, etc.). */
+  travel: string[];
+  /** M3: per-school spell mastery (rank + xp). */
+  schools: SchoolState;
+  /** M3: crafted equipment upgrade tiers (melee/ranged/armor/focus, 0..3). */
+  equipment: EquipmentUpgrades;
 }
 
 export interface CharacterOptions {
@@ -69,6 +85,13 @@ export function createCharacter(content: WorldContent, opts: CharacterOptions): 
     skills,
     lead: bg.lead,
     created: true,
+    recipes: defaultKnownRecipes(content),
+    companions: [],
+    mounts: [],
+    activeMount: null,
+    travel: [],
+    schools: createSchoolState(),
+    equipment: defaultUpgrades(),
   };
 }
 
@@ -135,6 +158,13 @@ export function cloneCharacter(c: CharacterState): CharacterState {
     weapons: [...c.weapons],
     spells: [...c.spells],
     skills: { levels: { ...c.skills.levels }, xp: { ...c.skills.xp } },
+    recipes: [...(c.recipes ?? [])],
+    companions: [...(c.companions ?? [])],
+    mounts: [...(c.mounts ?? [])],
+    travel: [...(c.travel ?? [])],
+    activeMount: c.activeMount ?? null,
+    schools: cloneSchoolState(c.schools),
+    equipment: { ...ensureUpgrades(c) },
   };
 }
 

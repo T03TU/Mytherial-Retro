@@ -1,0 +1,87 @@
+# name: wardstone_depths
+# title: The Wardstone Depths
+# mood: dark
+# sky: sky_marches
+# par: 1100
+
+// MYTHERIAL RETRO — M3 Crownspine Mountains dungeon. Deep water in the east vault needs swimming or a boat.
+
+[zones]
+cave = wall:wall_rock
+chamber = wall:wall_barrow
+
+[legend]
+r = floor:floor_cave ceil:ceil_rock floorH:0 ceilH:112 light:0.34 zone:cave
+c = floor:floor_cave ceil:ceil_rock floorH:0 ceilH:104 light:0.28 zone:cave flicker
+i = floor:floor_ice ceil:ceil_rock floorH:0 ceilH:116 light:0.46 zone:cave
+b = floor:floor_barrow ceil:ceil_rock floorH:0 ceilH:124 light:0.42 zone:chamber
+w = floor:water_0 ceil:ceil_rock floorH:-16 ceilH:112 light:0.36 zone:cave anim:water water
+W = floor:water_0 ceil:ceil_rock floorH:-48 ceilH:112 light:0.32 zone:cave anim:water water
+
+[things]
+player_start 6 25 angle:0
+spawn_point 6 25 id:from_crownspine_pass angle:0
+portal 4 25 to:crownspine_pass spawn:from_wardstone_depths
+interact 10 5 id:wardstone_shard
+interact 24 10 id:depths_inscription
+interact 37 9 id:depths_vault_cache
+skeleton 17 17
+ghoul 19 19
+spider 13 11
+spider 21 9
+cultist 23 12
+ghoul 15 12
+spider 32 9
+ghoul 37 10
+ghoul 36 8
+cultist 11 6
+warden 34 23
+skeleton 29 21
+cultist 38 25
+chest 14 5
+chest 31 25
+barrel 35 21
+bones 22 11
+torch 8 22
+torch 10 24
+torch 18 15
+torch 18 20
+torch 12 9
+torch 16 9
+torch 36 9
+torch 29 21
+torch 36 25
+brazier 28 22
+brazier 38 24
+
+[map]
+############################################
+############################################
+############################################
+############################################
+########cccccccc############################
+########cccccccc############################
+########cccccccc############################
+########cccccccc############################
+##########iiciiiiiiiiiiiii#####cccWbbbb#####
+##########iwwiiiiiiiiiiiii#####cccWbbbb#####
+##########iwwiiiiiiiiiiiirrrrrrcccWbbbb#####
+##########iiiiiiiiiiiiiiii#####cccWbbbb#####
+##########iiiiiiiiiiiiiiii#####cccWbbbb#####
+##########iiiiiiiiiiiiiiii##################
+#################rrr########################
+#################rrr########################
+#################rrr########################
+#################rrr########################
+#################rrr########################
+#################rrr########################
+#################rrr#######bbbbbbbbbbbbb####
+####rrrrrrrrrr###rrr#######bbbbbbbbbbbbb####
+####rrrrrrrrrrrrrrrrr######bbb#bbbbb#bbb####
+####rrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbbbbb####
+####rrrrrrrrrrrrrrrrr######bbbbbbbbbbbbb####
+####rrrrrrrrrrrrrrrrr######bbbbbbbbbbbbb####
+####rrrrrrrrrr#############bbb#bbbbb#bbb####
+###########################bbbbbbbbbbbbb####
+############################################
+############################################

@@ -9,7 +9,7 @@ import type { SimEvent } from "../src/sim/events.ts";
 
 const content = loadWorldContent();
 
-function makeSim(seed = "m2-test", background = "soldier", origin: "west" | "north" = "west"): WorldSim {
+function makeSim(seed = "m2-test", background = "soldier", origin: import("../src/sim/content.ts").OriginId = "west"): WorldSim {
   const sim = new WorldSim(content, seed);
   sim.newCharacter({
     name: "Tester",

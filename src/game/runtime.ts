@@ -205,6 +205,15 @@ export interface WorldInteract {
   angle: number;
 }
 
+/** A climbable ladder: using it places the player at the named spawn point on the same map. */
+export interface WorldLadder {
+  x: number;
+  y: number;
+  /** Spawn point id to arrive at (on this map). */
+  spawn: string;
+  angle: number;
+}
+
 export interface Projectile {
   id: number;
   owner: "player" | "enemy";
@@ -370,6 +379,14 @@ export class GameRuntime {
   interactPoints: WorldInteract[] = [];
   /** World NPC/patrol billboards (positioned by WorldRuntime). */
   npcs: NpcBillboard[] = [];
+  /** Climbable ladders parsed from `ladder` map things. */
+  ladders: WorldLadder[] = [];
+  /** Field traversal modifiers mirrored from the WorldSim. */
+  mountSpeedMul = 1;
+  canSwim = false;
+  hasBoat = false;
+  /** Throttle for the "water too deep" hint. */
+  private deepWaterHint = 0;
   /** Called at the end of tryUse when no door/switch consumed the press. */
   onUse: (() => void) | null = null;
   /** Called whenever an enemy is killed (for world kill tracking / encounters). */
@@ -415,6 +432,8 @@ export class GameRuntime {
         this.portals.push({ x: t.x, y: t.y, to: t.props.to ?? "", spawn: t.props.spawn ?? "", angle: t.angle });
       } else if (t.kind === "interact") {
         this.interactPoints.push({ id: t.props.id ?? "", x: t.x, y: t.y, angle: t.angle });
+      } else if (t.kind === "ladder") {
+        this.ladders.push({ x: t.x, y: t.y, spawn: t.props.spawn ?? t.props.to ?? "", angle: t.angle });
       } else if (t.kind in ENEMIES) {
         const e = this.spawnEnemy(t.kind as EnemyKind, t.x, t.y, t.z, {
           ambush: t.props.ambush === "1" || t.props.ambush === "true",
@@ -652,6 +671,7 @@ export class GameRuntime {
     this.time += dt;
     this.combatHeat = Math.max(0, this.combatHeat - dt);
     this.hintCooldown = Math.max(0, this.hintCooldown - dt);
+    this.deepWaterHint = Math.max(0, this.deepWaterHint - dt);
 
     this.level.update(dt, (sid) => this.isDoorBlocked(sid));
     this.updatePlayer(dt, input);
@@ -733,6 +753,7 @@ export class GameRuntime {
     let maxSpeed: number = input.run && !input.walk ? PLAYER.runSpeed : PLAYER.walkSpeed;
     if (p.crouch) maxSpeed = PLAYER.crouchSpeed;
     if (inWater) maxSpeed *= PLAYER.waterFactor;
+    else if (!p.crouch) maxSpeed *= this.mountSpeedMul;
     const accel = p.onGround ? PLAYER.accel : PLAYER.airAccel;
     if (wl > 0) {
       p.vx += (wx * maxSpeed - p.vx) * Math.min(1, accel * dt);
@@ -745,9 +766,32 @@ export class GameRuntime {
     }
 
     const height = this.playerHeight();
+    const prevX = p.x;
+    const prevY = p.y;
     const moved = moveCircle(level, p.x, p.y, PLAYER.radius, p.z, height, PLAYER.stepUp, p.vx * dt, p.vy * dt);
-    p.x = moved.x;
-    p.y = moved.y;
+    let nextX = moved.x;
+    let nextY = moved.y;
+    // Deep water (floor at or below -32) blocks wading unless the player can swim or has a boat.
+    if (!this.canSwim && !this.hasBoat) {
+      const triedSid = level.sectorAtPoint(nextX, nextY);
+      if (triedSid >= 0) {
+        const tried = level.sectors[triedSid]!;
+        const nowDeep = (tried.flags & SECTOR_WATER) !== 0 && tried.floorZ <= -32;
+        const wasDeep = sidBefore >= 0 && (level.sectors[sidBefore]!.flags & SECTOR_WATER) !== 0 && level.sectors[sidBefore]!.floorZ <= -32;
+        if (nowDeep && !wasDeep) {
+          nextX = prevX;
+          nextY = prevY;
+          p.vx *= 0.15;
+          p.vy *= 0.15;
+          if (this.deepWaterHint <= 0 && wl > 0) {
+            this.deepWaterHint = 3.2;
+            this.addMessage("The water drops away too deep to wade. Learn to swim or find a boat.", 3.4);
+          }
+        }
+      }
+    }
+    p.x = nextX;
+    p.y = nextY;
 
     // Jump / gravity / floor following.
     const sid = level.sectorAtPoint(p.x, p.y);

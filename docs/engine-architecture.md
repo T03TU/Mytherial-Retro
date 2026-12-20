@@ -68,7 +68,7 @@ gold_pile 7 19.5 amount:25
 - **Things:** `[things]` lines `kind cellX cellY [key:value | flag ...]` with fractional cell coordinates allowed (converted to world units at `CELL_SIZE = 64`). `angle:<deg>` sets facing (MC convention, 270 = north); `amount:<n>` sets gold pile value; `ambush` marks sleepers. Things must sit on walkable cells (`tests/map.test.ts` enforces this for M1).
 - **Compiler output:** `sectors[]` (runtime sectors with resolved textures), `cells[]` (sector id per cell, `-1` solid), `things[]`, `switches[]` (with wall index/tag/textures), `actions` map, `sky`, `mood`, `gridW/H`, title/par.
 - **Importing:** `src/main.ts` imports the maps and text with Vite `?raw` (`import mapText from "../content/maps/ashen_crypt.map.txt?raw"`); Node tests read the same files with `fs.readFileSync` in `tests/helpers.ts`. No copy of the data lives in code.
-- **M2 world maps:** `greyford` (town), `stonebridge` (hamlet), `frostmere` (ridge + Pinewatch Camp), `barrow_hollow` (Old Barrow Ruin + Hollow Hermitage), `mire` (Mire Cave + Mire Hollow) — all 36 columns wide with `mood: day` + `sky: sky_marches` in the source; the runtime atmosphere is driven by the sim clock/weather (`outdoorMood`/`outdoorLight`). `tests/world-maps.test.ts` validates them (plus locations/portals). M2 `[things]` add:
+- **World maps (M2+M3):** M2 Marches — `greyford` (town), `stonebridge` (hamlet), `frostmere` (ridge + Pinewatch Camp), `barrow_hollow` (Old Barrow Ruin + Hollow Hermitage), `mire` (Mire Cave + Mire Hollow). M3 hubs/packs — `veylcrest`, `crownspine_pass`, `wardstone_depths` (Crownspine/Veylcrest), `marvona`, `brass_gate`, `sunken_aqueduct`, `saffron_road`, `saffron_dunes` (Sestara/Sarvandi frontier). Outdoor maps use `mood`/`sky` and runtime clock/weather atmosphere (`outdoorMood`/`outdoorLight`); M3 maps may be 44×30. `tests/world-maps.test.ts` validates maps, locations, portals and interact placement. `[things]` support (M2+M3):
   - `spawn_point <cellX> <cellY> id:<name> [angle:<deg>]` — named player start used by map entry and portals (`arrival`, `from_greyford`, …).
   - `portal <cellX> <cellY> to:<mapId> spawn:<spawnId>` — travel trigger; using it calls `sim.travelTo(mapId)` and places the player at the destination `spawn_point`.
   - `interact <cellX> <cellY> id:<interactId>` — world interactable resolved from `content/world/interacts.json` (notice board, wanted posters, ledgers, barrow inscriptions, …); its text/effects are condition-gated (skills, evidence, flags).
@@ -104,7 +104,7 @@ gold_pile 7 19.5 amount:25
 
 ### Content bundle (`content/world/*.json`)
 
-`parseWorldContent(texts)` in `src/sim/contentFiles.ts` parses the 9 files (`WORLD_FILES`: `chargen`, `items`, `economy`, `locations`, `npcs`, `scenario`, `interacts`, `maps`, `dialogues`) and `buildWorldContent()` in `content.ts` validates them into `WorldContent`:
+`parseWorldContent(texts)` in `src/sim/contentFiles.ts` parses the world files (`WORLD_FILES`: `chargen`, `items`, `economy`, `locations`, `npcs`, `scenario`, `interacts`, `maps`, `dialogues`, plus M3 `spells`, `recipes`, `arena`, `academy`) and `buildWorldContent()` in `content.ts` validates them into `WorldContent`:
 
 - `chargen.json` — `appearance` option lists (gender presentation, face, hair, skin, build), `origins` (`west` Western Kingdom, `north` Northern Clans), `backgrounds` (3 per origin: commoner/merchant/soldier; hunter/sailor/retainer) with `desc`, `kitText`, `items`, `gold`, `unlockWeapons`, `arrows`, `armor`, `skills`, `relationships`, `factionDeltas`, `lead` hint and intro text.
 - `items.json` / `economy.json` — item defs and merchants (`stock`, price modifiers, restock); dynamic prices via `WorldSim.buyPrice/sellPrice/stockOf`.
@@ -122,13 +122,22 @@ gold_pile 7 19.5 amount:25
 - `factions.ts`, `knowledge.ts`, `quests.ts`, `character.ts`, `npcs.ts`, `economy.ts`, `conditions.ts`, `events.ts`, `dialogue.ts`, `scenario.ts` — standing and off-screen faction events; evidence/flags/rumours/NPC knowledge; quest log; character state (gold/items/weapons/skills/arrows/armor/mana); NPC placement; merchant pricing/stock; condition evaluation + text variants; effect application; dialogue graph runner; scenario beats/outcomes. `world.ts` (`WorldSim`) orchestrates: `newCharacter`, `advance(minutes)`, `travelTo`, `mapEnterEvents`, `discoverMap`, `visitLocation`, `startDialogue/chooseDialogue`, `useInteract`, `buyItem/sellItem`, `trainingOffers/train`, `serialize`.
 - Tests: `tests/sim-content.test.ts`, `tests/sim-world.test.ts`, `tests/world-maps.test.ts`, `tests/world-runtime.test.ts`.
 
+### M3 vertical-slice additions (2026-12-20)
+
+- `WORLD_FILES` / `parseWorldContent` now also load M3 bundles: `spells.json`, `recipes.json`, `arena.json`, `academy.json`, `politics.json`, `underworld.json`.
+- `WorldContent` indexes M3 defs: `spells`, `recipes`, `arena` (fighters/events), `academy` (courses), politics/underworld data. `SkillId` expanded to 12 skills; `FactionId` expanded for the nine-civilisation set (+ `FAC_ASH_KINDLED`); `OriginId` expanded to 9 origins; `SPELL_SCHOOLS` added.
+- New condition/effect support: spell/recipe/companion/arena/academy/crime/travel conditions (incl. `arenaWinsMin`, `hasCompanion`/`notHasCompanion`); effects `learnRecipe`, `craft`, `enrollAcademy`, `academyLesson`, `arenaBout`, `companion`, `dismissCompanion`, `mount`, `unlockTravel`, `crime`; service requests extended with `craft|academy|arena|spellbook|fence|politics`.
+- `WorldSim` save bumped to **v3** (`WORLD_SAVE_VERSION = 3`) with v2 load migration; state adds `academy`, `arena`, `crime`/politics hooks and character M3 fields (`recipes`, `companions`, `mounts`, `activeMount`, `travel`).
+- `WorldRuntime.serializeWorld()` writes **WorldSave v3** (`{version:3,runtime,world,curMap}`) and accepts v2/v3 on load. Runtime mirrors sim travel modes (`syncTravelToRuntime`) and supports deep-water swim/boat gating, mount speed bonus, ladder climb (`thing.kind === "ladder"`), and companion follow/assist billboards.
+- Region packs (M3): 13 total maps, 50 NPCs, 86 locations, 71 items, 11 quests, 14 evidence, 46 interact defs. New textures `floor_sand`, `wall_sandstone`, `floor_marble`, `wall_marble`; new NPC sprites `npc_scholar`, `npc_legion`, `npc_sarvan`, `npc_preacher`.
+
 ## 7. Run state, input, save, and QA hooks
 
 ### Main state machine (`src/main.ts`)
 
 `mode` is one of `title | help | settings | chargen | intro | playing | dialogue | trade | train | journal | paused | dead | intermission | victory`.
 
-- **Boot:** load art/audio manifests and font, `m1.json`, parse `content/world/*.json` via `parseWorldContent` (raw imports with `?raw`), compile the 5 M2 maps plus the M1 `ashen_crypt` fallback, construct `WorldRuntime(worldContent, worldMaps, text, undefined, "mytherial")`, enter `title` (`audio.playMusic("title")`).
+- **Boot:** load art/audio manifests and font, `m1.json`, parse `content/world/*.json` via `parseWorldContent` (raw imports with `?raw`), compile the 8 M3-slice world maps plus the M1 `ashen_crypt` fallback, construct `WorldRuntime(worldContent, worldMaps, text, undefined, "mytherial")`, enter `title` (`audio.playMusic("title")`).
 - **Title:** `NEW GAME` → `chargen`; `CONTINUE` (if a quick-save exists) → `quickLoad()`; `HOW TO PLAY` (help pages); `SETTINGS`. Returning from help/settings restores the prior menu index. Title logo now reads `MYTHERIAL — THE GREYFORD MARCHES`.
 - **Chargen (`chargen.ts`):** rows for NAME (keyboard letters/space/backspace via raw key presses; Enter leaves the field), ORIGIN, BACKGROUND, gender presentation, face, hair, skin, build, START, BACK. Up/Down (or W/S) moves rows; Left/Right (A/D) cycles options; START creates the character on the sim (`newCharacter`) and calls `startWorldWith(opts, false)`.
 - **Intro (`intro`):** paginated `drawStoryPage` pages built from `origin.intro`, `background.lead`, `Lead: <leadHint>` and `Kit: <kitText> (<gold> gold)`; Enter advances, Esc skips, then `beginPlaying()` enters `playing`, requests pointer lock and starts music.

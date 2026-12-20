@@ -1,0 +1,70 @@
+# name: veylcrest
+# title: Veylcrest Academy
+# mood: snow
+# sky: sky_marches
+# par: 1200
+
+[zones]
+stone = wall:wall_brick_grey
+wood = wall:wall_wood
+court = wall:wall_brick_grey
+inner = wall:wall_brick_grey
+
+[legend]
+s = floor:floor_snow ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:stone sky
+p = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.96 zone:court sky
+c = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.94 zone:court sky
+h = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:120 light:0.72 zone:wood
+l = floor:floor_flag ceil:ceil_wood floorH:0 ceilH:128 light:0.68 zone:inner
+m = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:court sky
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.6 zone:wood door:door_wood
+
+[things]
+player_start 4 22 angle:0
+spawn_point 4 22 id:from_barrow angle:0
+spawn_point 22 22 id:arrival angle:270
+spawn_point 34 22 id:from_crownspine angle:0
+portal 36 22 to:crownspine_pass spawn:from_veylcrest
+portal 2 22 to:barrow_hollow spawn:from_veylcrest
+interact 14 10 id:academy_notice
+interact 20 10 id:academy_registry
+interact 24 10 id:academy_library
+interact 30 10 id:academy_sparring
+brazier 10 8
+brazier 28 8
+brazier 18 16
+torch 15 11
+torch 23 11
+
+interact 20 16 id:sign_veylcrest_court
+
+interact 26 9 id:academy_exam
+
+interact 13 8 id:academy_assignment
+
+[map]
+########################################
+########################################
+##ssssssssssssssssssssssssssssssssssss##
+##ssssssssssssppppppppppssssssssssssss##
+##ssssssssssssppppppppppssssssssssssss##
+##ssssssssssssppppppppppssssssssssssss##
+##ssssssssssssppccccccppssssssssssssss##
+##sssssssss##D##scccc###D###ssssssssss##
+##ssssssss#hhhhh#cccc#lllll#ssssssssss##
+##ssssssss#hhhhhDccccDlllll#ssssssssss##
+##ssssssss#hhhhh#cccc#lllll#ssssssssss##
+##sssssssss#####scccc#######ssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ssssssssssssppppccccppppssssssssssss##
+##ppppppppppppppppccccpppppppppppppppp##
+##ppppppppppppppppccccpppppppppppppppp##
+##ssssssssssssppppppppppppssssssssssss##
+########################################

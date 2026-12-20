@@ -1,0 +1,63 @@
+# name: saffron_road
+# title: Saffron Road Caravanserai
+# mood: dusk
+# sky: sky_marches
+# par: 1200
+
+[zones]
+stone = wall:wall_brick_grey
+wood = wall:wall_wood
+yard = wall:wall_brick_grey
+
+[legend]
+d = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:yard sky
+c = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:yard sky
+h = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.66 zone:wood
+s = floor:floor_flag ceil:ceil_wood floorH:0 ceilH:120 light:0.7 zone:stone
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.6 zone:wood door:door_wood
+
+[things]
+player_start 4 22 angle:0
+spawn_point 4 22 id:from_stonebridge angle:0
+spawn_point 20 22 id:arrival angle:270
+spawn_point 34 22 id:from_saffron_dunes angle:0
+portal 36 22 to:saffron_dunes spawn:from_saffron_road
+portal 2 22 to:stonebridge spawn:from_saffron
+interact 16 13 id:caravan_board
+interact 26 10 id:caravan_workbench
+interact 10 10 id:caravan_shrine
+brazier 14 16
+brazier 26 16
+torch 12 11
+torch 28 11
+
+interact 18 12 id:sign_saffron_yard
+
+interact 12 20 id:fence_saffron
+
+[map]
+########################################
+########################################
+##dddddddddddddddddddddddddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddd##D##dcccc###D###dddddddddd##
+##dddddddd#hhhhh#cccc#sssss#dddddddddd##
+##dddddddd#hhhhhDccccDsssss#dddddddddd##
+##dddddddd#hhhhh#cccc#sssss#dddddddddd##
+##ddddddddd#####dcccc#######dddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##ddddddddddddccccccccccdddddddddddddd##
+##cccccccccccccccccccccccccccccccccccc##
+##cccccccccccccccccccccccccccccccccccc##
+##dddddddddddddddddddddddddddddddddddd##
+########################################

@@ -1,0 +1,86 @@
+# name: sunken_aqueduct
+# title: The Sunken Aqueduct
+# mood: dark
+# sky: sky_marches
+# par: 1100
+
+// MYTHERIAL RETRO — M3 Sestaran dungeon. The deep basin in the flooded gallery needs swimming or a boat.
+
+[zones]
+aqueduct = wall:wall_rock
+hall = wall:wall_marble
+vault = wall:wall_marble
+
+[legend]
+c = floor:floor_cobble ceil:ceil_rock floorH:0 ceilH:108 light:0.36 zone:aqueduct
+m = floor:floor_marble ceil:ceil_rock floorH:0 ceilH:120 light:0.48 zone:hall
+w = floor:water_0 ceil:ceil_rock floorH:-16 ceilH:108 light:0.34 zone:aqueduct anim:water water
+W = floor:water_0 ceil:ceil_rock floorH:-48 ceilH:108 light:0.32 zone:aqueduct anim:water water
+b = floor:floor_marble ceil:ceil_rock floorH:0 ceilH:118 light:0.42 zone:vault
+
+[things]
+player_start 22 25 angle:270
+spawn_point 22 25 id:from_brass_gate angle:270
+portal 22 27 to:brass_gate spawn:from_sunken_aqueduct
+interact 36 12 id:aqueduct_inscription
+interact 40 10 id:aqueduct_hoard
+interact 8 10 id:aqueduct_kindled_mark
+ghoul 18 24
+soldier 22 18
+skeleton 18 10
+skeleton 26 13
+cultist 24 9
+ghoul 13 13
+spider 5 9
+spider 7 13
+ghoul 4 13
+spider 36 9
+cultist 36 12
+ghoul 39 12
+ghoul 40 9
+bruiser 29 11
+chest 6 8
+chest 39 9
+barrel 27 25
+barrel 17 23
+bones 17 12
+torch 17 26
+torch 22 20
+torch 13 9
+torch 30 13
+torch 39 11
+brazier 19 13
+brazier 25 13
+brazier 5 14
+
+[map]
+############################################
+############################################
+############################################
+############################################
+############################################
+############################################
+############################################
+############################################
+###cccccc###mmmmmmmmmmmmmmmmmmmm###cccWbbb##
+###cccccc###mmmmmmmmmmmmmmmmmmmm###cccWbbb##
+###cwwwwc###mmm#mmmmmmmmmmmm#mmm###cccWbbb##
+###cwwwwcccccmmmmmmmmmmmmmmmmmmcccccccWbbb##
+###cwwwwc###mmm#mmmmmmmmmmmm#mmm###cccWbbb##
+###cccccc###mmmmmmmmmmmmmmmmmmmm###cccWbbb##
+###cccccc###mmmmmmmmmmmmmmmmmmmm############
+#####################ccc####################
+#####################ccc####################
+#####################ccc####################
+#####################ccc####################
+#####################ccc####################
+#####################ccc####################
+#####################ccc####################
+#####################ccc####################
+################cccccccccccc################
+################cccccccccccc################
+################cccccccccccc################
+################cccccccccccc################
+######################c#####################
+############################################
+############################################

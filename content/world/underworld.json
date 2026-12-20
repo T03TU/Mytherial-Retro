@@ -1,0 +1,20 @@
+{"gangs":[
+  {"id":"mire_ring","name":"The Mire Ring","faction":"FAC_MIRE_HOLLOW_BAND","district":"barrow_hollow","desc":"Smugglers and bog-iron thieves who know every hollow between the barrow and the water."},
+  {"id":"saffron_ledger","name":"The Saffron Ledger","faction":"FAC_SARVANDI_CARAVANS","district":"saffron_road","desc":"Caravan factors who move silk, salt and unlisted cargo under false manifests."},
+  {"id":"marvona_ring","name":"The Sand Syndicate","faction":"FAC_GLADIATOR_GUILDS","district":"marvona","desc":"Fixed bouts, sold blades and quiet purses in the shadow of the Iron Ring."},
+  {"id":"greyford_wharf","name":"The Wharf Rats","faction":"FAC_TOWNFOLK_GREYFORD","district":"greyford","desc":"Dock thieves who can lose a cargo crate faster than any garrison patrol can count it."}
+],
+"fences":[
+  {"id":"harbour_fence","name":"Mire Fence","gang":"mire_ring","map":"barrow_hollow","rate":0.5,"desc":"A dry hollow behind the smuggler cache where goods stop asking where they came from."},
+  {"id":"saffron_fence","name":"Saffron Road Fence","gang":"saffron_ledger","map":"saffron_road","rate":0.58,"desc":"A back room off the caravanserai yard. The tea is good and the ledger is better."},
+  {"id":"ring_fence","name":"Iron Ring Fence","gang":"marvona_ring","map":"marvona","rate":0.54,"desc":"A betting stall behind the east arcade that buys more than wagers."}
+],
+"jobs":[
+  {"id":"lift_purse","name":"Lift a purse","desc":"Work the market crowd for a fat purse and be gone before it is missed.","skill":"SKILL_SNEAK_INFILTRATION","skillMin":0,"risk":0.25,"rewardGold":18,"heat":2,"gangRep":1},
+  {"id":"case_the_yard","name":"Case the caravan yard","desc":"Walk the yard at dusk, memorise the watch, and sell the schedule to a buyer.","skill":"SKILL_SNEAK_INFILTRATION","skillMin":1,"risk":0.35,"rewardGold":32,"heat":3,"gangRep":2,"gang":"saffron_ledger"},
+  {"id":"run_contraband","name":"Run unlisted cargo","desc":"Move a crate between two fences without a manifest or a lamp.","skill":"SKILL_SPEECH_TRADE","skillMin":1,"risk":0.3,"rewardGold":36,"heat":3,"gangRep":2,"gang":"saffron_ledger"},
+  {"id":"fix_a_bout","name":"Fix a bout","desc":"Find a fighter who will take a fall for a split of the purse.","skill":"SKILL_SPEECH_TRADE","skillMin":1,"risk":0.32,"rewardGold":30,"heat":2,"gangRep":2,"gang":"marvona_ring"},
+  {"id":"mire_smuggle","name":"Run the mire causeway","desc":"Haul bog-iron past the garrison picket through the reed paths you know.","skill":"SKILL_SURVIVAL_TRACKING","skillMin":1,"risk":0.28,"rewardGold":34,"heat":3,"gangRep":3,"gang":"mire_ring"}
+],
+"contraband":["silver_ring","brass_locket","old_coin","mire_charm","smuggler_key","wolf_pelt","boar_tusk","shrine_candle"]
+}

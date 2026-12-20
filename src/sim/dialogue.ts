@@ -22,6 +22,9 @@ import {
   trySecondSpark,
 } from "./scenario.ts";
 import { practiceSkill, SKILL_INFO } from "./skills.ts";
+import * as AcademySim from "./academy.ts";
+import type { AcademyState } from "./academy.ts";
+import { practiceSchool } from "./spells.ts";
 
 export interface EffectContext {
   view: SimView;
@@ -133,7 +136,127 @@ export function applyEffect(ef: Effect, ctx: EffectContext): void {
       const service = ef.service ?? "trade";
       let merchant = ef.merchant;
       if (!merchant && ef.npc) merchant = content.npcs[ef.npc]?.merchant;
-      events.push({ type: "service", service, merchant, npc: ef.npc });
+      events.push({ type: "service", service, merchant, npc: ef.npc, station: ef.station });
+      break;
+    }
+    case "learnRecipe":
+      if (id && !(character.recipes ?? []).includes(id)) {
+        (character.recipes ??= []).push(id);
+        const r = content.recipes[id];
+        events.push({ type: "message", text: `Recipe learned: ${r?.name ?? id}` });
+      }
+      break;
+    case "craft":
+      // Actual crafting is performed via sim.craft(); this effect is a no-op marker.
+      if (ef.message) events.push({ type: "message", text: ef.message });
+      break;
+    case "enrollAcademy":
+      if (view.academy) {
+        events.push(...AcademySim.enrollAcademy(view.academy as AcademyState));
+        addFlag(knowledge, "academy_enrolled");
+      }
+      break;
+    case "academyLesson": {
+      const lid = id ?? ef.quest ?? "";
+      if (lid && view.academy) {
+        (view.academy as AcademyState).lessonsAttended[lid] = true;
+        const course = content.academy.courses[lid];
+        if (course) {
+          const pr = practiceSchool(character, course.school, 30);
+          if (pr.rankUp) events.push({ type: "message", text: `${course.school} school advanced to rank ${pr.rank}.` });
+        }
+      }
+      if (ef.skill) {
+        const res = practiceSkill(character.skills, ef.skill, num(ef.xp, 25));
+        if (res.leveled) events.push({ type: "skill", skill: ef.skill, level: res.level });
+      }
+      if (id && ef.type === "academyLesson" && ef.action === undefined && content.spells[id]) {
+        const fresh = unlockSpell(character, id);
+        const sp = content.spells[id];
+        if (sp?.unlockWeapon) unlockWeapon(character, sp.unlockWeapon);
+        if (fresh) events.push({ type: "message", text: `Spell learned: ${sp?.name ?? id}` });
+      }
+      if (ef.text) events.push({ type: "message", text: ef.text });
+      break;
+    }
+    case "arenaBout":
+      events.push({ type: "message", text: ef.text ?? "The arena crowd roars." });
+      break;
+    case "companion":
+      if (ef.companion) {
+        const c = character.companions ??= [];
+        if (!c.includes(ef.companion)) {
+          c.push(ef.companion);
+          events.push({ type: "message", text: `${content.npcs[ef.companion]?.name ?? ef.companion} joins you.` });
+        }
+      }
+      break;
+    case "mount":
+      if (ef.mount) {
+        const m = character.mounts ??= [];
+        if (!m.includes(ef.mount)) m.push(ef.mount);
+        character.activeMount = ef.mount;
+        events.push({ type: "message", text: `Mount acquired: ${ef.mount}.` });
+      }
+      break;
+    case "unlockTravel": {
+      const mode = ef.travel ?? id;
+      if (mode) {
+        const t = character.travel ??= [];
+        if (!t.includes(mode)) t.push(mode);
+        events.push({ type: "message", text: `Travel unlocked: ${mode}.` });
+      }
+      break;
+    }
+    case "crime": {
+      if (view.crime) {
+        view.crime.bounty = Math.max(0, view.crime.bounty + num(ef.bounty ?? ef.amount, 0));
+        if (ef.faction) view.crime.heat[ef.faction] = (view.crime.heat[ef.faction] ?? 0) + num(ef.delta, 0);
+        if ((ef.bounty ?? ef.amount ?? 0) !== 0) events.push({ type: "message", text: `Bounty ${view.crime.bounty}g.` });
+      }
+      break;
+    }
+    case "payBounty": {
+      const b = view.crime?.bounty ?? 0;
+      if (b > 0 && view.crime) {
+        if (character.gold >= b) { character.gold -= b; view.crime.bounty = 0; view.crime.heat = {}; events.push({ type: "message", text: `Bounty cleared for ${b}g.` }); }
+        else events.push({ type: "message", text: `You need ${b}g to clear your bounty.` });
+      } else {
+        events.push({ type: "message", text: "No bounty to pay." });
+      }
+      break;
+    }
+    case "dismissCompanion": {
+      const cid = ef.companion ?? id;
+      if (cid) {
+        const arr = character.companions ?? [];
+        const i = arr.indexOf(cid);
+        if (i >= 0) arr.splice(i, 1);
+        events.push({ type: "message", text: "Companion dismissed." });
+      }
+      break;
+    }
+    case "setMount": {
+      character.activeMount = ef.mount ?? null;
+      events.push({ type: "message", text: ef.mount ? `Mounted: ${ef.mount}.` : "You travel on foot." });
+      break;
+    }
+    case "academyExam": {
+      const examId = id ?? "exam";
+      if (view.academy) {
+        const res = AcademySim.takeExam(content, character, view.academy as AcademyState, examId);
+        if (res.ok) events.push(...res.events);
+        else events.push({ type: "message", text: res.reason ?? "Exam failed." });
+      }
+      break;
+    }
+    case "academyAssignment": {
+      const aid = id ?? "assignment";
+      if (view.academy) {
+        const res = AcademySim.submitAssignment(content, character, view.academy as AcademyState, aid);
+        if (res.ok) events.push(...res.events);
+        else events.push({ type: "message", text: res.reason ?? "Assignment not accepted." });
+      }
       break;
     }
     case "npcState":

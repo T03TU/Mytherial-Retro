@@ -25,8 +25,8 @@ function walkable(map: MapDef, cx: number, cy: number): boolean {
   return map.cells[cy * map.gridW + cx]! >= 0;
 }
 
-test("all five M2 maps compile with the expected metadata", () => {
-  assert.equal(maps.size, 5);
+test("all M3 maps compile with the expected metadata", () => {
+  assert.equal(maps.size, 13);
   for (const info of content.maps.maps) {
     const map = maps.get(info.id)!;
     assert.equal(map.name, info.id);

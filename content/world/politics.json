@@ -1,0 +1,247 @@
+{
+  "realms": [
+    {
+      "id": "marches",
+      "name": "Greyford Marches",
+      "ruler": "Warden-Captain Hrold",
+      "faction": "FAC_GREYFORD_GARRISON",
+      "factions": [
+        "FAC_GREYFORD_GARRISON",
+        "FAC_PINEWATCH_CLAN",
+        "FAC_TOWNFOLK_GREYFORD",
+        "FAC_MIRE_HOLLOW_BAND"
+      ],
+      "stability": 56,
+      "unrest": 38,
+      "desc": "A march garrison holding a burnt truce between townsfolk, pinewatch clans and the mire."
+    },
+    {
+      "id": "sestara",
+      "name": "Sestaran Empire",
+      "ruler": "Empress Sestara IX",
+      "faction": "FAC_SESTARAN_EMPIRE",
+      "factions": [
+        "FAC_SESTARAN_EMPIRE",
+        "FAC_GLADIATOR_GUILDS"
+      ],
+      "stability": 62,
+      "unrest": 30,
+      "desc": "An old empire ruled from the Sunbowl, where every senator keeps a gladiator's purse."
+    },
+    {
+      "id": "oronthos",
+      "name": "Oronthos",
+      "ruler": "Archon Dravos",
+      "faction": "FAC_ORONTHOS_CITY",
+      "factions": [
+        "FAC_ORONTHOS_CITY"
+      ],
+      "stability": 64,
+      "unrest": 24,
+      "desc": "A walled city of phalanxes and ledger-houses that remembers every siege."
+    },
+    {
+      "id": "sarvand",
+      "name": "Sarvandi Caravans",
+      "ruler": "Caravan-Matron Sahar",
+      "faction": "FAC_SARVANDI_CARAVANS",
+      "factions": [
+        "FAC_SARVANDI_CARAVANS"
+      ],
+      "stability": 55,
+      "unrest": 32,
+      "desc": "A merchant league whose roads are stitched together with saffron, salt and water shares."
+    },
+    {
+      "id": "lanyu",
+      "name": "Lanyu Guilds",
+      "ruler": "Guildmaster Wen",
+      "faction": "FAC_LANYU_GUILDS",
+      "factions": [
+        "FAC_LANYU_GUILDS"
+      ],
+      "stability": 60,
+      "unrest": 28,
+      "desc": "Guild halls of ink and silk where a contract is both a promise and a weapon."
+    },
+    {
+      "id": "tsukimori",
+      "name": "Tsukimori Shogunate",
+      "ruler": "Shogun Tsukimori Ren",
+      "faction": "FAC_TSUKIMORI_SHOGUNATE",
+      "factions": [
+        "FAC_TSUKIMORI_SHOGUNATE"
+      ],
+      "stability": 66,
+      "unrest": 22,
+      "desc": "A chain of castle towns bound by oath, season and the long memory of the shogunate."
+    },
+    {
+      "id": "collective",
+      "name": "Kesh Collective",
+      "ruler": "Speaker Kavi",
+      "faction": "FAC_COLLECTIVE_ASSEMBLY",
+      "factions": [
+        "FAC_COLLECTIVE_ASSEMBLY"
+      ],
+      "stability": 50,
+      "unrest": 42,
+      "desc": "Toll villages and farmer assemblies that distrust crowns and argue everything twice."
+    },
+    {
+      "id": "kaweora",
+      "name": "Kaweora Voyagers",
+      "ruler": "Wayfinder Moana",
+      "faction": "FAC_KAWEORA_VOYAGERS",
+      "factions": [
+        "FAC_KAWEORA_VOYAGERS"
+      ],
+      "stability": 58,
+      "unrest": 26,
+      "desc": "An archipelago of navigators whose charts are songs and whose enemies lose the horizon."
+    },
+    {
+      "id": "crownspine",
+      "name": "Crownspine Academy",
+      "ruler": "Rector Idris Corvane",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "factions": [
+        "FAC_MOUNTAIN_ACADEMY",
+        "FAC_ASH_KINDLED",
+        "FAC_PINEWATCH_CLAN"
+      ],
+      "stability": 58,
+      "unrest": 28,
+      "desc": "The Wardstone halls above the tree line, where scholars, Pinewatch wardens and ash-preachers argue over a promise that is beginning to strain."
+    }
+  ],
+  "actions": [
+    {
+      "id": "mediate_trade",
+      "name": "Mediate a trade dispute",
+      "desc": "Sit the caravan masters and the toll villages at one table. Speech & Trade 1+.",
+      "crisis": "tradeDispute",
+      "skill": "SKILL_SPEECH_TRADE",
+      "skillMin": 1,
+      "goldCost": 0,
+      "cooldownMin": 720,
+      "success": {
+        "stability": 10,
+        "unrest": -8,
+        "tension": -4,
+        "priceShock": -0.03,
+        "factionDelta": 2,
+        "flag": "trade_accord",
+        "log": "A trade accord is signed; prices steady along the road."
+      },
+      "fail": {
+        "stability": -3,
+        "unrest": 4,
+        "tension": 2,
+        "priceShock": 0.03,
+        "factionDelta": -1,
+        "log": "The trade talks collapse; both sides leave insulted."
+      }
+    },
+    {
+      "id": "expose_conspiracy",
+      "name": "Expose a conspiracy",
+      "desc": "Lay the forged ledgers and whispered names before the guildhall. Scholarship & Lore 1+.",
+      "crisis": "conspiracy",
+      "skill": "SKILL_SCHOLARSHIP_LORE",
+      "skillMin": 1,
+      "goldCost": 5,
+      "cooldownMin": 720,
+      "success": {
+        "stability": 8,
+        "unrest": -5,
+        "tension": -2,
+        "factionDelta": 2,
+        "flag": "conspiracy_exposed",
+        "log": "A conspiracy is dragged into daylight; the guildhalls purge their ledgers."
+      },
+      "fail": {
+        "stability": -6,
+        "unrest": 5,
+        "tension": 3,
+        "factionDelta": -2,
+        "log": "The conspiracy buries your evidence and makes you look like a fool."
+      }
+    },
+    {
+      "id": "broker_peace",
+      "name": "Broker a border peace",
+      "desc": "Carry terms between two camps that have stopped listening. Speech & Trade 2+.",
+      "crisis": "war",
+      "skill": "SKILL_SPEECH_TRADE",
+      "skillMin": 2,
+      "goldCost": 15,
+      "cooldownMin": 1440,
+      "success": {
+        "stability": 12,
+        "unrest": -6,
+        "tension": -8,
+        "priceShock": -0.05,
+        "factionDelta": 2,
+        "flag": "border_peace",
+        "log": "A border truce is sealed; war drums fall silent."
+      },
+      "fail": {
+        "stability": -5,
+        "unrest": 4,
+        "tension": 4,
+        "priceShock": 0.04,
+        "factionDelta": -1,
+        "log": "The peace envoy is turned back at the picket line."
+      }
+    },
+    {
+      "id": "back_claimant",
+      "name": "Back a claimant",
+      "desc": "Put gold and reputation behind a succession claim. Costs 20 gold.",
+      "crisis": "succession",
+      "goldCost": 20,
+      "cooldownMin": 1440,
+      "success": {
+        "stability": 10,
+        "unrest": -4,
+        "tension": -2,
+        "factionDelta": 3,
+        "flag": "claimant_backed",
+        "log": "Your claimant takes the hall; the succession crisis ends in their favour."
+      },
+      "fail": {
+        "stability": -4,
+        "unrest": 5,
+        "tension": 2,
+        "factionDelta": -2,
+        "log": "Your claimant is outbid; your gold buys nothing but a grudge."
+      }
+    },
+    {
+      "id": "calm_rebellion",
+      "name": "Calm a rebellion",
+      "desc": "Walk into the toll villages and talk the muster down before it marches. Speech & Trade 1+.",
+      "crisis": "rebellion",
+      "skill": "SKILL_SPEECH_TRADE",
+      "skillMin": 1,
+      "goldCost": 0,
+      "cooldownMin": 720,
+      "success": {
+        "stability": 9,
+        "unrest": -10,
+        "tension": -3,
+        "factionDelta": 2,
+        "flag": "rebellion_quieted",
+        "log": "The muster disperses; the toll villages go back to their fields."
+      },
+      "fail": {
+        "stability": -6,
+        "unrest": 6,
+        "tension": 4,
+        "factionDelta": -1,
+        "log": "The villages think you are a tax collector and throw stones."
+      }
+    }
+  ]
+}

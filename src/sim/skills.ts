@@ -47,6 +47,12 @@ export const SKILL_INFO: Record<SkillId, SkillInfo> = {
     desc: "Bow draw, aim and steady hands at range.",
     practice: "Landing bow shots",
   },
+  SKILL_POLEARMS: {
+    name: "Polearms & Spears",
+    short: "SPEAR",
+    desc: "Reach, formation discipline and the cold patience of a point held steady.",
+    practice: "Fighting with spears and polearms",
+  },
   SKILL_SNEAK_INFILTRATION: {
     name: "Sneak & Infiltration",
     short: "SNEAK",
@@ -64,6 +70,36 @@ export const SKILL_INFO: Record<SkillId, SkillInfo> = {
     short: "SURVIVAL",
     desc: "Reading tracks, weather and country.",
     practice: "Reading tracks and surviving the wilds",
+  },
+  SKILL_CRAFTING_SMITHING: {
+    name: "Crafting & Smithing",
+    short: "CRAFT",
+    desc: "Hammer, rivet, edge and fit. Turns raw material into useful gear.",
+    practice: "Smithing, repairs and crafting at a bench",
+  },
+  SKILL_ALCHEMY: {
+    name: "Alchemy",
+    short: "ALCH",
+    desc: "Distilling, mixing and binding the useful parts of bitter things.",
+    practice: "Brewing draughts and working alchemical recipes",
+  },
+  SKILL_COOKING_HERBALISM: {
+    name: "Cooking & Herbalism",
+    short: "COOK",
+    desc: "Food, poultices and field remedies made from what the land offers.",
+    practice: "Cooking meals and preparing herbal remedies",
+  },
+  SKILL_VEIL_MAGIC: {
+    name: "Veil Magic",
+    short: "VEIL",
+    desc: "Discipline of the Veil: breath, shape and the cost of holding both.",
+    practice: "Casting spells and studying magic",
+  },
+  SKILL_SCHOLARSHIP_LORE: {
+    name: "Scholarship & Lore",
+    short: "LORE",
+    desc: "Reading, memory, old tongues and the habit of asking the right question.",
+    practice: "Study, exams, reading and learned conversation",
   },
 };
 

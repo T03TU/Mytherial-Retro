@@ -21,7 +21,7 @@ export type SimEvent =
       defaulted?: boolean;
     }
   | { type: "combat"; encounter?: string; npc?: string }
-  | { type: "service"; service: "trade" | "train"; merchant?: string; npc?: string }
+  | { type: "service"; service: "trade" | "train" | "craft" | "academy" | "arena" | "spellbook" | "fence" | "politics"; merchant?: string; npc?: string; station?: string }
   | { type: "heal" }
   | { type: "rumour"; id: string }
   | { type: "offscreen"; id: string; text: string }

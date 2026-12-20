@@ -3,25 +3,108 @@
   "name": "The Broken Truce",
   "summary": "A tax convoy ambush pushes Greyford toward open conflict. Investigate the truth and decide the border's fate.",
   "beats": [
-    { "id": "BT_01_ARRIVAL", "name": "Arrival in Greyford", "goal": "Learn the competing claims about the ambush." },
-    { "id": "BT_02_INVESTIGATE", "name": "Tracks and Testimony", "goal": "Gather evidence from witnesses, tracks and cargo." },
-    { "id": "BT_03_ESCALATION", "name": "The Second Spark", "goal": "Respond to a new incident shaped by prior actions and time." },
-    { "id": "BT_04_COMMIT", "name": "Choose a Path", "goal": "Commit to garrison, clan, truce or exploitation." },
-    { "id": "BT_05_RESOLUTION", "name": "Judgment at Greyford", "goal": "Resolve the conflict through force, proof or negotiation." },
-    { "id": "BT_06_AFTERMATH", "name": "Aftermath", "goal": "Live with the persistent changes to the border." }
+    {
+      "id": "BT_01_ARRIVAL",
+      "name": "Arrival in Greyford",
+      "goal": "Learn the competing claims about the ambush."
+    },
+    {
+      "id": "BT_02_INVESTIGATE",
+      "name": "Tracks and Testimony",
+      "goal": "Gather evidence from witnesses, tracks and cargo."
+    },
+    {
+      "id": "BT_03_ESCALATION",
+      "name": "The Second Spark",
+      "goal": "Respond to a new incident shaped by prior actions and time."
+    },
+    {
+      "id": "BT_04_COMMIT",
+      "name": "Choose a Path",
+      "goal": "Commit to garrison, clan, truce or exploitation."
+    },
+    {
+      "id": "BT_05_RESOLUTION",
+      "name": "Judgment at Greyford",
+      "goal": "Resolve the conflict through force, proof or negotiation."
+    },
+    {
+      "id": "BT_06_AFTERMATH",
+      "name": "Aftermath",
+      "goal": "Live with the persistent changes to the border."
+    }
   ],
   "evidence": [
-    { "id": "EV_AMBUSH_TRACKS", "name": "Boot Prints in the Mud", "desc": "Nailed garrison boots and mire clay. The raiders came from the Mire, not the ridge." },
-    { "id": "EV_SWAPPED_CARGO", "name": "Swapped Crates", "desc": "The convoy crates were re-packed in Greyford: stones and sawdust beneath garrison seals." },
-    { "id": "EV_TAMSIN_TESTIMONY", "name": "Tamsin's Account", "desc": "Red sashes, a deserter's limp, and the word 'hollow'." },
-    { "id": "EV_LEDGER_COPY", "name": "Copied Manifest", "desc": "Sera's manifest was copied before the ambush. One line changed the route." },
-    { "id": "EV_JORIN_TESTIMONY", "name": "Jorin's Confession", "desc": "Jorin ferried crates at night for a man with a red sash." },
-    { "id": "EV_RED_SASH_LETTER", "name": "Red-Sashed Letter", "desc": "Cass's letter to Jorin, naming the ambush and the garrison contact." },
-    { "id": "EV_HERB_WITNESS", "name": "Edda's Wounded Man", "desc": "A man with a red sash bought wound-salve and asked the way to the Mire." },
-    { "id": "EV_GARRISON_ORDERS", "name": "Hardliner Orders", "desc": "Garrick's patrol orders name the Pinewatch camp as the culprit before any evidence was taken." },
-    { "id": "EV_SECOND_RAID_SITE", "name": "The Second Raid", "desc": "A fresh raid site: mire boot prints and garrison arrows left as bait." },
-    { "id": "EV_BURNT_LEDGER", "name": "Burnt Dock Ledger", "desc": "Someone burned Jorin's dock shack to destroy the record. The ash smells of lamp oil." },
-    { "id": "EV_MOB_STANDOFF", "name": "Standoff at the Gate", "desc": "Clan hotheads and garrison spears face each other. Someone is feeding both sides." }
+    {
+      "id": "EV_AMBUSH_TRACKS",
+      "name": "Boot Prints in the Mud",
+      "desc": "Nailed garrison boots and mire clay. The raiders came from the Mire, not the ridge."
+    },
+    {
+      "id": "EV_SWAPPED_CARGO",
+      "name": "Swapped Crates",
+      "desc": "The convoy crates were re-packed in Greyford: stones and sawdust beneath garrison seals."
+    },
+    {
+      "id": "EV_TAMSIN_TESTIMONY",
+      "name": "Tamsin's Account",
+      "desc": "Red sashes, a deserter's limp, and the word 'hollow'."
+    },
+    {
+      "id": "EV_LEDGER_COPY",
+      "name": "Copied Manifest",
+      "desc": "Sera's manifest was copied before the ambush. One line changed the route."
+    },
+    {
+      "id": "EV_JORIN_TESTIMONY",
+      "name": "Jorin's Confession",
+      "desc": "Jorin ferried crates at night for a man with a red sash."
+    },
+    {
+      "id": "EV_RED_SASH_LETTER",
+      "name": "Red-Sashed Letter",
+      "desc": "Cass's letter to Jorin, naming the ambush and the garrison contact."
+    },
+    {
+      "id": "EV_HERB_WITNESS",
+      "name": "Edda's Wounded Man",
+      "desc": "A man with a red sash bought wound-salve and asked the way to the Mire."
+    },
+    {
+      "id": "EV_GARRISON_ORDERS",
+      "name": "Hardliner Orders",
+      "desc": "Garrick's patrol orders name the Pinewatch camp as the culprit before any evidence was taken."
+    },
+    {
+      "id": "EV_SECOND_RAID_SITE",
+      "name": "The Second Raid",
+      "desc": "A fresh raid site: mire boot prints and garrison arrows left as bait."
+    },
+    {
+      "id": "EV_BURNT_LEDGER",
+      "name": "Burnt Dock Ledger",
+      "desc": "Someone burned Jorin's dock shack to destroy the record. The ash smells of lamp oil."
+    },
+    {
+      "id": "EV_MOB_STANDOFF",
+      "name": "Standoff at the Gate",
+      "desc": "Clan hotheads and garrison spears face each other. Someone is feeding both sides."
+    },
+    {
+      "id": "EV_FROST_SURVEY",
+      "name": "The Surveyor's Pack",
+      "desc": "Tobin's survey pack was cut open at the pine shelf. Ash and nailed boot prints surround it — Kindled work, not beasts."
+    },
+    {
+      "id": "EV_KINDLED_CIPHER",
+      "name": "Kindled Cipher",
+      "desc": "A brass cipher-slate cut to match Wardstone signs. The Kindled read the old ward-warning as a promise to wake what sleeps below."
+    },
+    {
+      "id": "EV_OASIS_TALISMAN",
+      "name": "Fired-Clay Well-Seal",
+      "desc": "A Kindled ash talisman found in the raider ledger chest. It sweats heat into the sand and fouls the oasis spring."
+    }
   ],
   "secondSparks": {
     "spark_smuggler_fire": {
@@ -32,11 +115,20 @@
       "tension": 14,
       "flag": "spark_dock_fire",
       "evidence": "EV_BURNT_LEDGER",
-      "factionDeltas": { "FAC_GREYFORD_GARRISON": 4, "FAC_TOWNFOLK_GREYFORD": -6, "FAC_MIRE_HOLLOW_BAND": 3 },
+      "factionDeltas": {
+        "FAC_GREYFORD_GARRISON": 4,
+        "FAC_TOWNFOLK_GREYFORD": -6,
+        "FAC_MIRE_HOLLOW_BAND": 3
+      },
       "priceShock": 0.22,
       "siteLoc": "river_dock",
       "rumour": "RUMOUR_DOCK_FIRE",
-      "cond": { "evidenceAny": ["EV_JORIN_TESTIMONY", "EV_LEDGER_COPY"] }
+      "cond": {
+        "evidenceAny": [
+          "EV_JORIN_TESTIMONY",
+          "EV_LEDGER_COPY"
+        ]
+      }
     },
     "spark_clan_mob": {
       "id": "spark_clan_mob",
@@ -46,11 +138,23 @@
       "tension": 18,
       "flag": "spark_gate_standoff",
       "evidence": "EV_MOB_STANDOFF",
-      "factionDeltas": { "FAC_PINEWATCH_CLAN": 3, "FAC_GREYFORD_GARRISON": 3, "FAC_TOWNFOLK_GREYFORD": -10 },
+      "factionDeltas": {
+        "FAC_PINEWATCH_CLAN": 3,
+        "FAC_GREYFORD_GARRISON": 3,
+        "FAC_TOWNFOLK_GREYFORD": -10
+      },
       "priceShock": 0.18,
       "siteLoc": "town_gatehouse",
       "rumour": "RUMOUR_GATE_STANDOFF",
-      "cond": { "evidence": ["EV_AMBUSH_TRACKS"], "evidenceAny": ["EV_HERB_WITNESS", "EV_TAMSIN_TESTIMONY"] }
+      "cond": {
+        "evidence": [
+          "EV_AMBUSH_TRACKS"
+        ],
+        "evidenceAny": [
+          "EV_HERB_WITNESS",
+          "EV_TAMSIN_TESTIMONY"
+        ]
+      }
     },
     "default": {
       "id": "spark_mire_raid",
@@ -60,7 +164,12 @@
       "tension": 20,
       "flag": "spark_mire_raid",
       "evidence": "EV_SECOND_RAID_SITE",
-      "factionDeltas": { "FAC_GREYFORD_GARRISON": 5, "FAC_PINEWATCH_CLAN": -6, "FAC_TOWNFOLK_GREYFORD": -8, "FAC_MIRE_HOLLOW_BAND": 4 },
+      "factionDeltas": {
+        "FAC_GREYFORD_GARRISON": 5,
+        "FAC_PINEWATCH_CLAN": -6,
+        "FAC_TOWNFOLK_GREYFORD": -8,
+        "FAC_MIRE_HOLLOW_BAND": 4
+      },
       "priceShock": 0.3,
       "siteLoc": "stonebridge_road",
       "rumour": "RUMOUR_SOUTH_ROAD_RAID"
@@ -72,7 +181,10 @@
       "text": "A garrison patrol and clan hunters exchange arrows near Frostmere. Two are wounded.",
       "rumour": "RUMOUR_PATROL_CLASH",
       "topic": "border",
-      "factions": { "FAC_GREYFORD_GARRISON": -4, "FAC_PINEWATCH_CLAN": -6 },
+      "factions": {
+        "FAC_GREYFORD_GARRISON": -4,
+        "FAC_PINEWATCH_CLAN": -6
+      },
       "tension": 6,
       "priceShock": 0.06,
       "minTension": 0,
@@ -83,7 +195,10 @@
       "text": "Garrison tolls double on the south road. Stonebridge carts turn back.",
       "rumour": "RUMOUR_TOLLS",
       "topic": "trade",
-      "factions": { "FAC_GREYFORD_GARRISON": -2, "FAC_TOWNFOLK_GREYFORD": -5 },
+      "factions": {
+        "FAC_GREYFORD_GARRISON": -2,
+        "FAC_TOWNFOLK_GREYFORD": -5
+      },
       "tension": 3,
       "priceShock": 0.08,
       "minTension": 0,
@@ -94,7 +209,11 @@
       "text": "Mire bandits take a grain cart from Stonebridge. No one saw their faces.",
       "rumour": "RUMOUR_MIRE_RAID",
       "topic": "trade",
-      "factions": { "FAC_MIRE_HOLLOW_BAND": 3, "FAC_TOWNFOLK_GREYFORD": -6, "FAC_GREYFORD_GARRISON": -2 },
+      "factions": {
+        "FAC_MIRE_HOLLOW_BAND": 3,
+        "FAC_TOWNFOLK_GREYFORD": -6,
+        "FAC_GREYFORD_GARRISON": -2
+      },
       "tension": 7,
       "priceShock": 0.1,
       "minTension": 25,
@@ -105,7 +224,10 @@
       "text": "Pinewatch hunters drive the game away from the ridge, denying Greyford its venison.",
       "rumour": "RUMOUR_HUNT_BOYCOTT",
       "topic": "border",
-      "factions": { "FAC_PINEWATCH_CLAN": -2, "FAC_TOWNFOLK_GREYFORD": -3 },
+      "factions": {
+        "FAC_PINEWATCH_CLAN": -2,
+        "FAC_TOWNFOLK_GREYFORD": -3
+      },
       "tension": 2,
       "priceShock": 0.05,
       "minTension": 10,
@@ -116,7 +238,10 @@
       "text": "Farm families from the outlying steads crowd Greyford's shrine.",
       "rumour": "RUMOUR_REFUGEES",
       "topic": "town",
-      "factions": { "FAC_TOWNFOLK_GREYFORD": -3, "FAC_GREYFORD_GARRISON": -2 },
+      "factions": {
+        "FAC_TOWNFOLK_GREYFORD": -3,
+        "FAC_GREYFORD_GARRISON": -2
+      },
       "tension": 3,
       "priceShock": 0.07,
       "minTension": 15,
@@ -127,7 +252,11 @@
       "text": "A red-sashed rider is seen paying a Greyford gate guard. The guard is later found drunk and rich.",
       "rumour": "RUMOUR_GUARD_BRIBED",
       "topic": "crime",
-      "factions": { "FAC_MIRE_HOLLOW_BAND": 2, "FAC_GREYFORD_GARRISON": -4, "FAC_TOWNFOLK_GREYFORD": -2 },
+      "factions": {
+        "FAC_MIRE_HOLLOW_BAND": 2,
+        "FAC_GREYFORD_GARRISON": -4,
+        "FAC_TOWNFOLK_GREYFORD": -2
+      },
       "tension": 5,
       "priceShock": 0.06,
       "minTension": 20,
@@ -138,7 +267,9 @@
       "text": "Shepherds say lights move on the Old Barrow at night. The shrine keeps a candle burning.",
       "rumour": "RUMOUR_BARROW_LIGHTS",
       "topic": "old_barrow",
-      "factions": { "FAC_TOWNFOLK_GREYFORD": -1 },
+      "factions": {
+        "FAC_TOWNFOLK_GREYFORD": -1
+      },
       "tension": 0,
       "priceShock": 0,
       "minTension": 0,
@@ -151,26 +282,70 @@
       "name": "Garrison Order",
       "result": "Garrison patrols tighten the border. Clan trust collapses, but the roads grow safer for trade.",
       "ambience": "Garrison soldiers march the market square. Clan colours have vanished from the Hart, and the gate ledger is checked twice.",
-      "factionDeltas": { "FAC_GREYFORD_GARRISON": 25, "FAC_PINEWATCH_CLAN": -20, "FAC_TOWNFOLK_GREYFORD": -5, "FAC_MIRE_HOLLOW_BAND": -10 },
+      "factionDeltas": {
+        "FAC_GREYFORD_GARRISON": 25,
+        "FAC_PINEWATCH_CLAN": -20,
+        "FAC_TOWNFOLK_GREYFORD": -5,
+        "FAC_MIRE_HOLLOW_BAND": -10
+      },
       "tension": 10,
       "priceMult": 0.94,
       "tradeDisrupted": 0,
       "wantedPoster": "WANTED: RED CASS — 40 GOLD. Alive for questioning. By order of Captain Vane.",
       "npcChanges": [
-        { "npc": "hrold", "state": "gone", "scheduleOverride": null },
-        { "npc": "torvald", "state": "fleeing" },
-        { "npc": "jorin", "state": "hiding" },
-        { "npc": "cass", "state": "hostile" },
-        { "npc": "garrick", "scheduleOverride": "market_square" }
+        {
+          "npc": "hrold",
+          "state": "gone",
+          "scheduleOverride": null
+        },
+        {
+          "npc": "torvald",
+          "state": "fleeing"
+        },
+        {
+          "npc": "jorin",
+          "state": "hiding"
+        },
+        {
+          "npc": "cass",
+          "state": "hostile"
+        },
+        {
+          "npc": "garrick",
+          "scheduleOverride": "market_square"
+        }
       ],
       "patrols": [
-        { "map": "greyford", "loc": "market_square", "sprite": "npc_guard", "label": "Garrison patrol" },
-        { "map": "greyford", "loc": "town_gatehouse", "sprite": "npc_guard", "label": "Gate watch" },
-        { "map": "stonebridge", "loc": "stonebridge_bridge", "sprite": "npc_guard", "label": "Road patrol" }
+        {
+          "map": "greyford",
+          "loc": "market_square",
+          "sprite": "npc_guard",
+          "label": "Garrison patrol"
+        },
+        {
+          "map": "greyford",
+          "loc": "town_gatehouse",
+          "sprite": "npc_guard",
+          "label": "Gate watch"
+        },
+        {
+          "map": "stonebridge",
+          "loc": "stonebridge_bridge",
+          "sprite": "npc_guard",
+          "label": "Road patrol"
+        }
       ],
       "hostileSpawns": [
-        { "map": "mire", "loc": "mire_camp", "kind": "bandit" },
-        { "map": "mire", "loc": "smuggler_cache", "kind": "bandit" }
+        {
+          "map": "mire",
+          "loc": "mire_camp",
+          "kind": "bandit"
+        },
+        {
+          "map": "mire",
+          "loc": "smuggler_cache",
+          "kind": "bandit"
+        }
       ],
       "rumour": "RUMOUR_GARRISON_ORDER",
       "travelNote": "Checkpoints slow every road."
@@ -180,26 +355,69 @@
       "name": "Clan Justice",
       "result": "Pinewatch justice prevails. Garrison authority is humiliated, and clan patrols hold the road.",
       "ambience": "Pinewatch axes stand at Greyford's gate. Garrison soldiers keep to their hall, and the market speaks in northern accents.",
-      "factionDeltas": { "FAC_PINEWATCH_CLAN": 25, "FAC_GREYFORD_GARRISON": -22, "FAC_TOWNFOLK_GREYFORD": 5, "FAC_MIRE_HOLLOW_BAND": -8 },
+      "factionDeltas": {
+        "FAC_PINEWATCH_CLAN": 25,
+        "FAC_GREYFORD_GARRISON": -22,
+        "FAC_TOWNFOLK_GREYFORD": 5,
+        "FAC_MIRE_HOLLOW_BAND": -8
+      },
       "tension": 6,
       "priceMult": 1.04,
       "tradeDisrupted": 1,
       "wantedPoster": "WANTED BY PINEWATCH: RED CASS — 50 GOLD. Clan law applies.",
       "npcChanges": [
-        { "npc": "elric", "scheduleOverride": "garrison_hall" },
-        { "npc": "sera", "state": "hiding" },
-        { "npc": "garrick", "state": "gone" },
-        { "npc": "hrold", "scheduleOverride": "market_square" },
-        { "npc": "torvald", "scheduleOverride": "market_square" }
+        {
+          "npc": "elric",
+          "scheduleOverride": "garrison_hall"
+        },
+        {
+          "npc": "sera",
+          "state": "hiding"
+        },
+        {
+          "npc": "garrick",
+          "state": "gone"
+        },
+        {
+          "npc": "hrold",
+          "scheduleOverride": "market_square"
+        },
+        {
+          "npc": "torvald",
+          "scheduleOverride": "market_square"
+        }
       ],
       "patrols": [
-        { "map": "greyford", "loc": "market_square", "sprite": "npc_clan", "label": "Clan watch" },
-        { "map": "greyford", "loc": "town_gatehouse", "sprite": "npc_clan", "label": "Clan gate watch" },
-        { "map": "frostmere", "loc": "camp_gate", "sprite": "npc_clan", "label": "Camp guard" }
+        {
+          "map": "greyford",
+          "loc": "market_square",
+          "sprite": "npc_clan",
+          "label": "Clan watch"
+        },
+        {
+          "map": "greyford",
+          "loc": "town_gatehouse",
+          "sprite": "npc_clan",
+          "label": "Clan gate watch"
+        },
+        {
+          "map": "frostmere",
+          "loc": "camp_gate",
+          "sprite": "npc_clan",
+          "label": "Camp guard"
+        }
       ],
       "hostileSpawns": [
-        { "map": "greyford", "loc": "garrison_yard", "kind": "soldier" },
-        { "map": "mire", "loc": "mire_camp", "kind": "bandit" }
+        {
+          "map": "greyford",
+          "loc": "garrison_yard",
+          "kind": "soldier"
+        },
+        {
+          "map": "mire",
+          "loc": "mire_camp",
+          "kind": "bandit"
+        }
       ],
       "rumour": "RUMOUR_CLAN_JUSTICE",
       "travelNote": "Clan tolls apply on the north road."
@@ -209,25 +427,65 @@
       "name": "Negotiated Truce",
       "result": "The true culprits are exposed. Garrison and clan share the watch; trade and trust begin to mend.",
       "ambience": "Garrison and clan guards share the market watch. Carts roll again, and Mira pours for both colours.",
-      "factionDeltas": { "FAC_GREYFORD_GARRISON": 10, "FAC_PINEWATCH_CLAN": 10, "FAC_TOWNFOLK_GREYFORD": 20, "FAC_MIRE_HOLLOW_BAND": -15 },
+      "factionDeltas": {
+        "FAC_GREYFORD_GARRISON": 10,
+        "FAC_PINEWATCH_CLAN": 10,
+        "FAC_TOWNFOLK_GREYFORD": 20,
+        "FAC_MIRE_HOLLOW_BAND": -15
+      },
       "tension": -25,
       "priceMult": 0.9,
       "tradeDisrupted": 0,
       "wantedPoster": "WANTED: RED CASS — 60 GOLD. Evidence of the convoy ambush. Reward on conviction.",
       "npcChanges": [
-        { "npc": "cass", "state": "gone" },
-        { "npc": "jorin", "state": "alive", "scheduleOverride": "river_dock" },
-        { "npc": "hrold", "scheduleOverride": "camp_council" },
-        { "npc": "elric", "scheduleOverride": "market_square" },
-        { "npc": "tamsin", "state": "alive" }
+        {
+          "npc": "cass",
+          "state": "gone"
+        },
+        {
+          "npc": "jorin",
+          "state": "alive",
+          "scheduleOverride": "river_dock"
+        },
+        {
+          "npc": "hrold",
+          "scheduleOverride": "camp_council"
+        },
+        {
+          "npc": "elric",
+          "scheduleOverride": "market_square"
+        },
+        {
+          "npc": "tamsin",
+          "state": "alive"
+        }
       ],
       "patrols": [
-        { "map": "greyford", "loc": "market_square", "sprite": "npc_guard", "label": "Joint watch" },
-        { "map": "greyford", "loc": "town_gatehouse", "sprite": "npc_clan", "label": "Clan gate watch" },
-        { "map": "stonebridge", "loc": "stonebridge_bridge", "sprite": "npc_guard", "label": "Road watch" }
+        {
+          "map": "greyford",
+          "loc": "market_square",
+          "sprite": "npc_guard",
+          "label": "Joint watch"
+        },
+        {
+          "map": "greyford",
+          "loc": "town_gatehouse",
+          "sprite": "npc_clan",
+          "label": "Clan gate watch"
+        },
+        {
+          "map": "stonebridge",
+          "loc": "stonebridge_bridge",
+          "sprite": "npc_guard",
+          "label": "Road watch"
+        }
       ],
       "hostileSpawns": [
-        { "map": "mire", "loc": "mire_cave", "kind": "bandit" }
+        {
+          "map": "mire",
+          "loc": "mire_cave",
+          "kind": "bandit"
+        }
       ],
       "rumour": "RUMOUR_TRUCE",
       "travelNote": "Joint patrols keep the roads open."
@@ -237,28 +495,77 @@
       "name": "Chaos Exploited",
       "result": "You sold the truth to the highest bidder. The band profits, the town suffers, and both sides blame each other.",
       "ambience": "Mire bandits swagger through the market. Shutters stay closed, prices climb, and the gate guards look the other way.",
-      "factionDeltas": { "FAC_MIRE_HOLLOW_BAND": 25, "FAC_GREYFORD_GARRISON": -15, "FAC_PINEWATCH_CLAN": -15, "FAC_TOWNFOLK_GREYFORD": -25 },
+      "factionDeltas": {
+        "FAC_MIRE_HOLLOW_BAND": 25,
+        "FAC_GREYFORD_GARRISON": -15,
+        "FAC_PINEWATCH_CLAN": -15,
+        "FAC_TOWNFOLK_GREYFORD": -25
+      },
       "tension": 30,
       "priceMult": 1.16,
       "tradeDisrupted": 2,
       "wantedPoster": "WANTED: THE GREYFORD MEDDLER — 60 GOLD. For extortion and conspiracy. By order of the town council.",
       "npcChanges": [
-        { "npc": "jorin", "state": "gone" },
-        { "npc": "mira", "state": "hiding" },
-        { "npc": "tamsin", "state": "fleeing" },
-        { "npc": "hrold", "state": "gone" },
-        { "npc": "elric", "scheduleOverride": "garrison_hall" },
-        { "npc": "cass", "scheduleOverride": "market_square" },
-        { "npc": "red_jenny", "scheduleOverride": "market_square" }
+        {
+          "npc": "jorin",
+          "state": "gone"
+        },
+        {
+          "npc": "mira",
+          "state": "hiding"
+        },
+        {
+          "npc": "tamsin",
+          "state": "fleeing"
+        },
+        {
+          "npc": "hrold",
+          "state": "gone"
+        },
+        {
+          "npc": "elric",
+          "scheduleOverride": "garrison_hall"
+        },
+        {
+          "npc": "cass",
+          "scheduleOverride": "market_square"
+        },
+        {
+          "npc": "red_jenny",
+          "scheduleOverride": "market_square"
+        }
       ],
       "patrols": [
-        { "map": "greyford", "loc": "market_square", "sprite": "npc_bandit", "label": "Mire collectors" },
-        { "map": "greyford", "loc": "town_gatehouse", "sprite": "npc_bandit", "label": "Bought gate watch" },
-        { "map": "stonebridge", "loc": "stonebridge_bridge", "sprite": "npc_bandit", "label": "Mire tolls" }
+        {
+          "map": "greyford",
+          "loc": "market_square",
+          "sprite": "npc_bandit",
+          "label": "Mire collectors"
+        },
+        {
+          "map": "greyford",
+          "loc": "town_gatehouse",
+          "sprite": "npc_bandit",
+          "label": "Bought gate watch"
+        },
+        {
+          "map": "stonebridge",
+          "loc": "stonebridge_bridge",
+          "sprite": "npc_bandit",
+          "label": "Mire tolls"
+        }
       ],
       "hostileSpawns": [
-        { "map": "greyford", "loc": "market_square", "kind": "raider" },
-        { "map": "stonebridge", "loc": "stonebridge_road", "kind": "bandit" }
+        {
+          "map": "greyford",
+          "loc": "market_square",
+          "kind": "raider"
+        },
+        {
+          "map": "stonebridge",
+          "loc": "stonebridge_road",
+          "kind": "bandit"
+        }
       ],
       "rumour": "RUMOUR_CHAOS",
       "travelNote": "Bandit tolls and closed shutters."
@@ -268,29 +575,84 @@
       "name": "Escalation by Inaction",
       "result": "Inaction hardened both sides. Raids and reprisals empty the roads; the border becomes a war of attrition.",
       "ambience": "Smoke hangs over the south road. The market is half-empty, the shrine full, and every gate has a spear behind it.",
-      "factionDeltas": { "FAC_GREYFORD_GARRISON": -10, "FAC_PINEWATCH_CLAN": -10, "FAC_TOWNFOLK_GREYFORD": -20, "FAC_MIRE_HOLLOW_BAND": 10 },
+      "factionDeltas": {
+        "FAC_GREYFORD_GARRISON": -10,
+        "FAC_PINEWATCH_CLAN": -10,
+        "FAC_TOWNFOLK_GREYFORD": -20,
+        "FAC_MIRE_HOLLOW_BAND": 10
+      },
       "tension": 40,
       "priceMult": 1.22,
       "tradeDisrupted": 2,
       "wantedPoster": "WANTED: RED CASS — 60 GOLD. NO REWARD PAID. The garrison no longer answers for the south road.",
       "npcChanges": [
-        { "npc": "tamsin", "state": "fleeing" },
-        { "npc": "mira", "state": "hiding" },
-        { "npc": "hrold", "state": "gone" },
-        { "npc": "torvald", "state": "hostile", "scheduleOverride": "town_gatehouse" },
-        { "npc": "elric", "scheduleOverride": "garrison_hall" },
-        { "npc": "jorin", "state": "gone" }
+        {
+          "npc": "tamsin",
+          "state": "fleeing"
+        },
+        {
+          "npc": "mira",
+          "state": "hiding"
+        },
+        {
+          "npc": "hrold",
+          "state": "gone"
+        },
+        {
+          "npc": "torvald",
+          "state": "hostile",
+          "scheduleOverride": "town_gatehouse"
+        },
+        {
+          "npc": "elric",
+          "scheduleOverride": "garrison_hall"
+        },
+        {
+          "npc": "jorin",
+          "state": "gone"
+        }
       ],
       "patrols": [
-        { "map": "greyford", "loc": "market_square", "sprite": "npc_guard", "label": "Hardline patrol" },
-        { "map": "greyford", "loc": "town_gatehouse", "sprite": "npc_clan", "label": "Clan raiders" },
-        { "map": "stonebridge", "loc": "stonebridge_bridge", "sprite": "npc_bandit", "label": "Mire raiders" }
+        {
+          "map": "greyford",
+          "loc": "market_square",
+          "sprite": "npc_guard",
+          "label": "Hardline patrol"
+        },
+        {
+          "map": "greyford",
+          "loc": "town_gatehouse",
+          "sprite": "npc_clan",
+          "label": "Clan raiders"
+        },
+        {
+          "map": "stonebridge",
+          "loc": "stonebridge_bridge",
+          "sprite": "npc_bandit",
+          "label": "Mire raiders"
+        }
       ],
       "hostileSpawns": [
-        { "map": "greyford", "loc": "market_square", "kind": "raider" },
-        { "map": "stonebridge", "loc": "stonebridge_road", "kind": "bandit" },
-        { "map": "frostmere", "loc": "frostmere_ridge", "kind": "raider" },
-        { "map": "mire", "loc": "mire_camp", "kind": "bruiser" }
+        {
+          "map": "greyford",
+          "loc": "market_square",
+          "kind": "raider"
+        },
+        {
+          "map": "stonebridge",
+          "loc": "stonebridge_road",
+          "kind": "bandit"
+        },
+        {
+          "map": "frostmere",
+          "loc": "frostmere_ridge",
+          "kind": "raider"
+        },
+        {
+          "map": "mire",
+          "loc": "mire_camp",
+          "kind": "bruiser"
+        }
       ],
       "rumour": "RUMOUR_ESCALATION",
       "travelNote": "The roads are no longer safe."
@@ -372,6 +734,66 @@
         "Press Jorin about the night cargo.",
         "Search the dock shack for a record.",
         "Confront Jorin with what you found."
+      ],
+      "hidden": true
+    },
+    {
+      "id": "Q_WARDSTONE_FLICKER",
+      "name": "The Wardstone Flickers",
+      "type": "side",
+      "summary": "The ward-lights over Veylcrest gutter as something stirs in the old quarry below. Corvin Ashe needs a ward-shard and a reading of the Ice Gallery inscription.",
+      "steps": [
+        "Ask Corvin Ashe about the dimming ward-lights.",
+        "Recover a ward-shard from the Shard Nook in the Wardstone Depths.",
+        "Read the old ward inscription in the Ice Gallery with the shard in hand.",
+        "Bring word of the Deep Chamber to Corvin Ashe at Veylcrest."
+      ],
+      "hidden": true
+    },
+    {
+      "id": "Q_CROWNSPINE_FROST",
+      "name": "The Missing Survey",
+      "type": "side",
+      "summary": "Tobin Frost's survey party climbed to the Wardstone cave mouth and never came down. Their pack and notes are still on the pass.",
+      "steps": [
+        "Ask Tobin Frost about his overdue survey party at the pass camp.",
+        "Search the pine shelf for the survey pack and the cave mouth cairn for their notes.",
+        "Tell Tobin what happened to his survey party."
+      ],
+      "hidden": true
+    },
+    {
+      "id": "Q_MARVONA_PATRON",
+      "name": "A Patron's Wager",
+      "type": "side",
+      "summary": "Tribune Lyra Sestara will sponsor a fighter who can win in the Iron Ring — and she pays her debts in public.",
+      "steps": [
+        "Hear Tribune Lyra's offer at the Iron Ring.",
+        "Win a sanctioned bout at the Iron Ring and collect her patron purse."
+      ],
+      "hidden": true
+    },
+    {
+      "id": "Q_BRASS_KINDLED",
+      "name": "Ash on the Brass Road",
+      "type": "side",
+      "summary": "Legate Varro wants proof of what the Kindled are doing at the Brass Gate ruins and in the Sunken Aqueduct.",
+      "steps": [
+        "Ask Legate Varro about the ash-preachers on the Brass Road.",
+        "Search the Brass Gate ruins for a Kindled cipher and the Sunken Aqueduct for their fire-mark.",
+        "Bring the cipher and what you saw to Legate Varro at Marvona barracks."
+      ],
+      "hidden": true
+    },
+    {
+      "id": "Q_SAFFRON_WELLS",
+      "name": "The Oasis Talisman",
+      "type": "side",
+      "summary": "Ruhi's oasis is fouling from the deep water out. A Kindled well-seal is hidden in the raider camp, and the island spring at the pool's heart must be cleansed with it.",
+      "steps": [
+        "Ask Ruhi the Water-Seller about the fouled oasis.",
+        "Find the Kindled well-seal hidden in the raider camp's ledger chest.",
+        "Cleanse the island spring at the heart of the oasis, then return to Ruhi."
       ],
       "hidden": true
     }

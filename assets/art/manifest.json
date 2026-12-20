@@ -1,226 +1,1269 @@
 {
   "version": 1,
   "textures": {
-    "wall_brick_grey": { "file": "textures/wall_brick_grey.png" },
-    "wall_brick_moss": { "file": "textures/wall_brick_moss.png" },
-    "wall_crypt": { "file": "textures/wall_crypt.png" },
-    "wall_wood": { "file": "textures/wall_wood.png" },
-    "wall_iron": { "file": "textures/wall_iron.png" },
-    "wall_banner": { "file": "textures/wall_banner.png" },
-    "wall_skull": { "file": "textures/wall_skull.png" },
-    "wall_rock": { "file": "textures/wall_rock.png" },
-    "door_wood": { "file": "textures/door_wood.png" },
-    "door_gold": { "file": "textures/door_gold.png" },
-    "door_secret": { "file": "textures/door_secret.png" },
-    "switch_off": { "file": "textures/switch_off.png" },
-    "switch_on": { "file": "textures/switch_on.png" },
-    "floor_flag": { "file": "textures/floor_flag.png" },
-    "floor_cobble": { "file": "textures/floor_cobble.png" },
-    "floor_moss": { "file": "textures/floor_moss.png" },
-    "floor_blood": { "file": "textures/floor_blood.png" },
-    "floor_wood": { "file": "textures/floor_wood.png" },
-    "floor_metal": { "file": "textures/floor_metal.png" },
-    "floor_dirt": { "file": "textures/floor_dirt.png" },
-    "water_0": { "file": "textures/water_0.png" },
-    "water_1": { "file": "textures/water_1.png" },
-    "water_2": { "file": "textures/water_2.png" },
-    "water_3": { "file": "textures/water_3.png" },
-    "ceil_dark": { "file": "textures/ceil_dark.png" },
-    "ceil_wood": { "file": "textures/ceil_wood.png" },
-    "ceil_crypt": { "file": "textures/ceil_crypt.png" },
-    "ceil_rock": { "file": "textures/ceil_rock.png" },
-    "floor_grass": { "file": "textures/floor_grass.png" },
-    "floor_reed": { "file": "textures/floor_reed.png" },
-    "floor_marsh": { "file": "textures/floor_marsh.png" },
-    "floor_snow": { "file": "textures/floor_snow.png" },
-    "floor_snow_path": { "file": "textures/floor_snow_path.png" },
-    "floor_pine": { "file": "textures/floor_pine.png" },
-    "floor_ice": { "file": "textures/floor_ice.png" },
-    "floor_barrow": { "file": "textures/floor_barrow.png" },
-    "floor_cave": { "file": "textures/floor_cave.png" },
-    "wall_plaster": { "file": "textures/wall_plaster.png" },
-    "wall_hedge": { "file": "textures/wall_hedge.png" },
-    "wall_palisade": { "file": "textures/wall_palisade.png" },
-    "wall_pine": { "file": "textures/wall_pine.png" },
-    "wall_snow_rock": { "file": "textures/wall_snow_rock.png" },
-    "wall_reeds": { "file": "textures/wall_reeds.png" },
-    "wall_barrow": { "file": "textures/wall_barrow.png" },
-    "sky_marches": { "file": "textures/sky_marches.png", "w": 128, "h": 128 }
+    "wall_brick_grey": {
+      "file": "textures/wall_brick_grey.png"
+    },
+    "wall_brick_moss": {
+      "file": "textures/wall_brick_moss.png"
+    },
+    "wall_crypt": {
+      "file": "textures/wall_crypt.png"
+    },
+    "wall_wood": {
+      "file": "textures/wall_wood.png"
+    },
+    "wall_iron": {
+      "file": "textures/wall_iron.png"
+    },
+    "wall_banner": {
+      "file": "textures/wall_banner.png"
+    },
+    "wall_skull": {
+      "file": "textures/wall_skull.png"
+    },
+    "wall_rock": {
+      "file": "textures/wall_rock.png"
+    },
+    "door_wood": {
+      "file": "textures/door_wood.png"
+    },
+    "door_gold": {
+      "file": "textures/door_gold.png"
+    },
+    "door_secret": {
+      "file": "textures/door_secret.png"
+    },
+    "switch_off": {
+      "file": "textures/switch_off.png"
+    },
+    "switch_on": {
+      "file": "textures/switch_on.png"
+    },
+    "floor_flag": {
+      "file": "textures/floor_flag.png"
+    },
+    "floor_cobble": {
+      "file": "textures/floor_cobble.png"
+    },
+    "floor_moss": {
+      "file": "textures/floor_moss.png"
+    },
+    "floor_blood": {
+      "file": "textures/floor_blood.png"
+    },
+    "floor_wood": {
+      "file": "textures/floor_wood.png"
+    },
+    "floor_metal": {
+      "file": "textures/floor_metal.png"
+    },
+    "floor_dirt": {
+      "file": "textures/floor_dirt.png"
+    },
+    "water_0": {
+      "file": "textures/water_0.png"
+    },
+    "water_1": {
+      "file": "textures/water_1.png"
+    },
+    "water_2": {
+      "file": "textures/water_2.png"
+    },
+    "water_3": {
+      "file": "textures/water_3.png"
+    },
+    "ceil_dark": {
+      "file": "textures/ceil_dark.png"
+    },
+    "ceil_wood": {
+      "file": "textures/ceil_wood.png"
+    },
+    "ceil_crypt": {
+      "file": "textures/ceil_crypt.png"
+    },
+    "ceil_rock": {
+      "file": "textures/ceil_rock.png"
+    },
+    "floor_grass": {
+      "file": "textures/floor_grass.png"
+    },
+    "floor_reed": {
+      "file": "textures/floor_reed.png"
+    },
+    "floor_marsh": {
+      "file": "textures/floor_marsh.png"
+    },
+    "floor_snow": {
+      "file": "textures/floor_snow.png"
+    },
+    "floor_snow_path": {
+      "file": "textures/floor_snow_path.png"
+    },
+    "floor_pine": {
+      "file": "textures/floor_pine.png"
+    },
+    "floor_ice": {
+      "file": "textures/floor_ice.png"
+    },
+    "floor_barrow": {
+      "file": "textures/floor_barrow.png"
+    },
+    "floor_cave": {
+      "file": "textures/floor_cave.png"
+    },
+    "wall_plaster": {
+      "file": "textures/wall_plaster.png"
+    },
+    "wall_hedge": {
+      "file": "textures/wall_hedge.png"
+    },
+    "wall_palisade": {
+      "file": "textures/wall_palisade.png"
+    },
+    "wall_pine": {
+      "file": "textures/wall_pine.png"
+    },
+    "wall_snow_rock": {
+      "file": "textures/wall_snow_rock.png"
+    },
+    "wall_reeds": {
+      "file": "textures/wall_reeds.png"
+    },
+    "wall_barrow": {
+      "file": "textures/wall_barrow.png"
+    },
+    "sky_marches": {
+      "file": "textures/sky_marches.png",
+      "w": 128,
+      "h": 128
+    },
+    "floor_sand": {
+      "file": "textures/floor_sand.png"
+    },
+    "wall_sandstone": {
+      "file": "textures/wall_sandstone.png"
+    },
+    "floor_marble": {
+      "file": "textures/floor_marble.png"
+    },
+    "wall_marble": {
+      "file": "textures/wall_marble.png"
+    }
   },
   "sprites": {
     "ghoul": {
-      "file": "sprites/ghoul.png", "fw": 40, "fh": 56, "cols": 12, "rows": 8, "worldW": 40, "worldH": 56,
+      "file": "sprites/ghoul.png",
+      "fw": 40,
+      "fh": 56,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 40,
+      "worldH": 56,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 7, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 12, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 9, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 9,
+          "loop": false
+        }
       }
     },
     "skeleton": {
-      "file": "sprites/skeleton.png", "fw": 44, "fh": 60, "cols": 12, "rows": 8, "worldW": 42, "worldH": 58,
+      "file": "sprites/skeleton.png",
+      "fw": 44,
+      "fh": 60,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 42,
+      "worldH": 58,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 6, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 10, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 8, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 8,
+          "loop": false
+        }
       }
     },
     "spider": {
-      "file": "sprites/spider.png", "fw": 56, "fh": 40, "cols": 12, "rows": 8, "worldW": 52, "worldH": 38,
+      "file": "sprites/spider.png",
+      "fw": 56,
+      "fh": 40,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 52,
+      "worldH": 38,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 10, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 14, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 10, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 10,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 14,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 10,
+          "loop": false
+        }
       }
     },
     "cultist": {
-      "file": "sprites/cultist.png", "fw": 40, "fh": 60, "cols": 12, "rows": 8, "worldW": 40, "worldH": 58,
+      "file": "sprites/cultist.png",
+      "fw": 40,
+      "fh": 60,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 40,
+      "worldH": 58,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 6, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 9, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 8, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 9,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 8,
+          "loop": false
+        }
       }
     },
     "warden": {
-      "file": "sprites/warden.png", "fw": 96, "fh": 112, "cols": 17, "rows": 8, "worldW": 96, "worldH": 110,
+      "file": "sprites/warden.png",
+      "fw": 96,
+      "fh": 112,
+      "cols": 17,
+      "rows": 8,
+      "worldW": 96,
+      "worldH": 110,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 5, "loop": true },
-        "slam": { "frames": [4, 5, 6, 7], "fps": 8, "loop": false },
-        "cast": { "frames": [8, 9, 10], "fps": 8, "loop": false },
-        "pain": { "frames": [11], "fps": 1, "loop": false },
-        "die": { "frames": [12, 13, 14, 15, 16], "fps": 6, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 5,
+          "loop": true
+        },
+        "slam": {
+          "frames": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "fps": 8,
+          "loop": false
+        },
+        "cast": {
+          "frames": [
+            8,
+            9,
+            10
+          ],
+          "fps": 8,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            11
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "fps": 6,
+          "loop": false
+        }
       }
     },
-    "arrow": { "file": "sprites/arrow.png", "fw": 16, "fh": 8, "cols": 1, "rows": 1, "worldW": 12, "worldH": 6 },
+    "arrow": {
+      "file": "sprites/arrow.png",
+      "fw": 16,
+      "fh": 8,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 12,
+      "worldH": 6
+    },
     "fireball": {
-      "file": "sprites/fireball.png", "fw": 16, "fh": 16, "cols": 3, "rows": 1, "worldW": 16, "worldH": 16,
-      "anims": { "burn": { "frames": [0, 1, 2], "fps": 10, "loop": true } }
+      "file": "sprites/fireball.png",
+      "fw": 16,
+      "fh": 16,
+      "cols": 3,
+      "rows": 1,
+      "worldW": 16,
+      "worldH": 16,
+      "anims": {
+        "burn": {
+          "frames": [
+            0,
+            1,
+            2
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
     },
     "darkbolt": {
-      "file": "sprites/darkbolt.png", "fw": 16, "fh": 16, "cols": 2, "rows": 1, "worldW": 16, "worldH": 16,
-      "anims": { "burn": { "frames": [0, 1], "fps": 8, "loop": true } }
+      "file": "sprites/darkbolt.png",
+      "fw": 16,
+      "fh": 16,
+      "cols": 2,
+      "rows": 1,
+      "worldW": 16,
+      "worldH": 16,
+      "anims": {
+        "burn": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 8,
+          "loop": true
+        }
+      }
     },
     "boss_fire": {
-      "file": "sprites/boss_fire.png", "fw": 24, "fh": 24, "cols": 3, "rows": 1, "worldW": 24, "worldH": 24,
-      "anims": { "burn": { "frames": [0, 1, 2], "fps": 10, "loop": true } }
+      "file": "sprites/boss_fire.png",
+      "fw": 24,
+      "fh": 24,
+      "cols": 3,
+      "rows": 1,
+      "worldW": 24,
+      "worldH": 24,
+      "anims": {
+        "burn": {
+          "frames": [
+            0,
+            1,
+            2
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
     },
     "ember_burst": {
-      "file": "sprites/ember_burst.png", "fw": 32, "fh": 32, "cols": 4, "rows": 1, "worldW": 32, "worldH": 32,
-      "anims": { "burst": { "frames": [0, 1, 2, 3], "fps": 14, "loop": false } }
+      "file": "sprites/ember_burst.png",
+      "fw": 32,
+      "fh": 32,
+      "cols": 4,
+      "rows": 1,
+      "worldW": 32,
+      "worldH": 32,
+      "anims": {
+        "burst": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 14,
+          "loop": false
+        }
+      }
     },
     "heal_glow": {
-      "file": "sprites/heal_glow.png", "fw": 32, "fh": 48, "cols": 4, "rows": 1, "worldW": 32, "worldH": 48,
-      "anims": { "glow": { "frames": [0, 1, 2, 3], "fps": 10, "loop": false } }
+      "file": "sprites/heal_glow.png",
+      "fw": 32,
+      "fh": 48,
+      "cols": 4,
+      "rows": 1,
+      "worldW": 32,
+      "worldH": 48,
+      "anims": {
+        "glow": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
     },
-    "potion_health": { "file": "sprites/potion_health.png", "fw": 16, "fh": 20, "cols": 1, "rows": 1, "worldW": 14, "worldH": 18 },
-    "mana_crystal": { "file": "sprites/mana_crystal.png", "fw": 16, "fh": 20, "cols": 1, "rows": 1, "worldW": 14, "worldH": 18 },
-    "arrows_bundle": { "file": "sprites/arrows_bundle.png", "fw": 18, "fh": 18, "cols": 1, "rows": 1, "worldW": 16, "worldH": 16 },
-    "gold_pile": { "file": "sprites/gold_pile.png", "fw": 20, "fh": 14, "cols": 1, "rows": 1, "worldW": 18, "worldH": 12 },
-    "key_gold": { "file": "sprites/key_gold.png", "fw": 16, "fh": 20, "cols": 1, "rows": 1, "worldW": 14, "worldH": 18 },
-    "key_iron": { "file": "sprites/key_iron.png", "fw": 16, "fh": 20, "cols": 1, "rows": 1, "worldW": 14, "worldH": 18 },
-    "tome_heal": { "file": "sprites/tome_heal.png", "fw": 20, "fh": 20, "cols": 1, "rows": 1, "worldW": 18, "worldH": 18 },
-    "armor_chain": { "file": "sprites/armor_chain.png", "fw": 24, "fh": 24, "cols": 1, "rows": 1, "worldW": 22, "worldH": 22 },
-    "weapon_axe": { "file": "sprites/weapon_axe.png", "fw": 32, "fh": 32, "cols": 1, "rows": 1, "worldW": 30, "worldH": 30 },
-    "weapon_bow": { "file": "sprites/weapon_bow.png", "fw": 32, "fh": 40, "cols": 1, "rows": 1, "worldW": 30, "worldH": 38 },
+    "potion_health": {
+      "file": "sprites/potion_health.png",
+      "fw": 16,
+      "fh": 20,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 14,
+      "worldH": 18
+    },
+    "mana_crystal": {
+      "file": "sprites/mana_crystal.png",
+      "fw": 16,
+      "fh": 20,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 14,
+      "worldH": 18
+    },
+    "arrows_bundle": {
+      "file": "sprites/arrows_bundle.png",
+      "fw": 18,
+      "fh": 18,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 16,
+      "worldH": 16
+    },
+    "gold_pile": {
+      "file": "sprites/gold_pile.png",
+      "fw": 20,
+      "fh": 14,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 18,
+      "worldH": 12
+    },
+    "key_gold": {
+      "file": "sprites/key_gold.png",
+      "fw": 16,
+      "fh": 20,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 14,
+      "worldH": 18
+    },
+    "key_iron": {
+      "file": "sprites/key_iron.png",
+      "fw": 16,
+      "fh": 20,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 14,
+      "worldH": 18
+    },
+    "tome_heal": {
+      "file": "sprites/tome_heal.png",
+      "fw": 20,
+      "fh": 20,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 18,
+      "worldH": 18
+    },
+    "armor_chain": {
+      "file": "sprites/armor_chain.png",
+      "fw": 24,
+      "fh": 24,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 22,
+      "worldH": 22
+    },
+    "weapon_axe": {
+      "file": "sprites/weapon_axe.png",
+      "fw": 32,
+      "fh": 32,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 30,
+      "worldH": 30
+    },
+    "weapon_bow": {
+      "file": "sprites/weapon_bow.png",
+      "fw": 32,
+      "fh": 40,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 30,
+      "worldH": 38
+    },
     "torch": {
-      "file": "sprites/torch.png", "fw": 16, "fh": 40, "cols": 4, "rows": 1, "worldW": 16, "worldH": 44,
-      "anims": { "burn": { "frames": [0, 1, 2, 3], "fps": 8, "loop": true } }
+      "file": "sprites/torch.png",
+      "fw": 16,
+      "fh": 40,
+      "cols": 4,
+      "rows": 1,
+      "worldW": 16,
+      "worldH": 44,
+      "anims": {
+        "burn": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        }
+      }
     },
     "brazier": {
-      "file": "sprites/brazier.png", "fw": 24, "fh": 36, "cols": 4, "rows": 1, "worldW": 24, "worldH": 36,
-      "anims": { "burn": { "frames": [0, 1, 2, 3], "fps": 8, "loop": true } }
-    },
-    "barrel": { "file": "sprites/barrel.png", "fw": 24, "fh": 32, "cols": 1, "rows": 1, "worldW": 22, "worldH": 30 },
-    "bones": { "file": "sprites/bones.png", "fw": 28, "fh": 12, "cols": 1, "rows": 1, "worldW": 28, "worldH": 10 },
-    "chest": { "file": "sprites/chest.png", "fw": 32, "fh": 28, "cols": 1, "rows": 1, "worldW": 30, "worldH": 26 },
-    "bandit": {
-      "file": "sprites/bandit.png", "fw": 44, "fh": 60, "cols": 12, "rows": 8, "worldW": 40, "worldH": 54,
+      "file": "sprites/brazier.png",
+      "fw": 24,
+      "fh": 36,
+      "cols": 4,
+      "rows": 1,
+      "worldW": 24,
+      "worldH": 36,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 8, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 13, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 9, "loop": false }
+        "burn": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        }
+      }
+    },
+    "barrel": {
+      "file": "sprites/barrel.png",
+      "fw": 24,
+      "fh": 32,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 22,
+      "worldH": 30
+    },
+    "bones": {
+      "file": "sprites/bones.png",
+      "fw": 28,
+      "fh": 12,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 28,
+      "worldH": 10
+    },
+    "chest": {
+      "file": "sprites/chest.png",
+      "fw": 32,
+      "fh": 28,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 30,
+      "worldH": 26
+    },
+    "bandit": {
+      "file": "sprites/bandit.png",
+      "fw": 44,
+      "fh": 60,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 40,
+      "worldH": 54,
+      "anims": {
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 13,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 9,
+          "loop": false
+        }
       }
     },
     "bruiser": {
-      "file": "sprites/bruiser.png", "fw": 44, "fh": 60, "cols": 12, "rows": 8, "worldW": 43, "worldH": 57,
+      "file": "sprites/bruiser.png",
+      "fw": 44,
+      "fh": 60,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 43,
+      "worldH": 57,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 5, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 7, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 7, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 5,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 7,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 7,
+          "loop": false
+        }
       }
     },
     "soldier": {
-      "file": "sprites/soldier.png", "fw": 44, "fh": 60, "cols": 12, "rows": 8, "worldW": 41, "worldH": 55,
+      "file": "sprites/soldier.png",
+      "fw": 44,
+      "fh": 60,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 41,
+      "worldH": 55,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 6, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 9, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 8, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 9,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 8,
+          "loop": false
+        }
       }
     },
     "raider": {
-      "file": "sprites/raider.png", "fw": 44, "fh": 60, "cols": 12, "rows": 8, "worldW": 42, "worldH": 56,
+      "file": "sprites/raider.png",
+      "fw": 44,
+      "fh": 60,
+      "cols": 12,
+      "rows": 8,
+      "worldW": 42,
+      "worldH": 56,
       "anims": {
-        "walk": { "frames": [0, 1, 2, 3], "fps": 7, "loop": true },
-        "attack": { "frames": [4, 5, 6], "fps": 10, "loop": false },
-        "pain": { "frames": [7], "fps": 1, "loop": false },
-        "die": { "frames": [8, 9, 10, 11], "fps": 8, "loop": false }
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "pain": {
+          "frames": [
+            7
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "die": {
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "fps": 8,
+          "loop": false
+        }
       }
     },
-    "npc_elric": { "file": "sprites/npc_elric.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_sera": { "file": "sprites/npc_sera.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_mira": { "file": "sprites/npc_mira.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_bram": { "file": "sprites/npc_bram.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 39, "worldH": 53 },
-    "npc_hrold": { "file": "sprites/npc_hrold.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_ylva": { "file": "sprites/npc_ylva.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 35, "worldH": 51 },
-    "npc_jorin": { "file": "sprites/npc_jorin.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_tamsin": { "file": "sprites/npc_tamsin.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 35, "worldH": 51 },
-    "npc_cass": { "file": "sprites/npc_cass.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_odrin": { "file": "sprites/npc_odrin.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 37, "worldH": 53 },
-    "npc_alden": { "file": "sprites/npc_alden.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_edda": { "file": "sprites/npc_edda.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 35, "worldH": 51 },
-    "npc_guard": { "file": "sprites/npc_guard.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 37, "worldH": 53 },
-    "npc_clan": { "file": "sprites/npc_clan.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 38, "worldH": 53 },
-    "npc_bandit": { "file": "sprites/npc_bandit.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 35, "worldH": 51 },
-    "npc_hermit": { "file": "sprites/npc_hermit.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_hunter": { "file": "sprites/npc_hunter.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 },
-    "npc_villager": { "file": "sprites/npc_villager.png", "fw": 40, "fh": 58, "cols": 1, "rows": 1, "worldW": 36, "worldH": 52 }
+    "npc_elric": {
+      "file": "sprites/npc_elric.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_sera": {
+      "file": "sprites/npc_sera.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_mira": {
+      "file": "sprites/npc_mira.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_bram": {
+      "file": "sprites/npc_bram.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 39,
+      "worldH": 53
+    },
+    "npc_hrold": {
+      "file": "sprites/npc_hrold.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_ylva": {
+      "file": "sprites/npc_ylva.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 35,
+      "worldH": 51
+    },
+    "npc_jorin": {
+      "file": "sprites/npc_jorin.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_tamsin": {
+      "file": "sprites/npc_tamsin.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 35,
+      "worldH": 51
+    },
+    "npc_cass": {
+      "file": "sprites/npc_cass.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_odrin": {
+      "file": "sprites/npc_odrin.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 37,
+      "worldH": 53
+    },
+    "npc_alden": {
+      "file": "sprites/npc_alden.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_edda": {
+      "file": "sprites/npc_edda.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 35,
+      "worldH": 51
+    },
+    "npc_guard": {
+      "file": "sprites/npc_guard.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 37,
+      "worldH": 53
+    },
+    "npc_clan": {
+      "file": "sprites/npc_clan.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 38,
+      "worldH": 53
+    },
+    "npc_bandit": {
+      "file": "sprites/npc_bandit.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 35,
+      "worldH": 51
+    },
+    "npc_hermit": {
+      "file": "sprites/npc_hermit.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_hunter": {
+      "file": "sprites/npc_hunter.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_villager": {
+      "file": "sprites/npc_villager.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_scholar": {
+      "file": "sprites/npc_scholar.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_legion": {
+      "file": "sprites/npc_legion.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_sarvan": {
+      "file": "sprites/npc_sarvan.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    },
+    "npc_preacher": {
+      "file": "sprites/npc_preacher.png",
+      "fw": 40,
+      "fh": 58,
+      "cols": 1,
+      "rows": 1,
+      "worldW": 36,
+      "worldH": 52
+    }
   },
   "ui": {
-    "title_bg": { "file": "ui/title_bg.png", "fw": 320, "fh": 200, "cols": 1, "rows": 1 },
-    "title_logo": { "file": "ui/title_logo.png", "fw": 320, "fh": 64, "cols": 1, "rows": 1 },
-    "hud_bar": { "file": "ui/hud_bar.png", "fw": 320, "fh": 32, "cols": 1, "rows": 1 },
-    "hud_face": {
-      "file": "ui/hud_face.png", "fw": 24, "fh": 29, "cols": 6, "rows": 1,
-      "anims": { "idle": { "frames": [0, 1], "fps": 2, "loop": true }, "hurt": { "frames": [2], "fps": 1, "loop": false }, "attack": { "frames": [3], "fps": 1, "loop": false }, "pickup": { "frames": [4], "fps": 1, "loop": false }, "dead": { "frames": [5], "fps": 1, "loop": false } }
+    "title_bg": {
+      "file": "ui/title_bg.png",
+      "fw": 320,
+      "fh": 200,
+      "cols": 1,
+      "rows": 1
     },
-    "hud_key_gold": { "file": "ui/hud_key_gold.png", "fw": 12, "fh": 16, "cols": 1, "rows": 1 },
-    "hud_key_iron": { "file": "ui/hud_key_iron.png", "fw": 12, "fh": 16, "cols": 1, "rows": 1 },
+    "title_logo": {
+      "file": "ui/title_logo.png",
+      "fw": 320,
+      "fh": 64,
+      "cols": 1,
+      "rows": 1
+    },
+    "hud_bar": {
+      "file": "ui/hud_bar.png",
+      "fw": 320,
+      "fh": 32,
+      "cols": 1,
+      "rows": 1
+    },
+    "hud_face": {
+      "file": "ui/hud_face.png",
+      "fw": 24,
+      "fh": 29,
+      "cols": 6,
+      "rows": 1,
+      "anims": {
+        "idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "hurt": {
+          "frames": [
+            2
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "attack": {
+          "frames": [
+            3
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "pickup": {
+          "frames": [
+            4
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "dead": {
+          "frames": [
+            5
+          ],
+          "fps": 1,
+          "loop": false
+        }
+      }
+    },
+    "hud_key_gold": {
+      "file": "ui/hud_key_gold.png",
+      "fw": 12,
+      "fh": 16,
+      "cols": 1,
+      "rows": 1
+    },
+    "hud_key_iron": {
+      "file": "ui/hud_key_iron.png",
+      "fw": 12,
+      "fh": 16,
+      "cols": 1,
+      "rows": 1
+    },
     "wpn_sword": {
-      "file": "ui/wpn_sword.png", "fw": 128, "fh": 120, "cols": 4, "rows": 1,
-      "anims": { "idle": { "frames": [0], "fps": 1, "loop": true }, "attack": { "frames": [1, 2, 3], "fps": 14, "loop": false } }
+      "file": "ui/wpn_sword.png",
+      "fw": 128,
+      "fh": 120,
+      "cols": 4,
+      "rows": 1,
+      "anims": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "fps": 14,
+          "loop": false
+        }
+      }
     },
     "wpn_axe": {
-      "file": "ui/wpn_axe.png", "fw": 136, "fh": 128, "cols": 4, "rows": 1,
-      "anims": { "idle": { "frames": [0], "fps": 1, "loop": true }, "attack": { "frames": [1, 2, 3], "fps": 9, "loop": false } }
+      "file": "ui/wpn_axe.png",
+      "fw": 136,
+      "fh": 128,
+      "cols": 4,
+      "rows": 1,
+      "anims": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            1,
+            2,
+            3
+          ],
+          "fps": 9,
+          "loop": false
+        }
+      }
     },
     "wpn_bow": {
-      "file": "ui/wpn_bow.png", "fw": 128, "fh": 132, "cols": 3, "rows": 1,
-      "anims": { "idle": { "frames": [0], "fps": 1, "loop": true }, "attack": { "frames": [1, 2], "fps": 10, "loop": false } }
+      "file": "ui/wpn_bow.png",
+      "fw": 128,
+      "fh": 132,
+      "cols": 3,
+      "rows": 1,
+      "anims": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            1,
+            2
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
     },
     "wpn_spell_fire": {
-      "file": "ui/wpn_spell_fire.png", "fw": 96, "fh": 88, "cols": 3, "rows": 1,
-      "anims": { "idle": { "frames": [0], "fps": 1, "loop": true }, "attack": { "frames": [1, 2], "fps": 12, "loop": false } }
+      "file": "ui/wpn_spell_fire.png",
+      "fw": 96,
+      "fh": 88,
+      "cols": 3,
+      "rows": 1,
+      "anims": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            1,
+            2
+          ],
+          "fps": 12,
+          "loop": false
+        }
+      }
     },
     "wpn_spell_heal": {
-      "file": "ui/wpn_spell_heal.png", "fw": 96, "fh": 88, "cols": 3, "rows": 1,
-      "anims": { "idle": { "frames": [0], "fps": 1, "loop": true }, "attack": { "frames": [1, 2], "fps": 12, "loop": false } }
+      "file": "ui/wpn_spell_heal.png",
+      "fw": 96,
+      "fh": 88,
+      "cols": 3,
+      "rows": 1,
+      "anims": {
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "attack": {
+          "frames": [
+            1,
+            2
+          ],
+          "fps": 12,
+          "loop": false
+        }
+      }
     },
-    "font_main": { "file": "ui/font_main.png", "fw": 8, "fh": 8, "cols": 95, "rows": 1, "firstChar": 32 }
+    "font_main": {
+      "file": "ui/font_main.png",
+      "fw": 8,
+      "fh": 8,
+      "cols": 95,
+      "rows": 1,
+      "firstChar": 32
+    }
   }
 }

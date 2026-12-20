@@ -1,0 +1,34 @@
+{"courses":[
+  {"id":"course_ember_1","name":"Ember: The First Shape","school":"ember","instructor":"Orin Kass","day":1,"minute":540,"rankReq":0,"spell":"ember","durationMin":60,"desc":"Master Kass teaches heat held, not hurled. You will hurl it anyway."},
+  {"id":"course_light_1","name":"Light: A Clean Flame","school":"light","instructor":"Thessa Marr","day":2,"minute":540,"rankReq":0,"spell":"hearthglow","durationMin":60,"desc":"Mistress Marr insists light is a duty before it is a tool."},
+  {"id":"course_still_1","name":"Stillness: The Unheard Step","school":"stillness","instructor":"Thessa Marr","day":2,"minute":780,"rankReq":0,"spell":"stillstep","durationMin":60,"desc":"Stillness is not absence. It is permission withdrawn."},
+  {"id":"course_ward_1","name":"Ward: The Chalk Line","school":"ward","instructor":"Idris Corvane","day":3,"minute":540,"rankReq":0,"spell":"wardstone","durationMin":60,"desc":"Rector Corvane draws one line and dares the class to cross it."},
+  {"id":"course_ember_2","name":"Ember: Lash and Reach","school":"ember","instructor":"Orin Kass","day":3,"minute":780,"rankReq":1,"spell":"cinderlash","durationMin":60,"desc":"Holding flame at arm's length without letting go of the wrist."},
+  {"id":"course_wind_1","name":"Wind: Breath and Push","school":"wind","instructor":"Vun Hal","day":4,"minute":540,"rankReq":0,"spell":"gust","durationMin":60,"desc":"A lesson in moving air without moving yourself off the ledge."},
+  {"id":"course_light_2","name":"Light: The Narrow Ray","school":"light","instructor":"Thessa Marr","day":4,"minute":780,"rankReq":1,"spell":"searing_ray","durationMin":60,"desc":"Mercy and force held in the same focused beam."},
+  {"id":"course_sight_1","name":"Sight: What the Dark Hides","school":"sight","instructor":"Vun Hal","day":5,"minute":540,"rankReq":1,"spell":"trueseeing","durationMin":60,"desc":"Mistress Hal teaches that seeing is not the same as understanding."},
+  {"id":"course_ward_2","name":"Ward: The Full Circuit","school":"ward","instructor":"Idris Corvane","day":5,"minute":780,"rankReq":1,"spell":"aegis","durationMin":60,"desc":"A closed ward, chalked without a break, while the class throws harmless sparks."},
+  {"id":"course_green_1","name":"Green: Sap and Sinew","school":"green","instructor":"Bramwell Oss","day":6,"minute":540,"rankReq":1,"spell":"greenhand","durationMin":60,"desc":"Keeper Oss makes you mend a bruised leaf before you touch a wound."},
+  {"id":"course_word_1","name":"Word: The Binding Phrase","school":"word","instructor":"Idris Corvane","day":7,"minute":540,"rankReq":2,"spell":"wordbind","durationMin":60,"desc":"A word binds only when you mean the cost of it."},
+  {"id":"course_ash_1","name":"Ash: The Forbidden Warmth","school":"ash","instructor":"Idris Corvane","day":7,"minute":780,"rankReq":3,"spell":"ashbrand","durationMin":60,"desc":"Taught in a locked room with the windows open. The Academy calls it a warning. The Kindled call it a promise."}
+],
+"assignments":[
+  {"id":"asgn_first_copy","name":"Copy the First Ward","desc":"Copy the opening ward-chalk line ten times until it stops wobbling.","course":"course_ward_1","skill":"SKILL_SCHOLARSHIP_LORE","skillMin":1,"rewardGold":12,"rivalRep":1,"school":"ward","schoolXp":18,"loreXp":16},
+  {"id":"asgn_ember_drill","name":"Ember Drill","desc":"Hold a coal in a wet cloth until the cloth dries. Repeat without burning the cloth.","course":"course_ember_1","skill":"SKILL_VEIL_MAGIC","skillMin":1,"rewardGold":14,"rivalRep":1,"school":"ember","schoolXp":20,"loreXp":12},
+  {"id":"asgn_light_rounds","name":"Ward-Rounds with a Candle","desc":"Walk the dormitory corridor at dusk with a shielded hearthglow. Log every draft.","course":"course_light_1","skill":"SKILL_SURVIVAL_TRACKING","skillMin":1,"rewardGold":14,"rivalRep":1,"school":"light","schoolXp":18,"loreXp":12},
+  {"id":"asgn_still_ledger","name":"The Silent Ledger","desc":"Sit in the library for an hour without making a sound a librarian can hear. Read something.","course":"course_still_1","skill":"SKILL_SNEAK_INFILTRATION","skillMin":1,"rewardGold":16,"rivalRep":2,"school":"stillness","schoolXp":20,"loreXp":14},
+  {"id":"asgn_archive_index","name":"Index the Old Tongues","desc":"Sort a crate of mismatched barrow rubbings into an order someone else can follow.","course":"course_sight_1","skill":"SKILL_SCHOLARSHIP_LORE","skillMin":2,"rewardGold":22,"rivalRep":2,"school":"sight","schoolXp":24,"loreXp":26}
+],
+"exams":[
+  {"id":"exam_apprentice","name":"Apprentice's Examination","desc":"Lessons, one assignment and a clean ember: the Academy admits you as an Apprentice.","school":"ember","rankReq":0,"minLessons":2,"minAssignments":1,"rewardGold":25,"schoolXp":35,"loreXp":20,"spell":"cinderlash"},
+  {"id":"exam_light_1","name":"Lightworker's Examination","desc":"Show that you can hold light steady while something unpleasant looks back.","school":"light","minLessons":2,"minAssignments":1,"rewardGold":24,"schoolXp":32,"loreXp":18,"spell":"searing_ray"},
+  {"id":"exam_ward_1","name":"Warden's Examination","desc":"Draw a ward under distraction. Rector Corvane will provide the distraction.","school":"ward","rankReq":1,"minLessons":3,"minAssignments":1,"rewardGold":30,"schoolXp":34,"loreXp":20,"spell":"aegis"},
+  {"id":"exam_wind_1","name":"Windcaller's Examination","desc":"Move a feather across the hall without moving the dust or the examiners.","school":"wind","minLessons":2,"minAssignments":1,"rewardGold":26,"schoolXp":32,"loreXp":18,"spell":"galeward"},
+  {"id":"exam_master","name":"Journeyman's Examination","desc":"A journeyman must know why a spell should not be cast. Answer in front of the whole hall.","school":"word","rankReq":2,"minLessons":5,"minAssignments":3,"rewardGold":60,"schoolXp":42,"loreXp":40,"spell":"command"}
+],
+"rivals":[
+  {"id":"rival_ysolde","name":"Ysolde Vane","school":"sight","aptitude":7,"desc":"A sharp-eyed scholarship student who reads over shoulders and remembers everything."},
+  {"id":"rival_pell","name":"Pell Marrow","school":"ward","aptitude":6,"desc":"A stolid chalk-and-ruler type who has never once been late to a lecture."},
+  {"id":"rival_nim","name":"Nim Sable","school":"stillness","aptitude":8,"desc":"Quiet, unnervingly present, and always already sitting in the best seat."},
+  {"id":"rival_corin","name":"Corin Ashe","school":"ember","aptitude":7,"desc":"Bold with fire and careless with sleeves. The healers know him by name."}
+]}

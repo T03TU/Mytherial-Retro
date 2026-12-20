@@ -16,6 +16,12 @@ export const WORLD_FILES = [
   "interacts",
   "maps",
   "dialogues",
+  "spells",
+  "recipes",
+  "arena",
+  "academy",
+  "politics",
+  "underworld",
 ] as const;
 
 export type WorldFileName = (typeof WORLD_FILES)[number];
@@ -41,6 +47,12 @@ export function parseWorldContent(texts: Partial<Record<WorldFileName, string>>)
     dialogues: parsed.dialogues as RawWorldContent["dialogues"],
     interacts: parsed.interacts as RawWorldContent["interacts"],
     maps: parsed.maps as RawWorldContent["maps"],
+    spells: (parsed.spells as RawWorldContent["spells"]) ?? { spells: [] },
+    recipes: (parsed.recipes as RawWorldContent["recipes"]) ?? { recipes: [] },
+    arena: (parsed.arena as RawWorldContent["arena"]) ?? { fighters: [], events: [] },
+    academy: (parsed.academy as RawWorldContent["academy"]) ?? { courses: [] },
+    politics: (parsed.politics as RawWorldContent["politics"]) ?? { realms: [], actions: [] },
+    underworld: (parsed.underworld as RawWorldContent["underworld"]) ?? { gangs: [], fences: [], jobs: [] },
   };
   return buildWorldContent(raw);
 }

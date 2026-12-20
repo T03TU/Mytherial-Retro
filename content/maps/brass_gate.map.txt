@@ -1,0 +1,88 @@
+# name: brass_gate
+# title: Brass Gate Road
+# mood: day
+# sky: sky_marches
+# par: 1000
+
+// MYTHERIAL RETRO — M3 Sestaran frontier map. The old Brass Gate road runs from Marvona to the aqueduct and the dunes.
+
+[zones]
+dunes = wall:wall_sandstone
+ruins = wall:wall_sandstone
+tent = wall:wall_wood
+oasis = wall:wall_rock
+
+[legend]
+d = floor:floor_sand ceil:ceil_dark floorH:0 ceilH:256 light:0.94 zone:dunes sky
+r = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.95 zone:dunes sky
+c = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:ruins sky
+g = floor:floor_grass ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:oasis sky
+w = floor:water_0 ceil:ceil_dark floorH:-16 ceilH:256 light:0.9 zone:oasis anim:water water sky
+T = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:100 light:0.56 zone:tent
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:98 light:0.54 zone:tent door:door_wood
+
+[things]
+player_start 4 14 angle:0
+spawn_point 4 14 id:from_marvona angle:0
+portal 2 14 to:marvona spawn:from_brass_gate
+spawn_point 38 14 id:from_saffron_dunes angle:180
+portal 40 14 to:saffron_dunes spawn:from_brass_gate
+spawn_point 22 25 id:from_sunken_aqueduct angle:270
+portal 22 27 to:sunken_aqueduct spawn:from_brass_gate
+interact 8 14 id:sign_brass_gate
+interact 21 6 id:ash_preacher_lectern
+interact 6 6 id:brass_oasis_well
+interact 33 5 id:brass_ruins_stele
+interact 34 6 id:brass_kindled_cipher
+bandit 10 15
+raider 16 18
+spider 15 6
+cultist 31 6
+cultist 34 8
+soldier 29 11
+bruiser 12 24
+raider 27 18
+bandit 7 17
+chest 30 6
+chest 36 9
+barrel 22 5
+barrel 26 9
+bones 34 6
+brazier 26 14
+brazier 20 20
+brazier 32 10
+torch 18 14
+torch 24 22
+torch 5 12
+
+[map]
+############################################
+############################################
+##ddddddddddddddddddddddddddddddddddddd#####
+##d#####ddddddddddddddddddddddddddddddd#####
+##d#####ddddddddddd#######ddccccccccccd#####
+##d###gggggggdddddd#TTTTT#ddcc#ccccc#cd#####
+##ddddggwwwggdddddd#TTTTT#ddccccccccccd#####
+##ddddggwwwggdddddd#TTTTT#ddccccc#ccccd#####
+##ddddgggggggdddddd###D###ddccc#ccc#ccdddd##
+##ddddddddddddddddddddddddddcccccrccccdddd##
+##dddddddddddddddddddddddddddddddrdddddddd##
+##dddddddddddddddddddddddddddddddrdddddddd##
+##dddddddddddddddddddddddddddddddrdddddddd##
+##dddddddddddddddddddddddddddddddrdddddddd##
+##rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##ddddddddddddddddddddrddddddddddddddddddd##
+##dddddddddddddddddcccrcccdddddddddddddddd##
+##dddddddddddddddddcccrcccdddddddddddddddd##
+##dddddddddddddddddcccrcccdddddddddddddddd##
+##dddddddddddddddddcccrcccdddddddddddddddd##
+##dddddddddddddddddcccrcccdddddddddddddddd##
+############################################
+############################################

@@ -8,25 +8,39 @@ export const FONT_H = 8;
 export const FONT_ADVANCE = 8;
 export const DEFAULT_SHADOW = pal(RAMP.GREY, 0);
 
+/** High-contrast text: 1px dark outline around every glyph plus brighter semantic colours. */
+let highContrastText = true;
+export function setTextHighContrast(on: boolean): void {
+  highContrastText = on;
+}
+export function isTextHighContrast(): boolean {
+  return highContrastText;
+}
+
+const OUTLINE_OFFSETS: ReadonlyArray<readonly [number, number]> = [
+  [-1, 0], [1, 0], [0, -1], [0, 1],
+  [-1, -1], [1, -1], [-1, 1], [1, 1],
+];
+
 export const COL = {
   white: pal(RAMP.GREY, 15),
-  light: pal(RAMP.GREY, 13),
-  grey: pal(RAMP.GREY, 10),
-  dim: pal(RAMP.GREY, 7),
+  light: pal(RAMP.GREY, 14),
+  grey: pal(RAMP.GREY, 11),
+  dim: pal(RAMP.GREY, 9),
   dark: pal(RAMP.GREY, 3),
   gold: pal(RAMP.GOLD, 12),
-  goldBright: pal(RAMP.GOLD, 14),
-  goldDim: pal(RAMP.GOLD, 8),
+  goldBright: pal(RAMP.GOLD, 15),
+  goldDim: pal(RAMP.GOLD, 10),
   red: pal(RAMP.RED, 12),
-  redBright: pal(RAMP.RED, 14),
-  green: pal(RAMP.GREEN, 12),
-  moss: pal(RAMP.MOSS, 11),
-  sky: pal(RAMP.SKY, 12),
-  skyBright: pal(RAMP.SKY, 14),
+  redBright: pal(RAMP.RED, 15),
+  green: pal(RAMP.GREEN, 13),
+  moss: pal(RAMP.MOSS, 12),
+  sky: pal(RAMP.SKY, 13),
+  skyBright: pal(RAMP.SKY, 15),
   arcane: 253, // fullbright arcane
   fire: 245, // fullbright fire
-  sand: pal(RAMP.SAND, 11),
-  brown: pal(RAMP.BROWN, 8),
+  sand: pal(RAMP.SAND, 12),
+  brown: pal(RAMP.BROWN, 10),
 };
 export type ColorName = keyof typeof COL;
 
@@ -37,6 +51,8 @@ export interface TextOpts {
   scale?: number;
   /** Max width for wrapping (used by drawWrapped); clipping for single-line if provided. */
   maxWidth?: number;
+  /** Override the global outline/shadow mode for this call. */
+  outline?: boolean;
 }
 
 export function textWidth(font: UiSheet, text: string, scale = 1): number {
@@ -49,6 +65,7 @@ export function drawText(fb: Framebuffer, font: UiSheet, text: string, x: number
   const scale = opts.scale ?? 1;
   const color = opts.color ?? COL.white;
   const shadow = opts.shadow === undefined ? DEFAULT_SHADOW : opts.shadow;
+  const outline = opts.outline ?? highContrastText;
   const width = textWidth(font, text, scale);
   let dx = Math.round(x);
   if (opts.align === "center") dx -= Math.floor(width / 2);
@@ -61,9 +78,14 @@ export function drawText(fb: Framebuffer, font: UiSheet, text: string, x: number
   const pixels = font.pixels;
   const clipX0 = 0;
   const clipX1 = opts.maxWidth !== undefined ? Math.min(SCREEN_W, dx + opts.maxWidth) : SCREEN_W;
+  if (shadow !== null) {
+    if (outline) {
+      for (const [ox, oy] of OUTLINE_OFFSETS) drawPass(dx + ox * scale, dy + oy * scale, shadow);
+    } else {
+      drawPass(dx + scale, dy + scale, shadow);
+    }
+  }
   drawPass(dx, dy, color);
-  if (shadow !== null) drawPass(dx + scale, dy + scale, shadow);
-  // Re-draw main colour on top of the shadow for crisp overlap? Shadow only goes down-right so no overlap on same glyph.
   return width;
 
   function drawPass(ox: number, oy: number, col: number): void {

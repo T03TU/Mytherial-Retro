@@ -4,7 +4,7 @@
       "id": "bram_smith",
       "npc": "bram",
       "name": "Bram's Smithy",
-      "priceMult": 1.0,
+      "priceMult": 1,
       "stock": {
         "arming_sword": 1,
         "bearded_axe": 1,
@@ -15,7 +15,15 @@
         "leather_strips": -1,
         "torch_bundle": 3
       },
-      "buys": ["arming_sword", "bearded_axe", "hunting_bow", "shield_iron", "leather_strips", "iron_ingot", "ore_bundle"]
+      "buys": [
+        "arming_sword",
+        "bearded_axe",
+        "hunting_bow",
+        "shield_iron",
+        "leather_strips",
+        "iron_ingot",
+        "ore_bundle"
+      ]
     },
     {
       "id": "mira_inn",
@@ -31,7 +39,15 @@
         "herb_poultice": 2,
         "arrows_bundle": 2
       },
-      "buys": ["bread", "cheese", "ale", "dried_fish", "mire_eel", "wolf_meat", "trade_goods_bundle"]
+      "buys": [
+        "bread",
+        "cheese",
+        "ale",
+        "dried_fish",
+        "mire_eel",
+        "wolf_meat",
+        "trade_goods_bundle"
+      ]
     },
     {
       "id": "sera_quartermaster",
@@ -46,13 +62,18 @@
         "warm_cloak": 1,
         "linen_wrap": -1
       },
-      "buys": ["leather_strips", "iron_ingot", "linen_wrap", "worn_gambeson"]
+      "buys": [
+        "leather_strips",
+        "iron_ingot",
+        "linen_wrap",
+        "worn_gambeson"
+      ]
     },
     {
       "id": "marta_market",
       "npc": "marta",
       "name": "Marta's Stall",
-      "priceMult": 1.0,
+      "priceMult": 1,
       "stock": {
         "dried_fish": -1,
         "cheese": -1,
@@ -62,13 +83,20 @@
         "trade_goods_bundle": 3,
         "shrine_candle": 2
       },
-      "buys": ["trade_goods_bundle", "dried_fish", "silver_ring", "brass_locket", "old_coin", "mire_charm"]
+      "buys": [
+        "trade_goods_bundle",
+        "dried_fish",
+        "silver_ring",
+        "brass_locket",
+        "old_coin",
+        "mire_charm"
+      ]
     },
     {
       "id": "edda_herbs",
       "npc": "edda",
       "name": "Edda's Remedies",
-      "priceMult": 1.0,
+      "priceMult": 1,
       "stock": {
         "herb_poultice": -1,
         "healer_kit": 2,
@@ -76,7 +104,13 @@
         "linen_wrap": -1,
         "shrine_candle": 3
       },
-      "buys": ["linen_wrap", "herb_poultice", "bog_iron", "mire_eel", "shrine_candle"]
+      "buys": [
+        "linen_wrap",
+        "herb_poultice",
+        "bog_iron",
+        "mire_eel",
+        "shrine_candle"
+      ]
     },
     {
       "id": "jorin_ferry",
@@ -90,7 +124,13 @@
         "arrows_bundle": 2,
         "smuggler_key": 1
       },
-      "buys": ["trade_goods_bundle", "silver_ring", "old_coin", "mire_charm", "rope_coil"]
+      "buys": [
+        "trade_goods_bundle",
+        "silver_ring",
+        "old_coin",
+        "mire_charm",
+        "rope_coil"
+      ]
     },
     {
       "id": "eiric_traps",
@@ -105,7 +145,12 @@
         "hunter_arrows": -1,
         "arrows_bundle": 1
       },
-      "buys": ["wolf_pelt", "boar_tusk", "snare_traps", "wolf_meat"]
+      "buys": [
+        "wolf_pelt",
+        "boar_tusk",
+        "snare_traps",
+        "wolf_meat"
+      ]
     },
     {
       "id": "oswin_mill",
@@ -119,7 +164,12 @@
         "linen_wrap": 2,
         "trade_goods_bundle": 2
       },
-      "buys": ["ore_bundle", "bog_iron", "trade_goods_bundle", "bread"]
+      "buys": [
+        "ore_bundle",
+        "bog_iron",
+        "trade_goods_bundle",
+        "bread"
+      ]
     },
     {
       "id": "sedge_mire",
@@ -132,7 +182,75 @@
         "mire_charm": 2,
         "rope_coil": 1
       },
-      "buys": ["mire_eel", "bog_iron", "mire_charm", "rope_coil"]
+      "buys": [
+        "mire_eel",
+        "bog_iron",
+        "mire_charm",
+        "rope_coil"
+      ]
+    },
+    {
+      "id": "halla_pass",
+      "npc": "halla",
+      "name": "Halla's Pass Apothecary",
+      "priceMult": 1,
+      "stock": {
+        "herb_poultice": -1,
+        "bandage": -1,
+        "potion_health": 2,
+        "mana_draught": 2,
+        "travel_ration": 4,
+        "warm_cloak": 1,
+        "torch_bundle": 2
+      },
+      "buys": [
+        "herb_poultice",
+        "wolf_pelt",
+        "boar_tusk",
+        "linen_wrap",
+        "bog_iron"
+      ]
+    },
+    {
+      "id": "maeva_physician",
+      "npc": "maeva",
+      "name": "Surgeon's Stall",
+      "priceMult": 1.05,
+      "stock": {
+        "bandage": 4,
+        "herb_poultice": 3,
+        "potion_health": 3,
+        "healer_kit": 1,
+        "hearty_stew": 3,
+        "mana_draught": 2
+      },
+      "buys": [
+        "hearty_stew",
+        "bandage",
+        "herb_poultice",
+        "linen_wrap",
+        "shrine_candle"
+      ]
+    },
+    {
+      "id": "ruhi_water",
+      "npc": "ruhi",
+      "name": "Ruhi's Water Stall",
+      "priceMult": 1,
+      "stock": {
+        "bread": -1,
+        "cheese": 2,
+        "dried_fish": -1,
+        "travel_ration": 4,
+        "hearty_stew": 2,
+        "potion_health": 1
+      },
+      "buys": [
+        "dried_fish",
+        "mire_eel",
+        "bread",
+        "trade_goods_bundle"
+      ]
     }
   ]
 }

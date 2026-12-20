@@ -1,0 +1,72 @@
+# name: marvona
+# title: Marvona Arena Ward
+# mood: day
+# sky: sky_marches
+# par: 1200
+
+[zones]
+stone = wall:wall_brick_grey
+wood = wall:wall_wood
+arena = wall:wall_brick_grey
+market = wall:wall_brick_grey
+
+[legend]
+s = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.95 zone:stone sky
+p = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.96 zone:market sky
+c = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.96 zone:market sky
+a = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.98 zone:arena sky
+g = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.94 zone:arena sky
+h = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.68 zone:wood
+m = floor:floor_flag ceil:ceil_wood floorH:0 ceilH:120 light:0.7 zone:market
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.6 zone:wood door:door_wood
+
+[things]
+player_start 4 22 angle:0
+spawn_point 4 22 id:from_stonebridge angle:0
+spawn_point 20 22 id:arrival angle:270
+spawn_point 34 22 id:from_brass_gate angle:0
+portal 36 22 to:brass_gate spawn:from_marvona
+portal 2 22 to:stonebridge spawn:from_marvona
+interact 20 10 id:arena_board
+interact 28 10 id:arena_craft
+interact 12 18 id:arena_notice
+brazier 16 8
+brazier 24 8
+torch 10 11
+torch 30 11
+
+interact 20 16 id:sign_marvona_ring
+
+interact 14 18 id:fence_marvona
+interact 26 18 id:sestara_embassy
+
+interact 30 9 id:boat_rental
+spawn_point 30 7 id:ladder_perch angle:180
+ladder 30 12 spawn:ladder_perch
+
+[map]
+########################################
+########################################
+##ssssssssssssssssssssssssssssssssssss##
+##ssssssssssssccccccccccssssssssssssss##
+##ssssssssssssccccccccccssssssssssssss##
+##sssssssss##D##scccc###D###ssssssssss##
+##ssssssss#mmmmm#cccc#hhhhh#ssssssssss##
+##ssssssss#mmmmmDccccDhhhhh#ssssssssss##
+##ssssssss#mmmmm#cccc#hhhhh#ssssssssss##
+##sssssssss#####scccc#######ssssssssss##
+##ssssssssssssccggggggccssssssssssssss##
+##ssssssssssssccgaaaagccssssssssssssss##
+##ssssssssssssccgaaaagccssssssssssssss##
+##ssssssssssssccgaaaagccssssssssssssss##
+##ssssssssssssccgaaaagccssssssssssssss##
+##ssssssssssssccgaaaagccssssssssssssss##
+##ssssssssssssccggggggccssssssssssssss##
+##ssssssssssssccccccccccssssssssssssss##
+##ssssssssssssccccccccccssssssssssssss##
+##ssssssssssssccccccccccssssssssssssss##
+##ppppppppppppccccccccccpppppppppppppp##
+##ppppppppppppccccccccccpppppppppppppp##
+##ssssssssssssccccccccccssssssssssssss##
+##ssssssssssssssssssssssssssssssssssss##
+########################################

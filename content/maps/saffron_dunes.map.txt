@@ -1,0 +1,87 @@
+# name: saffron_dunes
+# title: Saffron Dunes
+# mood: day
+# sky: sky_marches
+# par: 1000
+
+// MYTHERIAL RETRO — M3 Sarvandi frontier map. The oasis island sits behind deep water: swim or bring a boat.
+
+[zones]
+dunes = wall:wall_sandstone
+oasis = wall:wall_rock
+ruins = wall:wall_sandstone
+tent = wall:wall_wood
+
+[legend]
+d = floor:floor_sand ceil:ceil_dark floorH:0 ceilH:256 light:0.95 zone:dunes sky
+g = floor:floor_grass ceil:ceil_dark floorH:0 ceilH:256 light:0.92 zone:oasis sky
+r = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.95 zone:dunes sky
+w = floor:water_0 ceil:ceil_dark floorH:-16 ceilH:256 light:0.9 zone:oasis anim:water water sky
+W = floor:water_0 ceil:ceil_dark floorH:-48 ceilH:256 light:0.88 zone:oasis anim:water water sky
+c = floor:floor_cobble ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:ruins sky
+T = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:100 light:0.56 zone:tent
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:98 light:0.54 zone:tent door:door_wood
+
+[things]
+player_start 4 22 angle:0
+spawn_point 4 22 id:from_saffron_road angle:0
+portal 2 22 to:saffron_road spawn:from_saffron_dunes
+spawn_point 39 9 id:from_brass_gate angle:180
+portal 41 9 to:brass_gate spawn:from_saffron_dunes
+interact 7 22 id:sign_saffron_dunes
+interact 14 15 id:dune_island_cache
+interact 26 16 id:raider_camp_ledger
+interact 33 5 id:dune_ruins_rubbing
+raider 16 22
+raider 20 10
+bandit 30 20
+spider 34 5
+cultist 36 8
+soldier 31 11
+bruiser 26 20
+raider 24 17
+ghoul 12 20
+spider 9 13
+spider 14 16
+chest 32 6
+chest 35 6
+barrel 24 15
+barrel 27 19
+bones 37 7
+brazier 22 21
+brazier 29 11
+torch 18 21
+torch 34 8
+torch 12 11
+
+[map]
+############################################
+############################################
+##dddddddddddddddddddddddddddddddddddddddd##
+##d####ddddddddddddddddddddddddddddddddddd##
+##d####dddddddddddddddddddddccccccccccdddd##
+##d####dddddddddddddddddddddcc#ccccc#cdddd##
+##ddddddddddddddddddddddddddccccccccccdddd##
+##ddddddddddddddddddddddddddccccc#ccccdddd##
+##ddddddddddddddddddddddddddccc#ccc#ccdddd##
+##ddddddddddddddddddrrrrrrrrrrrrrrrrrrrrrr##
+##ddddddddddddddddddrddddddddddddddddddddd##
+##ddddddddddddddddddrddddddddddddddddddddd##
+##ddddddggggggggggggrddddddddddddddddddddd##
+##ddddddggwwwwwwwwggrddddddddddddddddddddd##
+##ddddddggwwWWWWwwggrdddd#######dddddddddd##
+##ddddddggwwWggWwwggrdddd#TTTTT#dddddddddd##
+##ddddddggwwWggWwwggrdddd#TTTTT#dddddddddd##
+##ddddddggwwWWWWwwggrdddd#TTTTT#dddddddddd##
+##ddddddggwwwwwwwwggrdddd###D###dddddddddd##
+##ddddddddddddddddddrddddddddddddddddddddd##
+##ddddddddddddddddddrdddddddddddddddd####d##
+##ddddddddddddddddddrdddddddddddddddd####d##
+##rrrrrrrrrrrrrrrrrrrdddddddddddddddd####d##
+##dddddddddddddddddddddddddddddddddddddddd##
+##d#####dddddddddddddddddddddddddddddddddd##
+##d#####dddddddddddddddddddddddddddddddddd##
+##d#####dddddddddddddddddddddddddddddddddd##
+##dddddddddddddddddddddddddddddddddddddddd##
+############################################
+############################################

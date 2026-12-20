@@ -42,6 +42,33 @@ Acceptance criteria:
 - Dynamic kingdoms & factions (wars, succession, conspiracies, trade disputes, rebellions), criminal underworld, companions, mounts, boats/swimming/ladders/world travel.
 - First 3–4 regions fully built to the per-region checklist.
 
+**Status (2026-12-20): in progress (expanded vertical slice landed, M2 remains playable).**
+
+Landed in this slice:
+- Character creation expanded to **9 origins × 4 backgrounds (36)** with new kits/leads/faction deltas.
+- Skill set expanded to **12 skills** (added polearms, smithing/craft, alchemy, cooking/herbalism, veil magic, scholarship/lore).
+- New M3 world-data contracts/bundles: `content/world/spells.json`, `recipes.json`, `arena.json`, `academy.json`, `politics.json`, `underworld.json` (loaded/validated via `src/sim/content.ts` + `contentFiles.ts`).
+- Crafting/alchemy/cooking/upgrade **recipe data + crafting UI/service** wired (bench/interact -> craft overlay; deterministic recipe checks/costs).
+- Spell schools + Academy slice: Veylcrest map/NPCs/interacts, enrolment, course attendance, spell learning hooks, Academy UI.
+- Arena slice: Marvona Iron Ring map/NPCs/interact, arena board UI, deterministic bout resolution (rank/fame/wins/losses/purse).
+- New hubs/maps connected to Marches travel graph: `veylcrest`, `marvona`, `saffron_road`.
+- M3-sized region packs authored (13 maps total): **Crownspine Mountains/Veylcrest** — `crownspine_pass` + `wardstone_depths` with pass camp/shrine, missing-survey side quest, Wardstone-flicker quest/evidence chain, deep-water vault, Ashen Warden boss chamber; **Sestara/Marvona + Saffron Road frontier** — `brass_gate` + `sunken_aqueduct` + `saffron_dunes` with Kindled/legion/patron/oasis side quests, evidence chain, deep-water basin/island, new merchants/interacts/triggers.
+- Runtime depth landed: companion recruit/follow billboard + assist attacks, mount speed bonus, deep-water swim/boat traversal gate (`floorZ <= -32` water sectors), ladder climb points, travel-mode sync from sim to runtime.
+- Faction IDs expanded for the nine-civilisation world (+ `FAC_ASH_KINDLED`); save format bumped to **WorldSave v3** with v2 migration.
+- In-game text readability pass: boldened `font_main` glyphs, 8-neighbour outline, brighter HUD/dialogue colors, text backing panels, persisted `settings.textContrast`.
+- Navigation UX: **M local map overlay** (top-down current-map view with player/NPC/portal/interact markers + area labels), HUD area/street label, journal map shows selected-map area names and travel tip, and in-world road/ward sign interactables placed on maps.
+- Dynamic world simulation slice: deterministic periodic world events (trade disputes, skirmishes, succession/rebellion/conspiracy crises, war rumours, arena festival, academy dispatch, caravan arrival) adjust tension/prices/faction standing and are logged; crime bounty/heat decays over time; active mount reduces travel time.
+- Tests/typecheck/assets/build kept green (`npm run typecheck`, `npm test` 92 pass, `node tools/check-assets.ts` 170 checked / 0 missing / 0 errors, `npm run build`).
+
+Deferred / not yet complete (honest):
+- Dynamic kingdom/faction simulation loops (wars, succession, conspiracies, trade disputes, rebellions) beyond static data/faction IDs and periodic event text/effects.
+- Criminal underworld systems (crime economy/heat loops, fencing, gangs) beyond basic schema/service hooks.
+- Mounted combat and boat-as-vehicle movement (current: mount speed bonus; boat/swim are travel capabilities gating deep water).
+- Full arena league simulation (independent NPC gladiator careers/training/schedules/tournaments/sponsors/crowd sim) — current bouts are player-facing deterministic resolution.
+- Full Academy simulation depth (timetabled daily schedule enforcement, assignments/exams/rival NPC simulation) — current slice is enrol + attend courses.
+- Full 3–4 regions built to the M4 per-region checklist (current slice adds M3-sized packs for Crownspine and Sestara/Sarvandi frontier; other realms remain thin).
+- New M3-specific audio pass (current slice reuses existing tracks/SFX; new art textures/sprites were added for the region packs).
+
 ## M4 — The Nine Realms (v1.0)
 - All nine civilisations fully built: per region — 1–2 major settlements with interiors, 2–3 wilderness areas, 2 dungeons/landmarks, 8+ enemies, 2 bosses, 20–30 named simulated NPCs, 6–10 quests, faction politics, architecture/texture/palette kit, music (theme + combat/dungeon variants), secrets, signature system (arena, academy, voyaging).
 - Polynesian archipelago by boat, world-spanning main storyline, balance, polish, desktop packaging, full QA pass.

@@ -26,6 +26,9 @@ export interface SimView {
   scenario: ScenarioState;
   quests: QuestsState;
   economy: EconomyState;
+  academy?: { enrolled: boolean; rank: number; lessonsAttended: Record<string, true>; assignmentsDone: Record<string, true>; examsPassed: Record<string, true>; rivalRep: number };
+  arena?: { rank: number; wins: number; losses: number; fame: number; sponsors: string[]; activeContract: string | null; lastBoutDay: number };
+  crime?: { bounty: number; heat: Record<string, number>; infamy: number };
 }
 
 export function evalCond(cond: Cond | undefined, view: SimView): boolean {
@@ -84,9 +87,31 @@ export function evalCond(cond: Cond | undefined, view: SimView): boolean {
   if (cond.weather && clock.weather !== cond.weather) return false;
 
   if (cond.spell && !character.spells.includes(cond.spell)) return false;
+  if (cond.notSpell && character.spells.includes(cond.notSpell)) return false;
+  if (cond.spellSchool) {
+    const has = (character.spells ?? []).some((id) => content.spells[id]?.school === cond.spellSchool);
+    if (!has) return false;
+  }
+  if (cond.notSpellSchool) {
+    const has = (character.spells ?? []).some((id) => content.spells[id]?.school === cond.notSpellSchool);
+    if (has) return false;
+  }
   if (cond.secondSpark && scenario.secondSpark !== cond.secondSpark) return false;
   if (cond.notSecondSpark && scenario.secondSpark !== null) return false;
   if (cond.infilRoute && !knowledge.flags[cond.infilRoute]) return false;
+  if (cond.recipeKnown && !(character.recipes ?? []).includes(cond.recipeKnown)) return false;
+  if (cond.hasCompanion && !(character.companions ?? []).includes(cond.hasCompanion)) return false;
+  if (cond.notHasCompanion && (character.companions ?? []).includes(cond.notHasCompanion)) return false;
+  if (cond.arenaRankMin !== undefined && ((view as unknown as { arena?: { rank: number } }).arena?.rank ?? 0) < cond.arenaRankMin) return false;
+  if (cond.arenaWinsMin !== undefined && (view.arena?.wins ?? 0) < cond.arenaWinsMin) return false;
+  if (cond.enrolled !== undefined) {
+    const enrolled = !!(view as unknown as { academy?: { enrolled: boolean } }).academy?.enrolled;
+    if (enrolled !== cond.enrolled) return false;
+  }
+  if (cond.notEnrolled) {
+    const enrolled = !!(view as unknown as { academy?: { enrolled: boolean } }).academy?.enrolled;
+    if (enrolled) return false;
+  }
 
   // Keep content reference used for future faction-gated lines.
   void content;

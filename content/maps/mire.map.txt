@@ -17,6 +17,7 @@ m = floor:floor_marsh ceil:ceil_dark floorH:0 ceilH:256 light:0.82 zone:marsh sk
 d = floor:floor_reed ceil:ceil_dark floorH:0 ceilH:256 light:0.88 zone:marsh sky
 r = floor:floor_wood ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:stilt sky
 w = floor:water_0 ceil:ceil_dark floorH:-16 ceilH:256 light:0.78 zone:marsh anim:water water sky
+W = floor:water_0 ceil:ceil_dark floorH:-48 ceilH:256 light:0.74 zone:marsh anim:water water sky
 S = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:shrine_old sky
 c = floor:floor_cave ceil:ceil_rock floorH:0 ceilH:112 light:0.44 zone:cave
 C = floor:floor_cave ceil:ceil_rock floorH:0 ceilH:104 light:0.36 zone:cave flicker
@@ -63,10 +64,10 @@ torch 14 20
 ##rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrmmmmwwwwwmmmmm##
 ##rrrmmmmmmmmmmrmmmmmmmmmmmmmmmmmmmmwwwwwmmmmm##
 ##mmmmmmmmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwmmmmm##
-##mmmwwwwmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwwwwww##
-##mmmwwwwmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwwwwww##
-##mmmwwwwmmmmSSSSSmmmmmmmmmmmmmwwwwmwwwwwwwwww##
-##mmmwwwwmmmmSSSSSmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmWWWwwmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmWWWwwmmmmmmrmmmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmWWWwwmmmmSSSSSmmmmmmmmmmmmmwwwwmwwwwwwwwww##
+##mmWWWwwmmmmSSSSSmmmmmmmmmmmmmwwwwmwwwwwwwwww##
 ##mmmmmmmmmmmSSSSSrrrrrmmmmmmmmwwwwmwwwwwwwwww##
 ##mmmmmmmmmmmSSSSSddddddddmmmmmwwwwmwwwwwmmmmm##
 ##mmmmmmmmmmmmmmmmddddddddmmmmmwwwwmwwwwwmmmmm##

@@ -782,6 +782,132 @@ function genSkyMarches(): PixelCanvas {
 }
 
 // ===========================================================================
+// M3 region textures (Sestara marble + Sarvand sand)
+// ===========================================================================
+
+function genFloorSand(): PixelCanvas {
+  const c = newTex();
+  fillTex(c, (x, y) => {
+    const n = periodicFbm(x / S, y / S, 4, 3, 311);
+    const ridge = periodicFbm(x / S + n * 0.03, y / S, 8, 2, 312);
+    const grain = hash2(x, y, 313);
+    let s = 7.2 + (n - 0.5) * 3.4 + (grain - 0.5) * 1.1;
+    if (ridge > 0.58) s += (ridge - 0.58) * 9;
+    if (ridge < 0.36) s -= (0.36 - ridge) * 7;
+    return pi(RAMP.SAND, clamp(Math.round(s), 4, 13));
+  });
+  const rng = new Rng(3131);
+  for (let i = 0; i < 40; i++) {
+    const x = rng.int(0, 63), y = rng.int(0, 63);
+    setW(c, x, y, pi(rng.chance(0.5) ? RAMP.SAND : RAMP.GOLD, rng.int(11, 14)));
+  }
+  for (let i = 0; i < 22; i++) {
+    const x = rng.int(0, 63), y = rng.int(0, 63);
+    setW(c, x, y, pi(RAMP.RUST, rng.int(3, 6)));
+  }
+  return c;
+}
+
+function genWallSandstone(): PixelCanvas {
+  const c = newTex();
+  const bh = 16;
+  const bw = 32;
+  fillTex(c, (x, y) => {
+    const row = Math.floor(y / bh);
+    const off = (row % 2) * (bw / 2);
+    const lx = (x + off) % bw;
+    const ly = y % bh;
+    const n = periodicFbm(x / S, y / S, 8, 3, 321);
+    let s = 6.2 + (n - 0.5) * 2.6 + hash2(Math.floor((x + off) / bw), row, 322) * 1.4;
+    // mortar joints
+    if (lx === 0 || ly === 0) s = 2.3;
+    if (lx === 1 || ly === 1) s += 1.8;
+    // sun-bleached top edge + undercut shade
+    if (ly === bh - 1) s -= 1.6;
+    if (ly === bh - 2) s += 1.0;
+    // strata lines
+    if (periodicFbm(x / S, y / S, 4, 2, 323) > 0.62) s -= 0.9;
+    return pi(RAMP.SAND, clamp(Math.round(s), 1, 13));
+  });
+  // warm rust weathering
+  for (let i = 0; i < 46; i++) {
+    const x = (i * 23 + 7) % S, y = (i * 37 + 11) % S;
+    if (c.get(x, y) < RAMP.SAND * 16 + 4) continue;
+    setW(c, x, y, pi(RAMP.RUST, 5 + (i % 3)));
+  }
+  return c;
+}
+
+function genFloorMarble(): PixelCanvas {
+  const c = newTex();
+  const tile = 32;
+  fillTex(c, (x, y) => {
+    const tx = Math.floor(x / tile);
+    const ty = Math.floor(y / tile);
+    const lx = x % tile;
+    const ly = y % tile;
+    const veined = periodicFbm(x / S, y / S, 6, 3, 331);
+    let s = 9.6 + (veined - 0.5) * 2.4 + hash2(tx, ty, 332) * 0.9;
+    // veins
+    if (veined > 0.6) s = 12.5 + (veined - 0.6) * 3;
+    if (veined < 0.38) s = 6.5 + (veined - 0.3) * 4;
+    // tile seams
+    if (lx === 0 || ly === 0) s = 4.2;
+    if (lx === 1 || ly === 1) s += 3.2;
+    // inlaid corner diamonds
+    const dx = Math.min(lx, tile - 1 - lx);
+    const dy = Math.min(ly, tile - 1 - ly);
+    if (dx + dy === 5) return pi(RAMP.GOLD, 8);
+    if (dx + dy === 4) return pi(RAMP.TEAL, 6);
+    return pi(s >= 9 ? RAMP.GREY : RAMP.SAND, clamp(Math.round(s), 4, 14));
+  });
+  return c;
+}
+
+function genWallMarble(): PixelCanvas {
+  const c = newTex();
+  fillTex(c, (x, y) => {
+    // fluted columns every 16 px over marble panels
+    const col = x % 16;
+    const n = periodicFbm(x / S, y / S, 6, 3, 341);
+    let ramp: number = RAMP.GREY;
+    let s = 8.4 + (n - 0.5) * 2.6;
+    // horizontal cornice band
+    if (y < 6) {
+      s = 10.5 + (5 - y) * 0.4;
+      ramp = RAMP.SAND;
+    } else if (y === 6) {
+      s = 3.6;
+    } else if (y === 7) {
+      s = 12.2;
+    } else if (y > 56) {
+      s = 5.4 + (63 - y) * 0.12;
+      ramp = RAMP.GREY;
+    } else if (col < 6) {
+      // column shaft: vertical fluting
+      s = 6.2 + Math.sin(col * 1.15) * 3.2 + (n - 0.5) * 1.2;
+      ramp = RAMP.SAND;
+    } else if (col === 6 || col === 7) {
+      s = 12.2 - (col - 6) * 3.2;
+      ramp = RAMP.SAND;
+    } else if (col === 14 || col === 15) {
+      s = 5.2 - (col - 14) * 1.2;
+      ramp = RAMP.GREY;
+    } else {
+      // panel veining
+      if (n > 0.62) s = 12.6;
+      if (n < 0.36) s = 5.6;
+      if (y % 24 === 0) s = 4.2;
+      if (y % 24 === 1) s += 2.4;
+    }
+    // gilded inlay diamond on panels
+    if (col >= 9 && col <= 11 && y % 24 === 12) return pi(RAMP.GOLD, 9);
+    return pi(ramp, clamp(Math.round(s), 2, 14));
+  });
+  return c;
+}
+
+// ===========================================================================
 // Run
 // ===========================================================================
 console.log("Generating M2 textures...");
@@ -802,4 +928,8 @@ save("wall_snow_rock", genWallSnowRock());
 save("wall_reeds", genWallReeds());
 save("wall_barrow", genWallBarrow());
 save("sky_marches", genSkyMarches());
+save("floor_sand", genFloorSand());
+save("wall_sandstone", genWallSandstone());
+save("floor_marble", genFloorMarble());
+save("wall_marble", genWallMarble());
 console.log("Done.");

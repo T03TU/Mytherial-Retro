@@ -1531,3 +1531,16 @@ monocultures, no real-world religious symbols.
 6. **The Wardstone's silence:** the Academy has not heard from its watch-post
    on the Wardstone since the Warden fell. (Seed for M3's Academy arc; keep
    vague until confirmed with the Lead.)
+
+
+## Appendix 5 — M3 content-landed place names (2026-12-20)
+
+These names are used by M3 map/content packs and should be treated as fixed spellings once shipped:
+
+- **Crownspine Pass** (Crownspine Mountains, below Veylcrest): pass camp, wind shrine, Wardstone cave mouth.
+- **The Wardstone Depths** (beneath Crownspine Pass): Ice Gallery, Shard Nook, Sealed Vault, Deep Chamber.
+- **Brass Gate Road** (Sestaran/Sarvandi frontier between Marvona and Saffron Dunes): road oasis, wayhouse, Brass Gate ruins, aqueduct stair.
+- **The Sunken Aqueduct** (below Brass Gate Road): marble hall, west cistern, flooded vault.
+- **Saffron Dunes** (Sarvandi frontier east of Saffron Road): Saffron oasis, oasis island spring, water-scribes' ruins, dune camp/tent.
+
+Faction/name additions used in content: **The Kindled** (`FAC_ASH_KINDLED`) ash-preachers active on Crownspine/Brass Road.

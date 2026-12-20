@@ -1,55 +1,778 @@
 {
   "locations": [
-    { "id": "market_square", "name": "Greyford Market", "map": "greyford", "cx": 24, "cy": 12, "angle": 270, "outdoor": true },
-    { "id": "market_stall", "name": "Marta's Stall", "map": "greyford", "cx": 20, "cy": 10, "angle": 90, "outdoor": true },
-    { "id": "beggar_corner", "name": "Beggar's Corner", "map": "greyford", "cx": 17, "cy": 15, "angle": 0, "outdoor": true },
-    { "id": "tavern_room", "name": "The Gilded Hart", "map": "greyford", "cx": 9, "cy": 7, "angle": 90, "outdoor": false },
-    { "id": "smithy", "name": "Bram's Smithy", "map": "greyford", "cx": 38, "cy": 6, "angle": 180, "outdoor": false },
-    { "id": "bram_house", "name": "Bram's House", "map": "greyford", "cx": 42, "cy": 8, "angle": 180, "outdoor": false },
-    { "id": "garrison_hall", "name": "Garrison Hall", "map": "greyford", "cx": 38, "cy": 23, "angle": 90, "outdoor": false },
-    { "id": "garrison_yard", "name": "Garrison Yard", "map": "greyford", "cx": 42, "cy": 25, "angle": 270, "outdoor": true },
-    { "id": "supply_depot", "name": "Supply Depot", "map": "greyford", "cx": 30, "cy": 23, "angle": 0, "outdoor": false },
-    { "id": "greyford_shrine", "name": "Shrine of the Hearth", "map": "greyford", "cx": 8, "cy": 23, "angle": 90, "outdoor": false },
-    { "id": "river_dock", "name": "River Dock", "map": "greyford", "cx": 5, "cy": 16, "angle": 0, "outdoor": true },
-    { "id": "dock_shack", "name": "Dock Shack", "map": "greyford", "cx": 4, "cy": 18, "angle": 90, "outdoor": false },
-    { "id": "greyford_stables", "name": "Greyford Stables", "map": "greyford", "cx": 7, "cy": 14, "angle": 0, "outdoor": false },
-    { "id": "town_gatehouse", "name": "North Gatehouse", "map": "greyford", "cx": 24, "cy": 3, "angle": 90, "outdoor": true },
-
-    { "id": "stonebridge_green", "name": "Stonebridge Green", "map": "stonebridge", "cx": 16, "cy": 11, "angle": 90, "outdoor": true },
-    { "id": "stonebridge_bridge", "name": "The Stone Bridge", "map": "stonebridge", "cx": 4, "cy": 14, "angle": 0, "outdoor": true },
-    { "id": "stonebridge_mill", "name": "Stonebridge Mill", "map": "stonebridge", "cx": 32, "cy": 7, "angle": 180, "outdoor": false },
-    { "id": "stonebridge_fields", "name": "The Harvest Fields", "map": "stonebridge", "cx": 18, "cy": 21, "angle": 270, "outdoor": true },
-    { "id": "stonebridge_storehouse", "name": "Hamlet Storehouse", "map": "stonebridge", "cx": 23, "cy": 6, "angle": 90, "outdoor": false },
-    { "id": "stonebridge_herb_hut", "name": "Edda's Herb Hut", "map": "stonebridge", "cx": 10, "cy": 6, "angle": 90, "outdoor": false },
-    { "id": "stonebridge_road", "name": "North Road", "map": "stonebridge", "cx": 21, "cy": 3, "angle": 90, "outdoor": true },
-
-    { "id": "camp_gate", "name": "Pinewatch Gate", "map": "frostmere", "cx": 14, "cy": 8, "angle": 180, "outdoor": true },
-    { "id": "camp_fires", "name": "Pinewatch Campfires", "map": "frostmere", "cx": 9, "cy": 9, "angle": 90, "outdoor": true },
-    { "id": "camp_council", "name": "Clan Council Tent", "map": "frostmere", "cx": 6, "cy": 6, "angle": 90, "outdoor": false },
-    { "id": "camp_tent", "name": "Clan Sleeping Tent", "map": "frostmere", "cx": 5, "cy": 11, "angle": 90, "outdoor": false },
-    { "id": "frostmere_ridge", "name": "Frostmere Ridge Road", "map": "frostmere", "cx": 22, "cy": 24, "angle": 270, "outdoor": true },
-    { "id": "ambush_site", "name": "The Burned Convoy", "map": "frostmere", "cx": 26, "cy": 17, "angle": 0, "outdoor": true },
-    { "id": "forest_ridge", "name": "Pinewatch Forest", "map": "frostmere", "cx": 36, "cy": 13, "angle": 270, "outdoor": true },
-    { "id": "hunter_blind", "name": "Eiric's Blind", "map": "frostmere", "cx": 38, "cy": 18, "angle": 180, "outdoor": true },
-    { "id": "frostmere_shelter", "name": "Trapper's Shelter", "map": "frostmere", "cx": 31, "cy": 22, "angle": 90, "outdoor": false },
-    { "id": "frozen_pond", "name": "Frozen Pond", "map": "frostmere", "cx": 12, "cy": 23, "angle": 270, "outdoor": true },
-    { "id": "barrow_path", "name": "Barrow Path", "map": "frostmere", "cx": 42, "cy": 4, "angle": 0, "outdoor": true },
-
-    { "id": "hollow_path", "name": "Hollow Path", "map": "barrow_hollow", "cx": 6, "cy": 24, "angle": 270, "outdoor": true },
-    { "id": "standing_stones", "name": "The Standing Stones", "map": "barrow_hollow", "cx": 13, "cy": 19, "angle": 90, "outdoor": true },
-    { "id": "barrow_mouth", "name": "The Old Barrow", "map": "barrow_hollow", "cx": 22, "cy": 15, "angle": 270, "outdoor": true },
-    { "id": "barrow_chamber", "name": "Barrow Chamber", "map": "barrow_hollow", "cx": 22, "cy": 9, "angle": 90, "outdoor": false },
-    { "id": "hermitage", "name": "Hollow Hermitage", "map": "barrow_hollow", "cx": 34, "cy": 20, "angle": 180, "outdoor": false },
-    { "id": "ruin_study", "name": "Odrin's Study", "map": "barrow_hollow", "cx": 36, "cy": 22, "angle": 180, "outdoor": false },
-    { "id": "hollow_garden", "name": "Hermit's Garden", "map": "barrow_hollow", "cx": 31, "cy": 22, "angle": 90, "outdoor": true },
-
-    { "id": "mire_path", "name": "Mire Stilt Path", "map": "mire", "cx": 4, "cy": 15, "angle": 0, "outdoor": true },
-    { "id": "mire_stilt", "name": "Sedge's Stilts", "map": "mire", "cx": 10, "cy": 10, "angle": 90, "outdoor": true },
-    { "id": "mire_shrine", "name": "The Sunken Shrine", "map": "mire", "cx": 15, "cy": 21, "angle": 270, "outdoor": true },
-    { "id": "mire_camp", "name": "Mire Hollow Camp", "map": "mire", "cx": 28, "cy": 14, "angle": 0, "outdoor": true },
-    { "id": "mire_cave_mouth", "name": "Mire Cave Mouth", "map": "mire", "cx": 37, "cy": 11, "angle": 270, "outdoor": false },
-    { "id": "mire_cave", "name": "Mire Cave Hideout", "map": "mire", "cx": 40, "cy": 7, "angle": 90, "outdoor": false },
-    { "id": "smuggler_cache", "name": "Smuggler Cache", "map": "mire", "cx": 43, "cy": 5, "angle": 180, "outdoor": false },
-    { "id": "reed_hollow", "name": "Reed Hollow", "map": "mire", "cx": 20, "cy": 24, "angle": 270, "outdoor": true }
+    {
+      "id": "market_square",
+      "name": "Greyford Market",
+      "map": "greyford",
+      "cx": 24,
+      "cy": 12,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "market_stall",
+      "name": "Marta's Stall",
+      "map": "greyford",
+      "cx": 20,
+      "cy": 10,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "beggar_corner",
+      "name": "Beggar's Corner",
+      "map": "greyford",
+      "cx": 17,
+      "cy": 15,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "tavern_room",
+      "name": "The Gilded Hart",
+      "map": "greyford",
+      "cx": 9,
+      "cy": 7,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "smithy",
+      "name": "Bram's Smithy",
+      "map": "greyford",
+      "cx": 38,
+      "cy": 6,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "bram_house",
+      "name": "Bram's House",
+      "map": "greyford",
+      "cx": 42,
+      "cy": 8,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "garrison_hall",
+      "name": "Garrison Hall",
+      "map": "greyford",
+      "cx": 38,
+      "cy": 23,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "garrison_yard",
+      "name": "Garrison Yard",
+      "map": "greyford",
+      "cx": 42,
+      "cy": 25,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "supply_depot",
+      "name": "Supply Depot",
+      "map": "greyford",
+      "cx": 30,
+      "cy": 23,
+      "angle": 0,
+      "outdoor": false
+    },
+    {
+      "id": "greyford_shrine",
+      "name": "Shrine of the Hearth",
+      "map": "greyford",
+      "cx": 8,
+      "cy": 23,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "river_dock",
+      "name": "River Dock",
+      "map": "greyford",
+      "cx": 5,
+      "cy": 16,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "dock_shack",
+      "name": "Dock Shack",
+      "map": "greyford",
+      "cx": 4,
+      "cy": 18,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "greyford_stables",
+      "name": "Greyford Stables",
+      "map": "greyford",
+      "cx": 7,
+      "cy": 14,
+      "angle": 0,
+      "outdoor": false
+    },
+    {
+      "id": "town_gatehouse",
+      "name": "North Gatehouse",
+      "map": "greyford",
+      "cx": 24,
+      "cy": 3,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "stonebridge_green",
+      "name": "Stonebridge Green",
+      "map": "stonebridge",
+      "cx": 16,
+      "cy": 11,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "stonebridge_bridge",
+      "name": "The Stone Bridge",
+      "map": "stonebridge",
+      "cx": 4,
+      "cy": 14,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "stonebridge_mill",
+      "name": "Stonebridge Mill",
+      "map": "stonebridge",
+      "cx": 32,
+      "cy": 7,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "stonebridge_fields",
+      "name": "The Harvest Fields",
+      "map": "stonebridge",
+      "cx": 18,
+      "cy": 21,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "stonebridge_storehouse",
+      "name": "Hamlet Storehouse",
+      "map": "stonebridge",
+      "cx": 23,
+      "cy": 6,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "stonebridge_herb_hut",
+      "name": "Edda's Herb Hut",
+      "map": "stonebridge",
+      "cx": 10,
+      "cy": 6,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "stonebridge_road",
+      "name": "North Road",
+      "map": "stonebridge",
+      "cx": 21,
+      "cy": 3,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "camp_gate",
+      "name": "Pinewatch Gate",
+      "map": "frostmere",
+      "cx": 14,
+      "cy": 8,
+      "angle": 180,
+      "outdoor": true
+    },
+    {
+      "id": "camp_fires",
+      "name": "Pinewatch Campfires",
+      "map": "frostmere",
+      "cx": 9,
+      "cy": 9,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "camp_council",
+      "name": "Clan Council Tent",
+      "map": "frostmere",
+      "cx": 6,
+      "cy": 6,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "camp_tent",
+      "name": "Clan Sleeping Tent",
+      "map": "frostmere",
+      "cx": 5,
+      "cy": 11,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "frostmere_ridge",
+      "name": "Frostmere Ridge Road",
+      "map": "frostmere",
+      "cx": 22,
+      "cy": 24,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "ambush_site",
+      "name": "The Burned Convoy",
+      "map": "frostmere",
+      "cx": 26,
+      "cy": 17,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "forest_ridge",
+      "name": "Pinewatch Forest",
+      "map": "frostmere",
+      "cx": 36,
+      "cy": 13,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "hunter_blind",
+      "name": "Eiric's Blind",
+      "map": "frostmere",
+      "cx": 38,
+      "cy": 18,
+      "angle": 180,
+      "outdoor": true
+    },
+    {
+      "id": "frostmere_shelter",
+      "name": "Trapper's Shelter",
+      "map": "frostmere",
+      "cx": 31,
+      "cy": 22,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "frozen_pond",
+      "name": "Frozen Pond",
+      "map": "frostmere",
+      "cx": 12,
+      "cy": 23,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "barrow_path",
+      "name": "Barrow Path",
+      "map": "frostmere",
+      "cx": 42,
+      "cy": 4,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "hollow_path",
+      "name": "Hollow Path",
+      "map": "barrow_hollow",
+      "cx": 6,
+      "cy": 24,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "standing_stones",
+      "name": "The Standing Stones",
+      "map": "barrow_hollow",
+      "cx": 13,
+      "cy": 19,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "barrow_mouth",
+      "name": "The Old Barrow",
+      "map": "barrow_hollow",
+      "cx": 22,
+      "cy": 15,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "barrow_chamber",
+      "name": "Barrow Chamber",
+      "map": "barrow_hollow",
+      "cx": 22,
+      "cy": 9,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "hermitage",
+      "name": "Hollow Hermitage",
+      "map": "barrow_hollow",
+      "cx": 34,
+      "cy": 20,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "ruin_study",
+      "name": "Odrin's Study",
+      "map": "barrow_hollow",
+      "cx": 36,
+      "cy": 22,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "hollow_garden",
+      "name": "Hermit's Garden",
+      "map": "barrow_hollow",
+      "cx": 31,
+      "cy": 22,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "mire_path",
+      "name": "Mire Stilt Path",
+      "map": "mire",
+      "cx": 4,
+      "cy": 15,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "mire_stilt",
+      "name": "Sedge's Stilts",
+      "map": "mire",
+      "cx": 10,
+      "cy": 10,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "mire_shrine",
+      "name": "The Sunken Shrine",
+      "map": "mire",
+      "cx": 15,
+      "cy": 21,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "mire_camp",
+      "name": "Mire Hollow Camp",
+      "map": "mire",
+      "cx": 28,
+      "cy": 14,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "mire_cave_mouth",
+      "name": "Mire Cave Mouth",
+      "map": "mire",
+      "cx": 37,
+      "cy": 11,
+      "angle": 270,
+      "outdoor": false
+    },
+    {
+      "id": "mire_cave",
+      "name": "Mire Cave Hideout",
+      "map": "mire",
+      "cx": 40,
+      "cy": 7,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "smuggler_cache",
+      "name": "Smuggler Cache",
+      "map": "mire",
+      "cx": 43,
+      "cy": 5,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "reed_hollow",
+      "name": "Reed Hollow",
+      "map": "mire",
+      "cx": 20,
+      "cy": 24,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "veyl_gate",
+      "name": "Veylcrest Gate",
+      "map": "veylcrest",
+      "cx": 22,
+      "cy": 22,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "veyl_court",
+      "name": "Academy Court",
+      "map": "veylcrest",
+      "cx": 20,
+      "cy": 14,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "veyl_registry",
+      "name": "Registry Hall",
+      "map": "veylcrest",
+      "cx": 25,
+      "cy": 9,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "veyl_library",
+      "name": "Library of the Veil",
+      "map": "veylcrest",
+      "cx": 24,
+      "cy": 9,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "veyl_dorms",
+      "name": "Scholar Dorms",
+      "map": "veylcrest",
+      "cx": 13,
+      "cy": 9,
+      "angle": 0,
+      "outdoor": false
+    },
+    {
+      "id": "veyl_sparring",
+      "name": "Practice Yard",
+      "map": "veylcrest",
+      "cx": 20,
+      "cy": 18,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "marvona_gate",
+      "name": "Marvona Gate",
+      "map": "marvona",
+      "cx": 20,
+      "cy": 22,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "marvona_market",
+      "name": "Arena Market",
+      "map": "marvona",
+      "cx": 12,
+      "cy": 8,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "marvona_ring",
+      "name": "The Iron Ring",
+      "map": "marvona",
+      "cx": 20,
+      "cy": 13,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "marvona_barracks",
+      "name": "Fighters Barracks",
+      "map": "marvona",
+      "cx": 24,
+      "cy": 7,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "marvona_board",
+      "name": "Match Board",
+      "map": "marvona",
+      "cx": 20,
+      "cy": 9,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "saffron_gate",
+      "name": "Caravanserai Gate",
+      "map": "saffron_road",
+      "cx": 20,
+      "cy": 22,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "saffron_yard",
+      "name": "Caravan Yard",
+      "map": "saffron_road",
+      "cx": 18,
+      "cy": 14,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "saffron_inn",
+      "name": "Wayfarers Hall",
+      "map": "saffron_road",
+      "cx": 13,
+      "cy": 7,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "saffron_shrine",
+      "name": "Roadside Shrine",
+      "map": "saffron_road",
+      "cx": 10,
+      "cy": 10,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "saffron_workbench",
+      "name": "Travellers Bench",
+      "map": "saffron_road",
+      "cx": 26,
+      "cy": 7,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "pass_windshrine",
+      "name": "Wind Shrine",
+      "map": "crownspine_pass",
+      "cx": 8,
+      "cy": 8,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "pass_camp",
+      "name": "Pass Palisade Camp",
+      "map": "crownspine_pass",
+      "cx": 24,
+      "cy": 22,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "pass_shelter",
+      "name": "Pass Shelter",
+      "map": "crownspine_pass",
+      "cx": 16,
+      "cy": 21,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "pass_cavemouth",
+      "name": "Wardstone Cave Mouth",
+      "map": "crownspine_pass",
+      "cx": 39,
+      "cy": 6,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "depths_entry",
+      "name": "Depths Entry Hall",
+      "map": "wardstone_depths",
+      "cx": 6,
+      "cy": 25,
+      "angle": 0,
+      "outdoor": false
+    },
+    {
+      "id": "depths_gallery",
+      "name": "The Ice Gallery",
+      "map": "wardstone_depths",
+      "cx": 18,
+      "cy": 10,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "depths_nook",
+      "name": "The Shard Nook",
+      "map": "wardstone_depths",
+      "cx": 10,
+      "cy": 6,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "depths_vault",
+      "name": "The Sealed Vault",
+      "map": "wardstone_depths",
+      "cx": 37,
+      "cy": 10,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "depths_chamber",
+      "name": "The Deep Chamber",
+      "map": "wardstone_depths",
+      "cx": 33,
+      "cy": 25,
+      "angle": 270,
+      "outdoor": false
+    },
+    {
+      "id": "brass_road",
+      "name": "The Brass Gate Road",
+      "map": "brass_gate",
+      "cx": 10,
+      "cy": 14,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "brass_oasis",
+      "name": "The Road Oasis",
+      "map": "brass_gate",
+      "cx": 9,
+      "cy": 8,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "brass_wayhouse",
+      "name": "The Wayhouse",
+      "map": "brass_gate",
+      "cx": 22,
+      "cy": 6,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "brass_ruins",
+      "name": "The Brass Gate Ruins",
+      "map": "brass_gate",
+      "cx": 32,
+      "cy": 6,
+      "angle": 180,
+      "outdoor": true
+    },
+    {
+      "id": "brass_aqueduct_mouth",
+      "name": "Aqueduct Stair",
+      "map": "brass_gate",
+      "cx": 22,
+      "cy": 25,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "aqueduct_entry",
+      "name": "The Aqueduct Entry",
+      "map": "sunken_aqueduct",
+      "cx": 22,
+      "cy": 25,
+      "angle": 270,
+      "outdoor": false
+    },
+    {
+      "id": "aqueduct_hall",
+      "name": "The Marble Hall",
+      "map": "sunken_aqueduct",
+      "cx": 22,
+      "cy": 11,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "aqueduct_cistern",
+      "name": "The West Cistern",
+      "map": "sunken_aqueduct",
+      "cx": 5,
+      "cy": 8,
+      "angle": 90,
+      "outdoor": false
+    },
+    {
+      "id": "aqueduct_vault",
+      "name": "The Flooded Vault",
+      "map": "sunken_aqueduct",
+      "cx": 39,
+      "cy": 10,
+      "angle": 180,
+      "outdoor": false
+    },
+    {
+      "id": "dune_oasis",
+      "name": "The Saffron Oasis",
+      "map": "saffron_dunes",
+      "cx": 9,
+      "cy": 13,
+      "angle": 0,
+      "outdoor": true
+    },
+    {
+      "id": "dune_island",
+      "name": "The Oasis Island",
+      "map": "saffron_dunes",
+      "cx": 13,
+      "cy": 16,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "dune_ruins",
+      "name": "The Water-Scribes' Ruins",
+      "map": "saffron_dunes",
+      "cx": 30,
+      "cy": 8,
+      "angle": 90,
+      "outdoor": true
+    },
+    {
+      "id": "dune_camp",
+      "name": "The Dune Camp",
+      "map": "saffron_dunes",
+      "cx": 27,
+      "cy": 21,
+      "angle": 270,
+      "outdoor": true
+    },
+    {
+      "id": "dune_tent",
+      "name": "The Dune Tent",
+      "map": "saffron_dunes",
+      "cx": 27,
+      "cy": 16,
+      "angle": 90,
+      "outdoor": false
+    }
   ]
 }

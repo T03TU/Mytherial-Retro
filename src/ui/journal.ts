@@ -42,6 +42,16 @@ const FACTION_NAMES: Record<string, string> = {
   FAC_PINEWATCH_CLAN: "Pinewatch Clan",
   FAC_MIRE_HOLLOW_BAND: "Mire Hollow Band",
   FAC_TOWNFOLK_GREYFORD: "Townfolk of Greyford",
+  FAC_SESTARAN_EMPIRE: "Sestaran Empire",
+  FAC_GLADIATOR_GUILDS: "Gladiator Guilds",
+  FAC_MOUNTAIN_ACADEMY: "Mountain Academy",
+  FAC_ORONTHOS_CITY: "Oronthos City-State",
+  FAC_SARVANDI_CARAVANS: "Sarvandi Caravans",
+  FAC_LANYU_GUILDS: "Lanyu Guilds",
+  FAC_TSUKIMORI_SHOGUNATE: "Tsukimori Shogunate",
+  FAC_COLLECTIVE_ASSEMBLY: "Collective Assembly",
+  FAC_KAWEORA_VOYAGERS: "Kaweora Voyagers",
+  FAC_ASH_KINDLED: "The Kindled",
 };
 
 function factionName(id: string): string {
@@ -139,6 +149,8 @@ export function journalRows(wr: WorldRuntime, tab: Exclude<JournalTab, "map">): 
     const wnames = WEAPONS.filter((w) => c.weapons.includes(w.id)).map((w) => w.name);
     pushWrapped(rows, wnames.join(", ") || "None", COL.light, 2);
     rows.push({ text: `Spells: ${c.spells.length > 0 ? c.spells.map((s) => (s === "ember" ? "Ember Bolt" : s)).join(", ") : "None"}`, color: COL.sky });
+    rows.push({ text: `Recipes: ${(c.recipes ?? []).length > 0 ? (c.recipes ?? []).map((r)=>wr.content.recipes[r]?.name ?? r).join(", ") : "None"}`, color: COL.sand });
+    rows.push({ text: `Companions: ${(c.companions ?? []).length > 0 ? (c.companions ?? []).join(", ") : "None"}  Mount: ${c.activeMount ?? "none"}`, color: COL.light });
     rows.push({ text: "", color: COL.light });
     rows.push({ text: "PACK", color: COL.goldBright });
     const itemIds = Object.keys(c.items).filter((id) => (c.items[id] ?? 0) > 0);
@@ -192,6 +204,20 @@ export function journalRows(wr: WorldRuntime, tab: Exclude<JournalTab, "map">): 
   const rumIds = Object.keys(sim.state.knowledge.rumours);
   if (rumIds.length === 0) rows.push({ text: "  Nothing heard yet.", color: COL.grey });
   for (const id of rumIds) rows.push({ text: `  ${prettyId(id)}`, color: COL.sand });
+  rows.push({ text: "", color: COL.light });
+
+  rows.push({ text: "ACADEMY / ARENA", color: COL.goldBright });
+  const ac = sim.state.academy;
+  const ar = sim.state.arena;
+  rows.push({ text: `  Academy: ${ac.enrolled ? "Enrolled" : "Not enrolled"}  Rank ${ac.rank}  Lessons ${Object.keys(ac.lessonsAttended).length}`, color: COL.light });
+  rows.push({ text: `  Arena: Rank ${ar.rank}  W${ar.wins} L${ar.losses}  Fame ${ar.fame}`, color: COL.light });
+  rows.push({ text: `  Bounty: ${sim.state.crime.bounty}g  Infamy ${sim.state.crime.infamy}`, color: sim.state.crime.bounty > 0 ? COL.red : COL.grey });
+  const ws = sim.state.worldSim;
+  if (ws) {
+    const wars = Object.keys(ws.wars ?? {}).length;
+    const crises = Object.entries(ws.crises ?? {}).map(([k,v])=>`${k}(${v})`).join(", ");
+    rows.push({ text: `  World: wars ${wars}  crises ${crises || "none"}`, color: COL.sand });
+  }
   rows.push({ text: "", color: COL.light });
 
   rows.push({ text: "CHRONICLE", color: COL.goldBright });
@@ -307,8 +333,8 @@ export function drawJournal(fb: Framebuffer, font: UiSheet, wr: WorldRuntime, st
 
 function drawMapTab(fb: Framebuffer, font: UiSheet, wr: WorldRuntime, st: JournalUiState): void {
   const maps = wr.content.maps.maps;
-  fb.fillRect(6, 40, 308, 92, pal(RAMP.GREY, 0));
-  fb.outlineRect(6, 40, 308, 92, pal(RAMP.GREY, 5));
+  fb.fillRect(6, 40, 308, 86, pal(RAMP.GREY, 0));
+  fb.outlineRect(6, 40, 308, 86, pal(RAMP.GREY, 5));
 
   // Links first (under the boxes).
   for (const m of maps) {
@@ -339,7 +365,7 @@ function drawMapTab(fb: Framebuffer, font: UiSheet, wr: WorldRuntime, st: Journa
   // Details for the selected map.
   const sel = maps[st.mapIndex] ?? maps[0]!;
   const known = !!wr.sim.state.discoveredMaps[sel.id];
-  const dy = 136;
+  const dy = 130;
   fb.fillRect(6, dy - 2, 308, 1, pal(RAMP.GOLD, 5));
   drawText(fb, font, known ? sel.name.toUpperCase().slice(0, 20) : "UNCHARTED", 10, dy + 2, { color: COL.goldBright });
   const status = sel.id === wr.currentMapId ? "You are here" : known ? "Visited" : "Undiscovered";
@@ -347,10 +373,10 @@ function drawMapTab(fb: Framebuffer, font: UiSheet, wr: WorldRuntime, st: Journa
   drawText(fb, font, known ? sel.region.slice(0, 36) : "The Greyford Marches", 10, dy + 11, { color: COL.grey, maxWidth: 300 });
   const desc = known ? sel.desc : "Travel the roads and portals of the Marches to chart this place.";
   const descLines = wrapChars(desc, 38);
-  let y = dy + 21;
-  for (let i = 0; i < Math.min(2, descLines.length); i++) {
+  let y = dy + 20;
+  for (let i = 0; i < Math.min(1, descLines.length); i++) {
     let line = descLines[i]!;
-    if (i === 1 && descLines.length > 2) line = line.slice(0, 36) + "..";
+    if (descLines.length > 1) line = line.slice(0, 36) + "..";
     drawText(fb, font, line, 10, y, { color: COL.light });
     y += 9;
   }
@@ -359,7 +385,16 @@ function drawMapTab(fb: Framebuffer, font: UiSheet, wr: WorldRuntime, st: Journa
       .map((id) => wr.content.mapInfo[id]?.name ?? id)
       .filter((n) => n.length > 0);
     let lead = `Leads to: ${links.join(", ")}`;
-    if (lead.length > 38) lead = lead.slice(0, 36) + "..";
-    drawText(fb, font, lead, 10, dy + 41, { color: COL.grey, maxWidth: 300 });
+    if (lead.length > 44) lead = lead.slice(0, 42) + "..";
+    drawText(fb, font, lead, 10, dy + 30, { color: COL.grey, maxWidth: 300 });
+    // Street/area labels for navigation.
+    const locs = wr.content.locationList.filter((l) => l.map === sel.id).map((l) => l.name);
+    const uniq: string[] = [];
+    for (const n of locs) if (!uniq.includes(n)) uniq.push(n);
+    let streets = `Areas: ${uniq.slice(0, 4).join(", ")}`;
+    if (uniq.length > 4) streets += ", ...";
+    if (streets.length > 46) streets = streets.slice(0, 44) + "..";
+    drawText(fb, font, streets, 10, dy + 39, { color: COL.sand, maxWidth: 300 });
+    drawText(fb, font, "Tip: press M in-game for local street map.", 10, dy + 48, { color: COL.dim, maxWidth: 300 });
   }
 }

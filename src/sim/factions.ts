@@ -35,6 +35,16 @@ export const FACTION_INFO: Record<FactionId, FactionInfo> = {
     short: "TOWNFOLK",
     desc: "Traders, crafters and villagers who endure whoever holds the road.",
   },
+  FAC_SESTARAN_EMPIRE: { name: "Sestaran Empire", short: "SESTARA", desc: "Legions, law and sun-cult bureaucracy of the southern empire." },
+  FAC_GLADIATOR_GUILDS: { name: "Gladiator Guilds", short: "ARENA", desc: "Arena schools, sponsors, physicians and bookmakers." },
+  FAC_MOUNTAIN_ACADEMY: { name: "Mountain Academy", short: "ACADEMY", desc: "The Veil-scholars of Veylcrest, keepers of the Concord." },
+  FAC_ORONTHOS_CITY: { name: "Oronthos City-State", short: "ORONTHOS", desc: "A disciplined shield-city of Equals, Dwellers and hard laws." },
+  FAC_SARVANDI_CARAVANS: { name: "Sarvandi Caravans", short: "SARVAND", desc: "Caravan houses, water-scribes and road guards of the Saffron Road." },
+  FAC_LANYU_GUILDS: { name: "Lanyu Guilds", short: "LANYU", desc: "Canal guilds, exam scholars and seal-keepers of the Azure River." },
+  FAC_TSUKIMORI_SHOGUNATE: { name: "Tsukimori Shogunate", short: "TSUKIMORI", desc: "The shogun's court, daimyo houses and Kagarishi sigil-keepers." },
+  FAC_COLLECTIVE_ASSEMBLY: { name: "Collective Assembly", short: "COLLECTIVE", desc: "Town delegates, book-houses and the stubborn common weal." },
+  FAC_KAWEORA_VOYAGERS: { name: "Kaweora Voyagers", short: "KAWEORA", desc: "Star-path navigators, canoe lineages and island councils." },
+  FAC_ASH_KINDLED: { name: "The Kindled", short: "KINDLED", desc: "Ash-preachers and fire-walkers who read the old Wardstone warnings as promises." },
 };
 
 export function createFactionState(initial: Partial<Record<FactionId, number>> = {}): FactionState {

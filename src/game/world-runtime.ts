@@ -25,12 +25,14 @@ import type { DialogueSession, InteractResult } from "../sim/dialogue.ts";
 import { outdoorLight, outdoorMood, phaseName, phaseAt, WEATHER_NAMES } from "../sim/clock.ts";
 import { currentBeat, deadlineRemainingMinutes, dayCountdown, outcomeDef } from "../sim/scenario.ts";
 
-export interface WorldSaveV2 {
-  version: 2;
+export interface WorldSaveV3 {
+  version: 3;
   runtime: SaveData;
   world: WorldState;
   curMap: string;
 }
+/** Legacy alias; v3 saves also use this shape. */
+export type WorldSaveV2 = WorldSaveV3;
 
 export interface RenderNpc {
   id: string;
@@ -48,6 +50,7 @@ export interface RenderNpc {
 export type WorldFocus =
   | { kind: "npc"; id: string; label: string; prompt: string; x: number; y: number }
   | { kind: "interact"; id: string; label: string; prompt: string; x: number; y: number }
+  | { kind: "ladder"; id: string; label: string; prompt: string; x: number; y: number }
   | { kind: "portal"; id: string; label: string; prompt: string; x: number; y: number };
 
 export interface ReadingPanel {
@@ -58,9 +61,10 @@ export interface ReadingPanel {
 }
 
 export interface ServiceRequest {
-  service: "trade" | "train";
+  service: "trade" | "train" | "craft" | "academy" | "arena" | "spellbook" | "fence" | "politics";
   merchant?: string;
   npc?: string;
+  station?: string;
 }
 
 /** Named combat encounters triggered by dialogue effects. */
@@ -102,10 +106,10 @@ const SPAWN_RING: Array<[number, number]> = [
   [-76, -52],
 ];
 
-function isWorldSave(raw: unknown): raw is WorldSaveV2 {
+function isWorldSave(raw: unknown): raw is WorldSaveV3 {
   if (!raw || typeof raw !== "object") return false;
-  const r = raw as Partial<WorldSaveV2>;
-  return r.version === 2 && !!r.runtime && !!r.world && typeof r.curMap === "string";
+  const r = raw as { version?: number; runtime?: unknown; world?: unknown; curMap?: unknown };
+  return (r.version === 2 || r.version === 3) && !!r.runtime && !!r.world && typeof r.curMap === "string";
 }
 
 export class WorldRuntime {
@@ -127,6 +131,9 @@ export class WorldRuntime {
   private hostileKey = "";
   private activeEncounter: { encounter: string; npc?: string; ids: Set<number> } | null = null;
   private appliedSimArmor = 0;
+  private companionId: string | null = null;
+  private companionPos: { x: number; y: number } | null = null;
+  private companionAttackT = 0;
 
   constructor(content: WorldContent, maps: Record<string, MapDef>, text: M1Text, sim?: WorldSim, seed: string | number = "mytherial") {
     this.content = content;
@@ -200,6 +207,26 @@ export class WorldRuntime {
     return this.dialogue !== null;
   }
 
+  /** Nearest named location label on the current map (for HUD/navigation). */
+  nearbyLocationName(maxDist = 220): string {
+    const p = this.runtime.player;
+    let best = "";
+    let bestD = maxDist * maxDist;
+    for (const loc of this.content.locationList) {
+      if (loc.map !== this.currentMapId) continue;
+      const dx = p.x - (loc.cx + 0.5) * 64;
+      const dy = p.y - (loc.cy + 0.5) * 64;
+      const d2 = dx * dx + dy * dy;
+      if (d2 < bestD) { bestD = d2; best = loc.name; }
+    }
+    return best || this.mapInfo.name;
+  }
+
+  /** Location names on current map for map overlay labels. */
+  currentMapLocationNames(): string[] {
+    return this.content.locationList.filter((l) => l.map === this.currentMapId).map((l) => l.name);
+  }
+
   // -------------------------------------------------------------------------
   // Lifecycle
   // -------------------------------------------------------------------------
@@ -255,6 +282,9 @@ export class WorldRuntime {
     this.focus = null;
     this.activeEncounter = null;
     this.hostileKey = "";
+    this.companionId = null;
+    this.companionPos = null;
+    this.companionAttackT = 0;
     const c = this.sim.state.character;
     if (carried) {
       rt.player.health = carried.health;
@@ -271,6 +301,7 @@ export class WorldRuntime {
     rt.player.gold = c.gold;
     rt.player.arrows = Math.min(PLAYER.maxArrows, c.arrows);
     rt.applyWeaponIds(c.weapons);
+    this.syncTravelToRuntime();
     this.positionAtSpawn(rt, spawnId);
     this.applyAtmosphere(rt);
     this.refreshNpcs();
@@ -291,13 +322,92 @@ export class WorldRuntime {
       if (ev.length > 0) this.processEvents(ev);
     }
     this.applyAtmosphere(this.runtime);
+    this.syncTravelToRuntime();
     this.runtime.update(dt, input);
-    if (this.runtime.status === "playing") this.syncCharacterFromPlayer();
+    if (this.runtime.status === "playing") {
+      this.syncCharacterFromPlayer();
+      this.updateCompanion(dt);
+    }
     if (this.reading) {
       this.reading.t -= dt;
       if (this.reading.t <= 0) this.reading = null;
     }
     this.updateFocus();
+  }
+
+  /** Mirror mount / swim / boat unlocks into the live runtime. */
+  private syncTravelToRuntime(): void {
+    const rt = this.runtime;
+    const c = this.sim.state.character;
+    rt.mountSpeedMul = c.activeMount ? 1.4 : 1;
+    rt.canSwim = this.sim.hasTravelMode("swim");
+    rt.hasBoat = this.sim.hasTravelMode("boat");
+  }
+
+  /** Field follower: tracks the active companion billboard and lets it strike nearby enemies. */
+  private updateCompanion(dt: number): void {
+    const rt = this.runtime;
+    const compId = this.sim.activeCompanions()[0];
+    if (!compId) {
+      if (this.companionId) {
+        this.companionId = null;
+        this.companionPos = null;
+        this.refreshNpcs();
+      }
+      return;
+    }
+    if (compId !== this.companionId) {
+      this.companionId = compId;
+      this.companionPos = null;
+      this.refreshNpcs();
+    }
+    const p = rt.player;
+    let pos = this.companionPos;
+    if (!pos) {
+      pos = {
+        x: p.x - Math.cos(p.yaw) * 46 - Math.sin(p.yaw) * 28,
+        y: p.y - Math.sin(p.yaw) * 46 + Math.cos(p.yaw) * 28,
+      };
+      this.companionPos = pos;
+    }
+    const targetX = p.x - Math.cos(p.yaw) * 46 - Math.sin(p.yaw) * 28;
+    const targetY = p.y - Math.sin(p.yaw) * 46 + Math.cos(p.yaw) * 28;
+    const dx = targetX - pos.x;
+    const dy = targetY - pos.y;
+    const dist = Math.hypot(dx, dy);
+    if (dist > 520) {
+      pos.x = targetX;
+      pos.y = targetY;
+    } else if (dist > 8) {
+      const speed = Math.min(430, 70 + dist * 4);
+      const step = Math.min(dist, speed * dt);
+      pos.x += (dx / dist) * step;
+      pos.y += (dy / dist) * step;
+    }
+    const bb = rt.npcs.find((n) => n.id === `companion:${compId}`);
+    if (bb) {
+      bb.x = pos.x;
+      bb.y = pos.y;
+      bb.z = this.floorZAt(rt, pos.x, pos.y);
+    }
+    this.companionAttackT = Math.max(0, this.companionAttackT - dt);
+    if (rt.status === "playing" && this.companionAttackT <= 0) {
+      let nearest: (typeof rt.enemies)[number] | undefined;
+      let bestD = 168;
+      for (const e of rt.enemies) {
+        if (e.state === "die" || e.state === "dead") continue;
+        const d = Math.hypot(e.x - pos.x, e.y - pos.y);
+        if (d < bestD) {
+          bestD = d;
+          nearest = e;
+        }
+      }
+      if (nearest) {
+        rt.damageEnemy(nearest, 8, pos.x, pos.y);
+        rt.combatHeat = Math.max(rt.combatHeat, 4);
+        this.companionAttackT = 1.1;
+      }
+    }
   }
 
   // -------------------------------------------------------------------------
@@ -321,6 +431,7 @@ export class WorldRuntime {
   /** Push sim changes (trade, training, dialogue rewards, spell unlocks) into the runtime player. */
   refreshFromSim(): void {
     this.pushSimToPlayer();
+    this.syncTravelToRuntime();
     this.refreshNpcs();
     this.updateFocus();
   }
@@ -415,6 +526,32 @@ export class WorldRuntime {
       light: n.talkable ? 0.92 : 0.88,
     }));
     rt.npcs = billboards;
+    // Active companion follower billboard.
+    const compId = this.sim.activeCompanions()[0];
+    const compDef = compId ? this.content.npcs[compId] : undefined;
+    if (compId && compDef) {
+      const p = rt.player;
+      if (this.companionId !== compId || !this.companionPos) {
+        this.companionId = compId;
+        this.companionPos = {
+          x: p.x - Math.cos(p.yaw) * 46 - Math.sin(p.yaw) * 28,
+          y: p.y - Math.sin(p.yaw) * 46 + Math.cos(p.yaw) * 28,
+        };
+      }
+      const cp = this.companionPos;
+      rt.npcs.push({
+        id: `companion:${compId}`,
+        name: compDef.name,
+        sprite: compDef.sprite,
+        x: cp.x,
+        y: cp.y,
+        z: this.floorZAt(rt, cp.x, cp.y),
+        light: 0.92,
+      });
+    } else {
+      this.companionId = null;
+      this.companionPos = null;
+    }
   }
 
   /** Spawn persistent hostile enemies declared by the resolved outcome for the current map (once per map load/outcome). */
@@ -525,6 +662,9 @@ export class WorldRuntime {
       const def = this.content.interacts[ip.id];
       consider("interact", ip.id, ip.id, def?.prompt ?? "Inspect", ip.x, ip.y, PLAYER.useRange + 14, 0.1);
     }
+    for (const l of rt.ladders) {
+      consider("ladder", l.spawn, "Ladder", "Climb the ladder", l.x, l.y, PLAYER.useRange + 14, 0.1);
+    }
     for (const portal of rt.portals) {
       const info = this.content.mapInfo[portal.to];
       const toName = info?.name ?? portal.to;
@@ -537,12 +677,22 @@ export class WorldRuntime {
   private handleUse(): void {
     if (this.dialogue) return;
     this.updateFocus();
+    const rt = this.runtime;
     const f = this.focus;
     if (!f) return;
     if (f.kind === "npc") {
       this.talkTo(f.id);
     } else if (f.kind === "interact") {
       this.useInteract(f.id);
+    } else if (f.kind === "ladder") {
+      const l = rt.ladders.find((x) => x.spawn === f.id);
+      const sp = l ? rt.findSpawnPoint(l.spawn) : undefined;
+      if (sp) {
+        rt.placePlayerAt(sp.x, sp.y, sp.angle);
+        this.companionPos = null;
+        rt.addMessage("You climb the ladder.", 2.4);
+        this.playSfx("door_open", 0.55, 1.25);
+      }
     } else {
       const idx = f.id.indexOf(":");
       const to = idx >= 0 ? f.id.slice(0, idx) : f.id;
@@ -688,7 +838,7 @@ export class WorldRuntime {
           refresh = true;
           break;
         case "service":
-          this.lastService = { service: ev.service, merchant: ev.merchant, npc: ev.npc };
+          this.lastService = { service: ev.service, merchant: ev.merchant, npc: ev.npc, station: ev.station };
           break;
         case "heal": {
           const before = rt.player.health;
@@ -724,18 +874,18 @@ export class WorldRuntime {
   // Save / load (v2 world save)
   // -------------------------------------------------------------------------
 
-  serializeWorld(savedAt = Date.now()): WorldSaveV2 {
+  serializeWorld(savedAt = Date.now()): WorldSaveV3 {
     this.syncCharacterFromPlayer();
     return {
-      version: 2,
+      version: 3,
       runtime: this.runtime.serialize(savedAt),
       world: this.sim.serialize(),
       curMap: this.currentMapId,
     };
   }
 
-  /** True when the raw JSON looks like a v2 world save (vs. an M1 runtime save). */
-  static isWorldSave(raw: unknown): raw is WorldSaveV2 {
+  /** True when the raw JSON looks like a v2/v3 world save (vs. an M1 runtime save). */
+  static isWorldSave(raw: unknown): raw is WorldSaveV3 {
     return isWorldSave(raw);
   }
 
@@ -761,8 +911,12 @@ export class WorldRuntime {
     wt.reading = null;
     wt.lastService = null;
     wt.activeEncounter = null;
+    wt.companionId = null;
+    wt.companionPos = null;
+    wt.companionAttackT = 0;
     wt.appliedSimArmor = sim.state.character.armor;
     wt.hostileKey = `${mapId}:${sim.state.scenario.outcome ?? ""}`;
+    wt.syncTravelToRuntime();
     wt.applyAtmosphere(rt);
     wt.refreshNpcs();
     wt.updateFocus();

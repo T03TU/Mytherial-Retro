@@ -8,15 +8,46 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_GREYFORD_GARRISON",
       "sprite": "npc_elric",
-      "personality": ["pragmatic", "weary", "duty-bound"],
-      "values": ["order", "the town's survival", "honest reports"],
+      "personality": [
+        "pragmatic",
+        "weary",
+        "duty-bound"
+      ],
+      "values": [
+        "order",
+        "the town's survival",
+        "honest reports"
+      ],
       "home": "garrison_hall",
-      "schedule": { "dawn": "garrison_yard", "day": "market_square", "evening": "tavern_room", "night": "garrison_hall" },
-      "weatherLoc": { "snow": "garrison_hall", "rain": "garrison_hall" },
-      "knowledgeTags": ["convoy_attack", "garrison_orders", "town_tensions"],
-      "social": ["sera", "garrick", "hrold", "father_alden"],
+      "schedule": {
+        "dawn": "garrison_yard",
+        "day": "market_square",
+        "evening": "tavern_room",
+        "night": "garrison_hall"
+      },
+      "weatherLoc": {
+        "snow": "garrison_hall",
+        "rain": "garrison_hall"
+      },
+      "knowledgeTags": [
+        "convoy_attack",
+        "garrison_orders",
+        "town_tensions"
+      ],
+      "social": [
+        "sera",
+        "garrick",
+        "hrold",
+        "father_alden"
+      ],
       "core": true,
-      "trains": { "skills": ["SKILL_SWORD_SHIELD"], "maxLevel": 5, "fee": 30 },
+      "trains": {
+        "skills": [
+          "SKILL_SWORD_SHIELD"
+        ],
+        "maxLevel": 5,
+        "fee": 30
+      },
       "desc": "A grey-eyed captain holding a border with too few soldiers and too many orders. He wants the truth before the clans force his hand."
     },
     {
@@ -27,13 +58,37 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_GREYFORD_GARRISON",
       "sprite": "npc_sera",
-      "personality": ["observant", "guarded", "principled"],
-      "values": ["accurate ledgers", "her brother's safety", "fair stores"],
+      "personality": [
+        "observant",
+        "guarded",
+        "principled"
+      ],
+      "values": [
+        "accurate ledgers",
+        "her brother's safety",
+        "fair stores"
+      ],
       "home": "garrison_hall",
-      "schedule": { "dawn": "supply_depot", "day": "supply_depot", "evening": "tavern_room", "night": "garrison_hall" },
-      "weatherLoc": { "rain": "supply_depot", "snow": "supply_depot" },
-      "knowledgeTags": ["missing_supplies", "convoy_manifest", "ledger_copy"],
-      "social": ["elric", "bram", "jorin"],
+      "schedule": {
+        "dawn": "supply_depot",
+        "day": "supply_depot",
+        "evening": "tavern_room",
+        "night": "garrison_hall"
+      },
+      "weatherLoc": {
+        "rain": "supply_depot",
+        "snow": "supply_depot"
+      },
+      "knowledgeTags": [
+        "missing_supplies",
+        "convoy_manifest",
+        "ledger_copy"
+      ],
+      "social": [
+        "elric",
+        "bram",
+        "jorin"
+      ],
       "core": true,
       "merchant": "sera_quartermaster",
       "desc": "Elric's sister and the garrison's keeper of stores. Her ledgers are immaculate, which makes the missing page a wound."
@@ -46,15 +101,44 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_mira",
-      "personality": ["warm", "shrewd", "neutral"],
-      "values": ["a full common room", "keeping the peace", "good gossip"],
+      "personality": [
+        "warm",
+        "shrewd",
+        "neutral"
+      ],
+      "values": [
+        "a full common room",
+        "keeping the peace",
+        "good gossip"
+      ],
       "home": "tavern_room",
-      "schedule": { "dawn": "tavern_room", "day": "tavern_room", "evening": "tavern_room", "night": "tavern_room" },
-      "knowledgeTags": ["rumours", "travellers", "local_relationships", "dock_shack_rumour"],
-      "social": ["tamsin", "bram", "hrold", "jorin"],
+      "schedule": {
+        "dawn": "tavern_room",
+        "day": "tavern_room",
+        "evening": "tavern_room",
+        "night": "tavern_room"
+      },
+      "knowledgeTags": [
+        "rumours",
+        "travellers",
+        "local_relationships",
+        "dock_shack_rumour"
+      ],
+      "social": [
+        "tamsin",
+        "bram",
+        "hrold",
+        "jorin"
+      ],
       "core": true,
       "merchant": "mira_inn",
-      "trains": { "skills": ["SKILL_SPEECH_TRADE"], "maxLevel": 4, "fee": 25 },
+      "trains": {
+        "skills": [
+          "SKILL_SPEECH_TRADE"
+        ],
+        "maxLevel": 4,
+        "fee": 25
+      },
       "desc": "The Gilded Hart's keeper knows every rumour in Greyford and what each one costs. She feeds both garrison and clan, and judges neither aloud."
     },
     {
@@ -65,15 +149,43 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_bram",
-      "personality": ["blunt", "hardworking", "fair"],
-      "values": ["good iron", "paid debts", "plain speech"],
+      "personality": [
+        "blunt",
+        "hardworking",
+        "fair"
+      ],
+      "values": [
+        "good iron",
+        "paid debts",
+        "plain speech"
+      ],
       "home": "bram_house",
-      "schedule": { "dawn": "smithy", "day": "smithy", "evening": "smithy", "night": "bram_house" },
-      "knowledgeTags": ["weapons", "trade_disruption", "ore_shipment"],
-      "social": ["marta", "sera", "mira"],
+      "schedule": {
+        "dawn": "smithy",
+        "day": "smithy",
+        "evening": "smithy",
+        "night": "bram_house"
+      },
+      "knowledgeTags": [
+        "weapons",
+        "trade_disruption",
+        "ore_shipment"
+      ],
+      "social": [
+        "marta",
+        "sera",
+        "mira"
+      ],
       "core": true,
       "merchant": "bram_smith",
-      "trains": { "skills": ["SKILL_TWO_HANDED_AXES", "SKILL_SWORD_SHIELD"], "maxLevel": 5, "fee": 28 },
+      "trains": {
+        "skills": [
+          "SKILL_TWO_HANDED_AXES",
+          "SKILL_SWORD_SHIELD"
+        ],
+        "maxLevel": 5,
+        "fee": 28
+      },
       "desc": "A smith with forearms like fence posts and a lost ore shipment. He will trade words once he trusts your coin or your arm."
     },
     {
@@ -84,13 +196,38 @@
       "origin": "CULT_NORTHERN_CLANS",
       "faction": "FAC_PINEWATCH_CLAN",
       "sprite": "npc_hrold",
-      "personality": ["proud", "honourable", "impatient"],
-      "values": ["clan honour", "a witnessed truce", "no more dead hunters"],
+      "personality": [
+        "proud",
+        "honourable",
+        "impatient"
+      ],
+      "values": [
+        "clan honour",
+        "a witnessed truce",
+        "no more dead hunters"
+      ],
       "home": "camp_council",
-      "schedule": { "dawn": "camp_council", "day": "camp_council", "evening": "tavern_room", "night": "camp_tent" },
-      "weatherLoc": { "rain": "tavern_room", "snow": "camp_council" },
-      "knowledgeTags": ["clan_grievances", "truce_terms", "pinewatch_dead"],
-      "social": ["ylva", "elric", "mira", "torvald"],
+      "schedule": {
+        "dawn": "camp_council",
+        "day": "camp_council",
+        "evening": "tavern_room",
+        "night": "camp_tent"
+      },
+      "weatherLoc": {
+        "rain": "tavern_room",
+        "snow": "camp_council"
+      },
+      "knowledgeTags": [
+        "clan_grievances",
+        "truce_terms",
+        "pinewatch_dead"
+      ],
+      "social": [
+        "ylva",
+        "elric",
+        "mira",
+        "torvald"
+      ],
       "core": true,
       "desc": "The clan's voice at Greyford. Hrold wants a witness, an apology, and the garrison's patrols pulled back from the ridge. He will settle for two of the three."
     },
@@ -102,15 +239,47 @@
       "origin": "CULT_NORTHERN_CLANS",
       "faction": "FAC_PINEWATCH_CLAN",
       "sprite": "npc_ylva",
-      "personality": ["sharp", "distrustful", "self-reliant"],
-      "values": ["clean tracks", "the old paths", "her hunters"],
+      "personality": [
+        "sharp",
+        "distrustful",
+        "self-reliant"
+      ],
+      "values": [
+        "clean tracks",
+        "the old paths",
+        "her hunters"
+      ],
       "home": "camp_tent",
-      "schedule": { "dawn": "forest_ridge", "day": "forest_ridge", "evening": "camp_fires", "night": "camp_tent" },
-      "weatherLoc": { "snow": "camp_fires", "fog": "hunter_blind" },
-      "knowledgeTags": ["tracks", "ambush_site", "wildlife", "eiric"],
-      "social": ["hrold", "eiric", "skadi"],
+      "schedule": {
+        "dawn": "forest_ridge",
+        "day": "forest_ridge",
+        "evening": "camp_fires",
+        "night": "camp_tent"
+      },
+      "weatherLoc": {
+        "snow": "camp_fires",
+        "fog": "hunter_blind"
+      },
+      "knowledgeTags": [
+        "tracks",
+        "ambush_site",
+        "wildlife",
+        "eiric"
+      ],
+      "social": [
+        "hrold",
+        "eiric",
+        "skadi"
+      ],
       "core": true,
-      "trains": { "skills": ["SKILL_ARCHERY", "SKILL_SURVIVAL_TRACKING"], "maxLevel": 5, "fee": 26 },
+      "trains": {
+        "skills": [
+          "SKILL_ARCHERY",
+          "SKILL_SURVIVAL_TRACKING"
+        ],
+        "maxLevel": 5,
+        "fee": 26
+      },
       "desc": "A hunter who reads the ridge like a page. She is certain the boot prints at the convoy are not clan work, and tired of being called a liar."
     },
     {
@@ -121,16 +290,48 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_jorin",
-      "personality": ["charming", "opportunistic", "nervous"],
-      "values": ["a dry boat", "a paid debt", "not being hanged"],
+      "personality": [
+        "charming",
+        "opportunistic",
+        "nervous"
+      ],
+      "values": [
+        "a dry boat",
+        "a paid debt",
+        "not being hanged"
+      ],
       "home": "dock_shack",
-      "schedule": { "dawn": "river_dock", "day": "river_dock", "evening": "tavern_room", "night": "dock_shack" },
-      "weatherLoc": { "fog": "dock_shack", "rain": "dock_shack" },
-      "knowledgeTags": ["river_routes", "smuggling", "stolen_goods", "cass_link"],
-      "social": ["mira", "sedge", "red_jenny", "sera"],
+      "schedule": {
+        "dawn": "river_dock",
+        "day": "river_dock",
+        "evening": "tavern_room",
+        "night": "dock_shack"
+      },
+      "weatherLoc": {
+        "fog": "dock_shack",
+        "rain": "dock_shack"
+      },
+      "knowledgeTags": [
+        "river_routes",
+        "smuggling",
+        "stolen_goods",
+        "cass_link"
+      ],
+      "social": [
+        "mira",
+        "sedge",
+        "red_jenny",
+        "sera"
+      ],
       "core": true,
       "merchant": "jorin_ferry",
-      "trains": { "skills": ["SKILL_SNEAK_INFILTRATION"], "maxLevel": 4, "fee": 30 },
+      "trains": {
+        "skills": [
+          "SKILL_SNEAK_INFILTRATION"
+        ],
+        "maxLevel": 4,
+        "fee": 30
+      },
       "desc": "A ferryman with quick hands and quicker excuses. He knows which crates moved at night and who paid him not to write it down."
     },
     {
@@ -141,13 +342,37 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_tamsin",
-      "personality": ["frightened", "kind", "observant"],
-      "values": ["surviving the night", "her uncle Oswin", "being believed"],
+      "personality": [
+        "frightened",
+        "kind",
+        "observant"
+      ],
+      "values": [
+        "surviving the night",
+        "her uncle Oswin",
+        "being believed"
+      ],
       "home": "tavern_room",
-      "schedule": { "dawn": "greyford_shrine", "day": "greyford_shrine", "evening": "tavern_room", "night": "tavern_room" },
-      "weatherLoc": { "rain": "tavern_room", "snow": "tavern_room" },
-      "knowledgeTags": ["ambush_witness", "convoy_details", "red_sashes"],
-      "social": ["mira", "father_alden", "oswin"],
+      "schedule": {
+        "dawn": "greyford_shrine",
+        "day": "greyford_shrine",
+        "evening": "tavern_room",
+        "night": "tavern_room"
+      },
+      "weatherLoc": {
+        "rain": "tavern_room",
+        "snow": "tavern_room"
+      },
+      "knowledgeTags": [
+        "ambush_witness",
+        "convoy_details",
+        "red_sashes"
+      ],
+      "social": [
+        "mira",
+        "father_alden",
+        "oswin"
+      ],
       "core": true,
       "desc": "The only survivor of the convoy who saw more than fire. She clutches a carved bird and speaks in half-sentences until someone listens properly."
     },
@@ -159,12 +384,34 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_MIRE_HOLLOW_BAND",
       "sprite": "npc_cass",
-      "personality": ["ruthless", "charismatic", "desperate"],
-      "values": ["his band", "the score he is owed", "never hanging"],
+      "personality": [
+        "ruthless",
+        "charismatic",
+        "desperate"
+      ],
+      "values": [
+        "his band",
+        "the score he is owed",
+        "never hanging"
+      ],
       "home": "mire_cave",
-      "schedule": { "dawn": "mire_cave", "day": "mire_cave", "evening": "mire_camp", "night": "mire_cave" },
-      "knowledgeTags": ["ambush_plan", "deserters", "hideout", "garrison_grudge"],
-      "social": ["red_jenny", "jorin", "sedge"],
+      "schedule": {
+        "dawn": "mire_cave",
+        "day": "mire_cave",
+        "evening": "mire_camp",
+        "night": "mire_cave"
+      },
+      "knowledgeTags": [
+        "ambush_plan",
+        "deserters",
+        "hideout",
+        "garrison_grudge"
+      ],
+      "social": [
+        "red_jenny",
+        "jorin",
+        "sedge"
+      ],
       "core": true,
       "desc": "A deserter with a red sash and a garrison grievance. Cass planned the convoy ambush, and he is willing to bargain with anyone who reaches his cave alive."
     },
@@ -176,12 +423,34 @@
       "origin": "UNKNOWN",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_odrin",
-      "personality": ["curious", "eccentric", "cautious"],
-      "values": ["old inscriptions", "unbroken seals", "a quiet hill"],
+      "personality": [
+        "curious",
+        "eccentric",
+        "cautious"
+      ],
+      "values": [
+        "old inscriptions",
+        "unbroken seals",
+        "a quiet hill"
+      ],
       "home": "hermitage",
-      "schedule": { "dawn": "hermitage", "day": "hermitage", "evening": "ruin_study", "night": "hermitage" },
-      "knowledgeTags": ["old_barrow", "basic_magic", "local_legends", "ember_script"],
-      "social": ["ysolt", "galen", "father_alden"],
+      "schedule": {
+        "dawn": "hermitage",
+        "day": "hermitage",
+        "evening": "ruin_study",
+        "night": "hermitage"
+      },
+      "knowledgeTags": [
+        "old_barrow",
+        "basic_magic",
+        "local_legends",
+        "ember_script"
+      ],
+      "social": [
+        "ysolt",
+        "galen",
+        "father_alden"
+      ],
       "core": true,
       "desc": "A hermit who reads the barrow stones and mutters to the crows. He will teach the Ember Bolt to anyone who brings him a true barrow tablet."
     },
@@ -193,12 +462,34 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_alden",
-      "personality": ["gentle", "stubborn", "hopeful"],
-      "values": ["the town's poor", "burial rites", "mercy over vengeance"],
+      "personality": [
+        "gentle",
+        "stubborn",
+        "hopeful"
+      ],
+      "values": [
+        "the town's poor",
+        "burial rites",
+        "mercy over vengeance"
+      ],
       "home": "greyford_shrine",
-      "schedule": { "dawn": "greyford_shrine", "day": "greyford_shrine", "evening": "greyford_shrine", "night": "greyford_shrine" },
-      "knowledgeTags": ["town_tensions", "burial_rites", "tamsin_fear"],
-      "social": ["tamsin", "wren", "mira", "odrin"],
+      "schedule": {
+        "dawn": "greyford_shrine",
+        "day": "greyford_shrine",
+        "evening": "greyford_shrine",
+        "night": "greyford_shrine"
+      },
+      "knowledgeTags": [
+        "town_tensions",
+        "burial_rites",
+        "tamsin_fear"
+      ],
+      "social": [
+        "tamsin",
+        "wren",
+        "mira",
+        "odrin"
+      ],
       "core": true,
       "desc": "The shrine's keeper has buried too many border dead. He offers what healing he can and presses for a truce before the next funeral."
     },
@@ -210,19 +501,48 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_edda",
-      "personality": ["practical", "plain-spoken", "compassionate"],
-      "values": ["her garden", "clean wounds", "fair payment"],
+      "personality": [
+        "practical",
+        "plain-spoken",
+        "compassionate"
+      ],
+      "values": [
+        "her garden",
+        "clean wounds",
+        "fair payment"
+      ],
       "home": "stonebridge_herb_hut",
-      "schedule": { "dawn": "stonebridge_herb_hut", "day": "stonebridge_green", "evening": "stonebridge_herb_hut", "night": "stonebridge_herb_hut" },
-      "weatherLoc": { "rain": "stonebridge_herb_hut", "snow": "stonebridge_herb_hut" },
-      "knowledgeTags": ["herb_lore", "wounded_man", "stonebridge_gossip"],
-      "social": ["oswin", "greta", "father_alden"],
+      "schedule": {
+        "dawn": "stonebridge_herb_hut",
+        "day": "stonebridge_green",
+        "evening": "stonebridge_herb_hut",
+        "night": "stonebridge_herb_hut"
+      },
+      "weatherLoc": {
+        "rain": "stonebridge_herb_hut",
+        "snow": "stonebridge_herb_hut"
+      },
+      "knowledgeTags": [
+        "herb_lore",
+        "wounded_man",
+        "stonebridge_gossip"
+      ],
+      "social": [
+        "oswin",
+        "greta",
+        "father_alden"
+      ],
       "core": true,
       "merchant": "edda_herbs",
-      "trains": { "skills": ["SKILL_SURVIVAL_TRACKING"], "maxLevel": 3, "fee": 20 },
+      "trains": {
+        "skills": [
+          "SKILL_SURVIVAL_TRACKING"
+        ],
+        "maxLevel": 3,
+        "fee": 20
+      },
       "desc": "The herb-woman of Stonebridge treated a wounded man with a red sash three nights ago. She remembers what he paid with, and where he was going."
     },
-
     {
       "id": "garrick",
       "name": "Sergeant Garrick Holt",
@@ -231,14 +551,43 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_GREYFORD_GARRISON",
       "sprite": "npc_guard",
-      "personality": ["loud", "disciplined", "suspicious"],
-      "values": ["drilled men", "clear orders", "the border"],
+      "personality": [
+        "loud",
+        "disciplined",
+        "suspicious"
+      ],
+      "values": [
+        "drilled men",
+        "clear orders",
+        "the border"
+      ],
       "home": "garrison_hall",
-      "schedule": { "dawn": "garrison_yard", "day": "garrison_yard", "evening": "market_square", "night": "garrison_hall" },
-      "weatherLoc": { "rain": "garrison_hall" },
-      "knowledgeTags": ["garrison_orders", "patrol_routes", "clan_raids"],
-      "social": ["elric", "brannoc", "sera"],
-      "trains": { "skills": ["SKILL_SWORD_SHIELD"], "maxLevel": 4, "fee": 22 },
+      "schedule": {
+        "dawn": "garrison_yard",
+        "day": "garrison_yard",
+        "evening": "market_square",
+        "night": "garrison_hall"
+      },
+      "weatherLoc": {
+        "rain": "garrison_hall"
+      },
+      "knowledgeTags": [
+        "garrison_orders",
+        "patrol_routes",
+        "clan_raids"
+      ],
+      "social": [
+        "elric",
+        "brannoc",
+        "sera"
+      ],
+      "trains": {
+        "skills": [
+          "SKILL_SWORD_SHIELD"
+        ],
+        "maxLevel": 4,
+        "fee": 22
+      },
       "desc": "The drillmaster wants the clans blamed and a punitive march. He is not evil, only certain, which is worse."
     },
     {
@@ -249,13 +598,37 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["brisk", "nosy", "generous"],
-      "values": ["a good stall", "fresh fish", "knowing first"],
+      "personality": [
+        "brisk",
+        "nosy",
+        "generous"
+      ],
+      "values": [
+        "a good stall",
+        "fresh fish",
+        "knowing first"
+      ],
       "home": "tavern_room",
-      "schedule": { "dawn": "market_stall", "day": "market_stall", "evening": "market_stall", "night": "tavern_room" },
-      "weatherLoc": { "rain": "tavern_room", "snow": "tavern_room" },
-      "knowledgeTags": ["market_gossip", "prices", "refugees"],
-      "social": ["mira", "bram", "old_hal"],
+      "schedule": {
+        "dawn": "market_stall",
+        "day": "market_stall",
+        "evening": "market_stall",
+        "night": "tavern_room"
+      },
+      "weatherLoc": {
+        "rain": "tavern_room",
+        "snow": "tavern_room"
+      },
+      "knowledgeTags": [
+        "market_gossip",
+        "prices",
+        "refugees"
+      ],
+      "social": [
+        "mira",
+        "bram",
+        "old_hal"
+      ],
       "merchant": "marta_market",
       "desc": "Marta sells fish, cloth and rumours. Her prices rise with the roads' danger, and she is happy to explain why."
     },
@@ -267,12 +640,31 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["nervous", "helpful", "forgetful"],
-      "values": ["the horses", "an easy shift", "not being blamed"],
+      "personality": [
+        "nervous",
+        "helpful",
+        "forgetful"
+      ],
+      "values": [
+        "the horses",
+        "an easy shift",
+        "not being blamed"
+      ],
       "home": "tavern_room",
-      "schedule": { "dawn": "greyford_stables", "day": "greyford_stables", "evening": "greyford_stables", "night": "tavern_room" },
-      "knowledgeTags": ["night_riders", "stable_gossip"],
-      "social": ["marta", "garrick"],
+      "schedule": {
+        "dawn": "greyford_stables",
+        "day": "greyford_stables",
+        "evening": "greyford_stables",
+        "night": "tavern_room"
+      },
+      "knowledgeTags": [
+        "night_riders",
+        "stable_gossip"
+      ],
+      "social": [
+        "marta",
+        "garrick"
+      ],
       "desc": "Ned mucks out the stables and saw riders leave at odd hours. He will talk for a drink and forget he spoke."
     },
     {
@@ -283,12 +675,32 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["quiet", "devout", "watchful"],
-      "values": ["the shrine", "Father Alden", "the names of the dead"],
+      "personality": [
+        "quiet",
+        "devout",
+        "watchful"
+      ],
+      "values": [
+        "the shrine",
+        "Father Alden",
+        "the names of the dead"
+      ],
       "home": "greyford_shrine",
-      "schedule": { "dawn": "greyford_shrine", "day": "greyford_shrine", "evening": "greyford_shrine", "night": "tavern_room" },
-      "knowledgeTags": ["town_tensions", "burial_rites", "tamsin_fear"],
-      "social": ["father_alden", "tamsin"],
+      "schedule": {
+        "dawn": "greyford_shrine",
+        "day": "greyford_shrine",
+        "evening": "greyford_shrine",
+        "night": "tavern_room"
+      },
+      "knowledgeTags": [
+        "town_tensions",
+        "burial_rites",
+        "tamsin_fear"
+      ],
+      "social": [
+        "father_alden",
+        "tamsin"
+      ],
       "desc": "Wren keeps the shrine's candles and its list of the dead. She hears more confessions than the priest."
     },
     {
@@ -299,13 +711,36 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_GREYFORD_GARRISON",
       "sprite": "npc_guard",
-      "personality": ["bored", "watchful", "superstitious"],
-      "values": ["a quiet gate", "his ledger", "a warm fire"],
+      "personality": [
+        "bored",
+        "watchful",
+        "superstitious"
+      ],
+      "values": [
+        "a quiet gate",
+        "his ledger",
+        "a warm fire"
+      ],
       "home": "garrison_hall",
-      "schedule": { "dawn": "town_gatehouse", "day": "town_gatehouse", "evening": "town_gatehouse", "night": "garrison_hall" },
-      "weatherLoc": { "snow": "town_gatehouse" },
-      "knowledgeTags": ["gate_traffic", "wanted_posters", "night_riders"],
-      "social": ["garrick", "ned", "elric"],
+      "schedule": {
+        "dawn": "town_gatehouse",
+        "day": "town_gatehouse",
+        "evening": "town_gatehouse",
+        "night": "garrison_hall"
+      },
+      "weatherLoc": {
+        "snow": "town_gatehouse"
+      },
+      "knowledgeTags": [
+        "gate_traffic",
+        "wanted_posters",
+        "night_riders"
+      ],
+      "social": [
+        "garrick",
+        "ned",
+        "elric"
+      ],
       "desc": "Brannoc logs every cart through the north gate. His ledger is dull, precise, and suddenly interesting."
     },
     {
@@ -316,16 +751,39 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["wry", "invisible", "sharp"],
-      "values": ["a dry corner", "a copper", "watching the river"],
+      "personality": [
+        "wry",
+        "invisible",
+        "sharp"
+      ],
+      "values": [
+        "a dry corner",
+        "a copper",
+        "watching the river"
+      ],
       "home": "dock_shack",
-      "schedule": { "dawn": "beggar_corner", "day": "market_square", "evening": "beggar_corner", "night": "dock_shack" },
-      "weatherLoc": { "rain": "dock_shack", "snow": "tavern_room" },
-      "knowledgeTags": ["dock_nights", "cargo", "night_riders"],
-      "social": ["marta", "jorin", "ned"],
+      "schedule": {
+        "dawn": "beggar_corner",
+        "day": "market_square",
+        "evening": "beggar_corner",
+        "night": "dock_shack"
+      },
+      "weatherLoc": {
+        "rain": "dock_shack",
+        "snow": "tavern_room"
+      },
+      "knowledgeTags": [
+        "dock_nights",
+        "cargo",
+        "night_riders"
+      ],
+      "social": [
+        "marta",
+        "jorin",
+        "ned"
+      ],
       "desc": "Hal has slept under the same dock for nine winters. Nobody notices him, which is why he sees everything."
     },
-
     {
       "id": "oswin",
       "name": "Oswin Reed",
@@ -334,12 +792,35 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["worried", "proud", "civic"],
-      "values": ["the mill", "Tamsin's safety", "the harvest"],
+      "personality": [
+        "worried",
+        "proud",
+        "civic"
+      ],
+      "values": [
+        "the mill",
+        "Tamsin's safety",
+        "the harvest"
+      ],
       "home": "stonebridge_mill",
-      "schedule": { "dawn": "stonebridge_mill", "day": "stonebridge_mill", "evening": "stonebridge_green", "night": "stonebridge_mill" },
-      "knowledgeTags": ["convoy_route", "missing_supplies", "tamsin_family", "hamlet_gossip"],
-      "social": ["tamsin", "edda", "greta", "rolf"],
+      "schedule": {
+        "dawn": "stonebridge_mill",
+        "day": "stonebridge_mill",
+        "evening": "stonebridge_green",
+        "night": "stonebridge_mill"
+      },
+      "knowledgeTags": [
+        "convoy_route",
+        "missing_supplies",
+        "tamsin_family",
+        "hamlet_gossip"
+      ],
+      "social": [
+        "tamsin",
+        "edda",
+        "greta",
+        "rolf"
+      ],
       "merchant": "oswin_mill",
       "desc": "Tamsin's uncle and Stonebridge's stubborn elder. The convoy carried his mill's new stones, and he cannot feed the hamlet on anger."
     },
@@ -351,13 +832,38 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["tired", "observant", "blunt"],
-      "values": ["the harvest", "her children", "an honest count"],
+      "personality": [
+        "tired",
+        "observant",
+        "blunt"
+      ],
+      "values": [
+        "the harvest",
+        "her children",
+        "an honest count"
+      ],
       "home": "stonebridge_herb_hut",
-      "schedule": { "dawn": "stonebridge_fields", "day": "stonebridge_fields", "evening": "stonebridge_green", "night": "stonebridge_herb_hut" },
-      "weatherLoc": { "rain": "stonebridge_green", "snow": "stonebridge_herb_hut" },
-      "knowledgeTags": ["field_witness", "smoke_on_ridge", "hamlet_gossip"],
-      "social": ["oswin", "edda", "rolf", "pim"],
+      "schedule": {
+        "dawn": "stonebridge_fields",
+        "day": "stonebridge_fields",
+        "evening": "stonebridge_green",
+        "night": "stonebridge_herb_hut"
+      },
+      "weatherLoc": {
+        "rain": "stonebridge_green",
+        "snow": "stonebridge_herb_hut"
+      },
+      "knowledgeTags": [
+        "field_witness",
+        "smoke_on_ridge",
+        "hamlet_gossip"
+      ],
+      "social": [
+        "oswin",
+        "edda",
+        "rolf",
+        "pim"
+      ],
       "desc": "Greta was in the fields when the convoy smoke rose. She saw which way the riders went, and it was not toward the clan camp."
     },
     {
@@ -368,12 +874,33 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["patient", "stubborn", "curious"],
-      "values": ["the bridge", "a fair toll", "the river's mood"],
+      "personality": [
+        "patient",
+        "stubborn",
+        "curious"
+      ],
+      "values": [
+        "the bridge",
+        "a fair toll",
+        "the river's mood"
+      ],
       "home": "stonebridge_green",
-      "schedule": { "dawn": "stonebridge_bridge", "day": "stonebridge_bridge", "evening": "stonebridge_bridge", "night": "stonebridge_green" },
-      "knowledgeTags": ["bridge_traffic", "river_cargo", "hamlet_gossip"],
-      "social": ["oswin", "jorin", "greta"],
+      "schedule": {
+        "dawn": "stonebridge_bridge",
+        "day": "stonebridge_bridge",
+        "evening": "stonebridge_bridge",
+        "night": "stonebridge_green"
+      },
+      "knowledgeTags": [
+        "bridge_traffic",
+        "river_cargo",
+        "hamlet_gossip"
+      ],
+      "social": [
+        "oswin",
+        "jorin",
+        "greta"
+      ],
       "desc": "Rolf has watched the bridge for twenty years. He remembers every cart that crossed at night, and the ruts they left."
     },
     {
@@ -384,16 +911,39 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["curious", "fearless", "talkative"],
-      "values": ["adventure", "sweets", "being taken seriously"],
+      "personality": [
+        "curious",
+        "fearless",
+        "talkative"
+      ],
+      "values": [
+        "adventure",
+        "sweets",
+        "being taken seriously"
+      ],
       "home": "stonebridge_green",
-      "schedule": { "dawn": "stonebridge_green", "day": "stonebridge_green", "evening": "stonebridge_bridge", "night": "stonebridge_green" },
-      "weatherLoc": { "rain": "stonebridge_herb_hut", "snow": "stonebridge_green" },
-      "knowledgeTags": ["red_cloth", "reeds", "hamlet_gossip"],
-      "social": ["greta", "oswin", "rolf"],
+      "schedule": {
+        "dawn": "stonebridge_green",
+        "day": "stonebridge_green",
+        "evening": "stonebridge_bridge",
+        "night": "stonebridge_green"
+      },
+      "weatherLoc": {
+        "rain": "stonebridge_herb_hut",
+        "snow": "stonebridge_green"
+      },
+      "knowledgeTags": [
+        "red_cloth",
+        "reeds",
+        "hamlet_gossip"
+      ],
+      "social": [
+        "greta",
+        "oswin",
+        "rolf"
+      ],
       "desc": "A hamlet child who saw men with red cloth carrying boxes into the reeds. Pim will trade the story for honey cakes."
     },
-
     {
       "id": "ulf",
       "name": "Ulf Pinewatch",
@@ -402,14 +952,43 @@
       "origin": "CULT_NORTHERN_CLANS",
       "faction": "FAC_PINEWATCH_CLAN",
       "sprite": "npc_clan",
-      "personality": ["gruff", "loyal", "suspicious of southerners"],
-      "values": ["the camp gate", "clan honour", "a good axe"],
+      "personality": [
+        "gruff",
+        "loyal",
+        "suspicious of southerners"
+      ],
+      "values": [
+        "the camp gate",
+        "clan honour",
+        "a good axe"
+      ],
       "home": "camp_tent",
-      "schedule": { "dawn": "camp_gate", "day": "camp_gate", "evening": "camp_gate", "night": "camp_fires" },
-      "weatherLoc": { "snow": "camp_gate" },
-      "knowledgeTags": ["camp_gate_traffic", "clan_grievances", "pinewatch_dead"],
-      "social": ["hrold", "skadi", "torvald"],
-      "trains": { "skills": ["SKILL_TWO_HANDED_AXES"], "maxLevel": 4, "fee": 20 },
+      "schedule": {
+        "dawn": "camp_gate",
+        "day": "camp_gate",
+        "evening": "camp_gate",
+        "night": "camp_fires"
+      },
+      "weatherLoc": {
+        "snow": "camp_gate"
+      },
+      "knowledgeTags": [
+        "camp_gate_traffic",
+        "clan_grievances",
+        "pinewatch_dead"
+      ],
+      "social": [
+        "hrold",
+        "skadi",
+        "torvald"
+      ],
+      "trains": {
+        "skills": [
+          "SKILL_TWO_HANDED_AXES"
+        ],
+        "maxLevel": 4,
+        "fee": 20
+      },
       "desc": "Ulf decides who enters Pinewatch. He has buried two cousins this season and blames Greyford for both."
     },
     {
@@ -420,13 +999,40 @@
       "origin": "CULT_NORTHERN_CLANS",
       "faction": "FAC_PINEWATCH_CLAN",
       "sprite": "npc_clan",
-      "personality": ["boisterous", "loyal", "competitive"],
-      "values": ["a clean kill", "clan songs", "beating Ylva at dice"],
+      "personality": [
+        "boisterous",
+        "loyal",
+        "competitive"
+      ],
+      "values": [
+        "a clean kill",
+        "clan songs",
+        "beating Ylva at dice"
+      ],
       "home": "camp_tent",
-      "schedule": { "dawn": "forest_ridge", "day": "camp_fires", "evening": "camp_fires", "night": "camp_tent" },
-      "knowledgeTags": ["tracks", "camp_gossip", "wildlife"],
-      "social": ["ylva", "ulf", "torvald"],
-      "trains": { "skills": ["SKILL_ARCHERY"], "maxLevel": 4, "fee": 22 },
+      "schedule": {
+        "dawn": "forest_ridge",
+        "day": "camp_fires",
+        "evening": "camp_fires",
+        "night": "camp_tent"
+      },
+      "knowledgeTags": [
+        "tracks",
+        "camp_gossip",
+        "wildlife"
+      ],
+      "social": [
+        "ylva",
+        "ulf",
+        "torvald"
+      ],
+      "trains": {
+        "skills": [
+          "SKILL_ARCHERY"
+        ],
+        "maxLevel": 4,
+        "fee": 22
+      },
       "desc": "Skadi laughs like a rockslide and shoots like one. She will spar with any southerner who can hold a bow."
     },
     {
@@ -437,13 +1043,36 @@
       "origin": "CULT_NORTHERN_CLANS",
       "faction": "FAC_PINEWATCH_CLAN",
       "sprite": "npc_clan",
-      "personality": ["angry", "brave", "grieving"],
-      "values": ["vengeance", "his dead brother", "clan steel"],
+      "personality": [
+        "angry",
+        "brave",
+        "grieving"
+      ],
+      "values": [
+        "vengeance",
+        "his dead brother",
+        "clan steel"
+      ],
       "home": "camp_tent",
-      "schedule": { "dawn": "camp_fires", "day": "camp_fires", "evening": "forest_ridge", "night": "camp_tent" },
-      "weatherLoc": { "rain": "camp_tent" },
-      "knowledgeTags": ["clan_grievances", "pinewatch_dead", "clan_raids"],
-      "social": ["hrold", "ulf", "skadi"],
+      "schedule": {
+        "dawn": "camp_fires",
+        "day": "camp_fires",
+        "evening": "forest_ridge",
+        "night": "camp_tent"
+      },
+      "weatherLoc": {
+        "rain": "camp_tent"
+      },
+      "knowledgeTags": [
+        "clan_grievances",
+        "pinewatch_dead",
+        "clan_raids"
+      ],
+      "social": [
+        "hrold",
+        "ulf",
+        "skadi"
+      ],
       "desc": "Torvald wants to burn Greyford's gate. His brother died on the last patrol, and grief has sharpened him into a weapon."
     },
     {
@@ -454,18 +1083,47 @@
       "origin": "CULT_NORTHERN_CLANS",
       "faction": "FAC_PINEWATCH_CLAN",
       "sprite": "npc_hunter",
-      "personality": ["quiet", "careful", "haunted"],
-      "values": ["his blind", "the old trails", "not taking sides"],
+      "personality": [
+        "quiet",
+        "careful",
+        "haunted"
+      ],
+      "values": [
+        "his blind",
+        "the old trails",
+        "not taking sides"
+      ],
       "home": "frostmere_shelter",
-      "schedule": { "dawn": "hunter_blind", "day": "hunter_blind", "evening": "frostmere_shelter", "night": "frostmere_shelter" },
-      "weatherLoc": { "snow": "frostmere_shelter" },
-      "knowledgeTags": ["ambush_witness", "tracks", "night_riders", "eiric"],
-      "social": ["ylva", "skadi", "hrold"],
+      "schedule": {
+        "dawn": "hunter_blind",
+        "day": "hunter_blind",
+        "evening": "frostmere_shelter",
+        "night": "frostmere_shelter"
+      },
+      "weatherLoc": {
+        "snow": "frostmere_shelter"
+      },
+      "knowledgeTags": [
+        "ambush_witness",
+        "tracks",
+        "night_riders",
+        "eiric"
+      ],
+      "social": [
+        "ylva",
+        "skadi",
+        "hrold"
+      ],
       "merchant": "eiric_traps",
-      "trains": { "skills": ["SKILL_SURVIVAL_TRACKING"], "maxLevel": 4, "fee": 24 },
+      "trains": {
+        "skills": [
+          "SKILL_SURVIVAL_TRACKING"
+        ],
+        "maxLevel": 4,
+        "fee": 24
+      },
       "desc": "Eiric watched the ambush from his blind and has not slept since. He knows the raiders were not clan, but saying so could get him killed."
     },
-
     {
       "id": "ysolt",
       "name": "Ysolt the Quiet",
@@ -474,12 +1132,32 @@
       "origin": "UNKNOWN",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_hermit",
-      "personality": ["calm", "watchful", "kind"],
-      "values": ["the garden", "Odrin's work", "the barrow's seal"],
+      "personality": [
+        "calm",
+        "watchful",
+        "kind"
+      ],
+      "values": [
+        "the garden",
+        "Odrin's work",
+        "the barrow's seal"
+      ],
       "home": "hermitage",
-      "schedule": { "dawn": "hollow_garden", "day": "hermitage", "evening": "hermitage", "night": "hermitage" },
-      "knowledgeTags": ["barrow_lore", "odrin", "seal_warning"],
-      "social": ["odrin", "galen"],
+      "schedule": {
+        "dawn": "hollow_garden",
+        "day": "hermitage",
+        "evening": "hermitage",
+        "night": "hermitage"
+      },
+      "knowledgeTags": [
+        "barrow_lore",
+        "odrin",
+        "seal_warning"
+      ],
+      "social": [
+        "odrin",
+        "galen"
+      ],
       "desc": "Ysolt tends Odrin's garden and warns travellers away from the barrow after dark. She is not sure the dead are sleeping."
     },
     {
@@ -490,16 +1168,37 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_hermit",
-      "personality": ["sly", "educated", "greedy"],
-      "values": ["old gold", "a good story", "his own skin"],
+      "personality": [
+        "sly",
+        "educated",
+        "greedy"
+      ],
+      "values": [
+        "old gold",
+        "a good story",
+        "his own skin"
+      ],
       "home": "hollow_path",
-      "schedule": { "dawn": "barrow_mouth", "day": "barrow_mouth", "evening": "standing_stones", "night": "hollow_path" },
-      "weatherLoc": { "rain": "hermitage" },
-      "knowledgeTags": ["barrow_lore", "relics", "galen_debt"],
-      "social": ["odrin", "ysolt"],
+      "schedule": {
+        "dawn": "barrow_mouth",
+        "day": "barrow_mouth",
+        "evening": "standing_stones",
+        "night": "hollow_path"
+      },
+      "weatherLoc": {
+        "rain": "hermitage"
+      },
+      "knowledgeTags": [
+        "barrow_lore",
+        "relics",
+        "galen_debt"
+      ],
+      "social": [
+        "odrin",
+        "ysolt"
+      ],
       "desc": "Galen is digging where he should not, looking for a relic to sell. He knows the barrow's layout and will share it for a price."
     },
-
     {
       "id": "red_jenny",
       "name": "Red Jenny",
@@ -508,12 +1207,33 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_MIRE_HOLLOW_BAND",
       "sprite": "npc_bandit",
-      "personality": ["hard", "sardonic", "loyal to Cass"],
-      "values": ["the band", "Cass", "a way out"],
+      "personality": [
+        "hard",
+        "sardonic",
+        "loyal to Cass"
+      ],
+      "values": [
+        "the band",
+        "Cass",
+        "a way out"
+      ],
       "home": "mire_cave",
-      "schedule": { "dawn": "mire_camp", "day": "mire_camp", "evening": "mire_cave", "night": "mire_cave" },
-      "knowledgeTags": ["mire_camp", "cass_plan", "stolen_goods"],
-      "social": ["cass", "jorin", "sedge"],
+      "schedule": {
+        "dawn": "mire_camp",
+        "day": "mire_camp",
+        "evening": "mire_cave",
+        "night": "mire_cave"
+      },
+      "knowledgeTags": [
+        "mire_camp",
+        "cass_plan",
+        "stolen_goods"
+      ],
+      "social": [
+        "cass",
+        "jorin",
+        "sedge"
+      ],
       "desc": "Cass's second-in-command watches the mire camp. She trusts no one from Greyford, and she is the only one who can get you to Cass alive."
     },
     {
@@ -524,15 +1244,860 @@
       "origin": "CULT_WESTERN_KINGDOM",
       "faction": "FAC_TOWNFOLK_GREYFORD",
       "sprite": "npc_villager",
-      "personality": ["wary", "practical", "superstitious"],
-      "values": ["dry stilts", "eel traps", "the old shrine"],
+      "personality": [
+        "wary",
+        "practical",
+        "superstitious"
+      ],
+      "values": [
+        "dry stilts",
+        "eel traps",
+        "the old shrine"
+      ],
       "home": "reed_hollow",
-      "schedule": { "dawn": "mire_stilt", "day": "mire_stilt", "evening": "mire_shrine", "night": "reed_hollow" },
-      "weatherLoc": { "rain": "reed_hollow", "fog": "mire_stilt" },
-      "knowledgeTags": ["mire_paths", "cave_watch", "smugglers"],
-      "social": ["jorin", "red_jenny", "cass"],
+      "schedule": {
+        "dawn": "mire_stilt",
+        "day": "mire_stilt",
+        "evening": "mire_shrine",
+        "night": "reed_hollow"
+      },
+      "weatherLoc": {
+        "rain": "reed_hollow",
+        "fog": "mire_stilt"
+      },
+      "knowledgeTags": [
+        "mire_paths",
+        "cave_watch",
+        "smugglers"
+      ],
+      "social": [
+        "jorin",
+        "red_jenny",
+        "cass"
+      ],
       "merchant": "sedge_mire",
       "desc": "Sedge knows which mire paths hold and which swallow a person. He trades eels, bog iron and warnings."
+    },
+    {
+      "id": "idris",
+      "name": "Rector Idris Corvane",
+      "shortName": "Idris",
+      "role": "Rector of Veylcrest",
+      "origin": "CULT_WESTERN_KINGDOM",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_odrin",
+      "personality": [
+        "stern",
+        "brilliant",
+        "fair"
+      ],
+      "values": [
+        "knowledge",
+        "discipline"
+      ],
+      "home": "veyl_registry",
+      "schedule": {
+        "dawn": "veyl_court",
+        "day": "veyl_registry",
+        "evening": "veyl_library",
+        "night": "veyl_dorms"
+      },
+      "knowledgeTags": [
+        "academy",
+        "veil"
+      ],
+      "social": [
+        "thessa",
+        "orin"
+      ],
+      "core": true,
+      "desc": "The rector of the Mountain Academy, keeper of the Wardstone oaths."
+    },
+    {
+      "id": "thessa",
+      "name": "Mistress Thessa Marr",
+      "shortName": "Thessa",
+      "role": "Mistress of Light",
+      "origin": "CULT_WESTERN_KINGDOM",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_sera",
+      "personality": [
+        "calm",
+        "precise"
+      ],
+      "values": [
+        "mercy",
+        "craft"
+      ],
+      "home": "veyl_dorms",
+      "schedule": {
+        "dawn": "veyl_court",
+        "day": "veyl_library",
+        "evening": "veyl_dorms",
+        "night": "veyl_dorms"
+      },
+      "knowledgeTags": [
+        "academy",
+        "light"
+      ],
+      "social": [
+        "idris",
+        "bramwell"
+      ],
+      "core": true,
+      "trains": {
+        "skills": [
+          "SKILL_VEIL_MAGIC"
+        ],
+        "maxLevel": 5,
+        "fee": 35
+      },
+      "desc": "A light mage who treats healing as discipline, not miracle."
+    },
+    {
+      "id": "orin",
+      "name": "Master Orin Kass",
+      "shortName": "Orin",
+      "role": "Master of Ember",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_bram",
+      "personality": [
+        "hot-tempered",
+        "honest"
+      ],
+      "values": [
+        "courage",
+        "control"
+      ],
+      "home": "veyl_dorms",
+      "schedule": {
+        "dawn": "veyl_sparring",
+        "day": "veyl_sparring",
+        "evening": "veyl_court",
+        "night": "veyl_dorms"
+      },
+      "knowledgeTags": [
+        "academy",
+        "ember"
+      ],
+      "social": [
+        "idris",
+        "thessa"
+      ],
+      "core": true,
+      "trains": {
+        "skills": [
+          "SKILL_VEIL_MAGIC",
+          "SKILL_SWORD_SHIELD"
+        ],
+        "maxLevel": 4,
+        "fee": 30
+      },
+      "desc": "An ember master with singed cuffs and no patience for excuses."
+    },
+    {
+      "id": "bramwell",
+      "name": "Keeper Bramwell Oss",
+      "shortName": "Bramwell",
+      "role": "Keeper of the Vault",
+      "origin": "CULT_COLLECTIVE_STATE",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_alden",
+      "personality": [
+        "careful",
+        "dry"
+      ],
+      "values": [
+        "safety",
+        "memory"
+      ],
+      "home": "veyl_library",
+      "schedule": {
+        "dawn": "veyl_library",
+        "day": "veyl_library",
+        "evening": "veyl_registry",
+        "night": "veyl_dorms"
+      },
+      "knowledgeTags": [
+        "academy",
+        "vault"
+      ],
+      "social": [
+        "thessa",
+        "idris"
+      ],
+      "core": false,
+      "desc": "The vault keeper who knows which books bite back. (Uses inn stock as a simple stand-in.)"
+    },
+    {
+      "id": "cassia_arena",
+      "name": "Cassia the Bookkeeper",
+      "shortName": "Cassia",
+      "role": "Arena bookkeeper",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_GLADIATOR_GUILDS",
+      "sprite": "npc_mira",
+      "personality": [
+        "sharp",
+        "amused"
+      ],
+      "values": [
+        "coin",
+        "reputation"
+      ],
+      "home": "marvona_market",
+      "schedule": {
+        "dawn": "marvona_market",
+        "day": "marvona_board",
+        "evening": "marvona_market",
+        "night": "marvona_barracks"
+      },
+      "knowledgeTags": [
+        "arena"
+      ],
+      "social": [
+        "drusus"
+      ],
+      "core": true,
+      "desc": "She tracks odds, bruises and debts with the same neat hand."
+    },
+    {
+      "id": "drusus",
+      "name": "Drusus Vale",
+      "shortName": "Drusus",
+      "role": "Arena master",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_GLADIATOR_GUILDS",
+      "sprite": "npc_elric",
+      "personality": [
+        "loud",
+        "pragmatic"
+      ],
+      "values": [
+        "spectacle",
+        "order"
+      ],
+      "home": "marvona_barracks",
+      "schedule": {
+        "dawn": "marvona_ring",
+        "day": "marvona_board",
+        "evening": "marvona_ring",
+        "night": "marvona_barracks"
+      },
+      "knowledgeTags": [
+        "arena"
+      ],
+      "social": [
+        "cassia_arena"
+      ],
+      "core": true,
+      "trains": {
+        "skills": [
+          "SKILL_SWORD_SHIELD",
+          "SKILL_POLEARMS"
+        ],
+        "maxLevel": 4,
+        "fee": 25
+      },
+      "desc": "A retired champion who runs the Iron Ring like a war camp."
+    },
+    {
+      "id": "safiya",
+      "name": "Safiya al-Nur",
+      "shortName": "Safiya",
+      "role": "Caravan mistress",
+      "origin": "CULT_SARVANDI_EMPIRE",
+      "faction": "FAC_SARVANDI_CARAVANS",
+      "sprite": "npc_villager",
+      "personality": [
+        "warm",
+        "calculating"
+      ],
+      "values": [
+        "hospitality",
+        "profit"
+      ],
+      "home": "saffron_inn",
+      "schedule": {
+        "dawn": "saffron_yard",
+        "day": "saffron_yard",
+        "evening": "saffron_inn",
+        "night": "saffron_inn"
+      },
+      "knowledgeTags": [
+        "caravan",
+        "saffron"
+      ],
+      "social": [
+        "khal"
+      ],
+      "core": true,
+      "desc": "A Saffron Road caravan mistress with maps in her head and knives in her boots."
+    },
+    {
+      "id": "khal",
+      "name": "Khal the Smith",
+      "shortName": "Khal",
+      "role": "Road smith",
+      "origin": "CULT_SARVANDI_EMPIRE",
+      "faction": "FAC_SARVANDI_CARAVANS",
+      "sprite": "npc_bram",
+      "personality": [
+        "quiet",
+        "steady"
+      ],
+      "values": [
+        "craft"
+      ],
+      "home": "saffron_workbench",
+      "schedule": {
+        "dawn": "saffron_workbench",
+        "day": "saffron_workbench",
+        "evening": "saffron_yard",
+        "night": "saffron_inn"
+      },
+      "knowledgeTags": [
+        "craft"
+      ],
+      "social": [
+        "safiya"
+      ],
+      "core": false,
+      "trains": {
+        "skills": [
+          "SKILL_CRAFTING_SMITHING"
+        ],
+        "maxLevel": 4,
+        "fee": 20
+      },
+      "desc": "A caravan smith who can fix a blade, a pot or a bad decision."
+    },
+    {
+      "id": "halla",
+      "name": "Halla Frostquill",
+      "shortName": "Halla",
+      "role": "Pass apothecary and groundskeeper",
+      "origin": "CULT_WESTERN_KINGDOM",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_edda",
+      "personality": [
+        "brisk",
+        "kind",
+        "freezing hands"
+      ],
+      "values": [
+        "dry boots",
+        "clean tinctures",
+        "payment up front"
+      ],
+      "home": "pass_shelter",
+      "schedule": {
+        "dawn": "pass_camp",
+        "day": "pass_camp",
+        "evening": "pass_shelter",
+        "night": "pass_shelter"
+      },
+      "weatherLoc": {
+        "snow": "pass_shelter",
+        "rain": "pass_shelter"
+      },
+      "knowledgeTags": [
+        "crownspine",
+        "herbs",
+        "wardstone"
+      ],
+      "social": [
+        "thessa",
+        "tobin",
+        "elowen"
+      ],
+      "core": false,
+      "merchant": "halla_pass",
+      "trains": {
+        "skills": [
+          "SKILL_ALCHEMY"
+        ],
+        "maxLevel": 4,
+        "fee": 22
+      },
+      "desc": "The Academy's pass apothecary. She keeps the palisade camp's shelter stocked with poultices, thawed ink and opinions about students who climb the pass in wet boots."
+    },
+    {
+      "id": "tobin",
+      "name": "Tobin Frost",
+      "shortName": "Tobin",
+      "role": "Pass guide and trapper",
+      "origin": "CULT_NORTHERN_CLANS",
+      "faction": "FAC_PINEWATCH_CLAN",
+      "sprite": "npc_hunter",
+      "personality": [
+        "quiet",
+        "watchful",
+        "loyal"
+      ],
+      "values": [
+        "the old paths",
+        "his people",
+        "straight answers"
+      ],
+      "home": "pass_camp",
+      "schedule": {
+        "dawn": "pass_camp",
+        "day": "pass_cavemouth",
+        "evening": "pass_camp",
+        "night": "pass_camp"
+      },
+      "weatherLoc": {
+        "snow": "pass_shelter"
+      },
+      "knowledgeTags": [
+        "crownspine",
+        "tracking",
+        "wardstone_cave"
+      ],
+      "social": [
+        "halla",
+        "elowen",
+        "eiric",
+        "varga"
+      ],
+      "core": false,
+      "trains": {
+        "skills": [
+          "SKILL_SURVIVAL_TRACKING"
+        ],
+        "maxLevel": 4,
+        "fee": 24
+      },
+      "desc": "A Pinewatch guide who knows every snow bridge on Crownspine Pass. His best surveyor went up to the Wardstone cave mouth two days ago and has not come back down."
+    },
+    {
+      "id": "elowen",
+      "name": "Sister Elowen",
+      "shortName": "Elowen",
+      "role": "Keeper of the Wind Shrine",
+      "origin": "CULT_WESTERN_KINGDOM",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_alden",
+      "personality": [
+        "gentle",
+        "stubborn",
+        "listens"
+      ],
+      "values": [
+        "the shrine stones",
+        "the old promises",
+        "warm tea"
+      ],
+      "home": "pass_windshrine",
+      "schedule": {
+        "dawn": "pass_windshrine",
+        "day": "pass_windshrine",
+        "evening": "pass_windshrine",
+        "night": "pass_shelter"
+      },
+      "weatherLoc": {
+        "snow": "pass_shelter"
+      },
+      "knowledgeTags": [
+        "shrine",
+        "wardstone",
+        "academy"
+      ],
+      "social": [
+        "idris",
+        "halla",
+        "tobin"
+      ],
+      "core": false,
+      "desc": "A shrine-keeper who tends the wind-bitten stones above the pass. She believes the Wardstone is not an engine but a promise, and that promises answer when they are kept."
+    },
+    {
+      "id": "corvin",
+      "name": "Corvin Ashe",
+      "shortName": "Corvin",
+      "role": "Senior ward-scholar of Veylcrest",
+      "origin": "CULT_WESTERN_KINGDOM",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_scholar",
+      "personality": [
+        "anxious",
+        "precise",
+        "decent"
+      ],
+      "values": [
+        "chalk that holds",
+        "accurate ledgers",
+        "his students"
+      ],
+      "home": "veyl_library",
+      "schedule": {
+        "dawn": "veyl_registry",
+        "day": "veyl_library",
+        "evening": "veyl_library",
+        "night": "veyl_dorms"
+      },
+      "knowledgeTags": [
+        "academy",
+        "wardstone",
+        "depths",
+        "wards"
+      ],
+      "social": [
+        "idris",
+        "bramwell",
+        "mirelle",
+        "halla"
+      ],
+      "core": false,
+      "trains": {
+        "skills": [
+          "SKILL_SCHOLARSHIP_LORE",
+          "SKILL_VEIL_MAGIC"
+        ],
+        "maxLevel": 5,
+        "fee": 30
+      },
+      "desc": "Carries three chalk stubs and a permanent frown. Corvin keeps the ward-lights burning over Veylcrest and has been watching them dim for a week."
+    },
+    {
+      "id": "mirelle",
+      "name": "Mirelle Dun",
+      "shortName": "Mirelle",
+      "role": "Academy ward-runner",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_MOUNTAIN_ACADEMY",
+      "sprite": "npc_tamsin",
+      "personality": [
+        "restless",
+        "clever",
+        "eager"
+      ],
+      "values": [
+        "fieldwork",
+        "quick feet",
+        "a good lantern"
+      ],
+      "home": "veyl_dorms",
+      "schedule": {
+        "dawn": "veyl_sparring",
+        "day": "veyl_court",
+        "evening": "veyl_library",
+        "night": "veyl_dorms"
+      },
+      "knowledgeTags": [
+        "academy",
+        "sparring",
+        "rumours"
+      ],
+      "social": [
+        "corvin",
+        "orin",
+        "thessa",
+        "halla"
+      ],
+      "core": false,
+      "desc": "A junior ward-runner who would rather walk the pass with a lantern than copy sigils in the library. She knows every shortcut through the Academy court."
+    },
+    {
+      "id": "varga",
+      "name": "Varga Icewarden",
+      "shortName": "Varga",
+      "role": "Warden of the Wardstone cave mouth",
+      "origin": "CULT_NORTHERN_CLANS",
+      "faction": "FAC_PINEWATCH_CLAN",
+      "sprite": "npc_ylva",
+      "personality": [
+        "blunt",
+        "steady",
+        "suspicious of scholars"
+      ],
+      "values": [
+        "held ground",
+        "counted arrows",
+        "warned fools"
+      ],
+      "home": "pass_cavemouth",
+      "schedule": {
+        "dawn": "pass_cavemouth",
+        "day": "pass_cavemouth",
+        "evening": "pass_camp",
+        "night": "pass_camp"
+      },
+      "weatherLoc": {
+        "snow": "pass_shelter"
+      },
+      "knowledgeTags": [
+        "depths",
+        "warden",
+        "crownspine"
+      ],
+      "social": [
+        "tobin",
+        "elowen",
+        "ylva"
+      ],
+      "core": false,
+      "trains": {
+        "skills": [
+          "SKILL_SWORD_SHIELD"
+        ],
+        "maxLevel": 4,
+        "fee": 26
+      },
+      "desc": "A Pinewatch warden posted where the snow gives way to the Wardstone cave. She has not let a scholar past the mouth in three days, and something below has been knocking."
+    },
+    {
+      "id": "legate_varro",
+      "name": "Legate Varro",
+      "shortName": "Varro",
+      "role": "Military governor of Marvona",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_SESTARAN_EMPIRE",
+      "sprite": "npc_legion",
+      "personality": [
+        "weary",
+        "formal",
+        "shrewd"
+      ],
+      "values": [
+        "order",
+        "the frontier",
+        "plausible deniability"
+      ],
+      "home": "marvona_barracks",
+      "schedule": {
+        "dawn": "marvona_gate",
+        "day": "marvona_barracks",
+        "evening": "marvona_ring",
+        "night": "marvona_barracks"
+      },
+      "knowledgeTags": [
+        "marvona",
+        "legion",
+        "brass_gate"
+      ],
+      "social": [
+        "drusus",
+        "tribune_lyra",
+        "cassia_arena"
+      ],
+      "core": false,
+      "trains": {
+        "skills": [
+          "SKILL_SPEECH_TRADE"
+        ],
+        "maxLevel": 5,
+        "fee": 30
+      },
+      "desc": "The Empire's governor in Marvona. He holds the Brass Gate road with two under-strength cohorts and a stack of reports about ash-preachers that he does not believe are only preachers."
+    },
+    {
+      "id": "tribune_lyra",
+      "name": "Tribune Lyra Sestara",
+      "shortName": "Lyra",
+      "role": "Arena patron and legion tribune",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_SESTARAN_EMPIRE",
+      "sprite": "npc_sera",
+      "personality": [
+        "sharp",
+        "playful",
+        "ambitious"
+      ],
+      "values": [
+        "a good wager",
+        "rising names",
+        "her own purse"
+      ],
+      "home": "marvona_barracks",
+      "schedule": {
+        "dawn": "marvona_ring",
+        "day": "marvona_market",
+        "evening": "marvona_ring",
+        "night": "marvona_barracks"
+      },
+      "knowledgeTags": [
+        "arena",
+        "patronage",
+        "marvona"
+      ],
+      "social": [
+        "cassia_arena",
+        "legate_varro",
+        "drusus"
+      ],
+      "core": false,
+      "desc": "A tribune with a senator's eye for talent and a bookmaker's smile. She sponsors fighters who win — and remembers exactly how much she paid for them."
+    },
+    {
+      "id": "maeva",
+      "name": "Surgeon Maeva",
+      "shortName": "Maeva",
+      "role": "Legion surgeon and arena healer",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_GLADIATOR_GUILDS",
+      "sprite": "npc_edda",
+      "personality": [
+        "tired",
+        "dry",
+        "steady hands"
+      ],
+      "values": [
+        "clean needles",
+        "paid bills",
+        "quiet patients"
+      ],
+      "home": "marvona_barracks",
+      "schedule": {
+        "dawn": "marvona_market",
+        "day": "marvona_market",
+        "evening": "marvona_barracks",
+        "night": "marvona_barracks"
+      },
+      "knowledgeTags": [
+        "arena",
+        "medicine",
+        "ash_burns"
+      ],
+      "social": [
+        "cassia_arena",
+        "drusus",
+        "ruhi"
+      ],
+      "core": false,
+      "merchant": "maeva_physician",
+      "trains": {
+        "skills": [
+          "SKILL_ALCHEMY"
+        ],
+        "maxLevel": 4,
+        "fee": 24
+      },
+      "desc": "Half the Iron Ring's fighters owe her their knees. She sells bandages and draughts from a fold-out stall and treats ash-burns she cannot explain."
+    },
+    {
+      "id": "vek",
+      "name": "Vek the Ash-Preacher",
+      "shortName": "Vek",
+      "role": "Kindled preacher of the Brass Road",
+      "origin": "CULT_SESTARAN_EMPIRE",
+      "faction": "FAC_ASH_KINDLED",
+      "sprite": "npc_preacher",
+      "personality": [
+        "soft-spoken",
+        "burning",
+        "patient"
+      ],
+      "values": [
+        "the waking fire",
+        "clean roads",
+        "listeners"
+      ],
+      "home": "brass_wayhouse",
+      "schedule": {
+        "dawn": "brass_wayhouse",
+        "day": "brass_wayhouse",
+        "evening": "brass_oasis",
+        "night": "brass_wayhouse"
+      },
+      "knowledgeTags": [
+        "ash",
+        "brass_gate",
+        "wardstone"
+      ],
+      "social": [
+        "corvin",
+        "safiya",
+        "ruhi"
+      ],
+      "core": false,
+      "desc": "A grey-robed preacher who keeps the wayhouse on the Brass Gate road warm for travellers. He speaks of the Wardstone as a promise that fire intends to keep, and he is never seen without a cold brazier burning."
+    },
+    {
+      "id": "ruhi",
+      "name": "Ruhi the Water-Seller",
+      "shortName": "Ruhi",
+      "role": "Oasis water-seller of Saffron Dunes",
+      "origin": "CULT_SARVANDI_EMPIRE",
+      "faction": "FAC_SARVANDI_CARAVANS",
+      "sprite": "npc_sarvan",
+      "personality": [
+        "proud",
+        "worried",
+        "hospitable"
+      ],
+      "values": [
+        "sweet water",
+        "honest measures",
+        "the oasis"
+      ],
+      "home": "dune_oasis",
+      "schedule": {
+        "dawn": "dune_oasis",
+        "day": "dune_oasis",
+        "evening": "dune_oasis",
+        "night": "dune_tent"
+      },
+      "knowledgeTags": [
+        "oasis",
+        "dunes",
+        "wells"
+      ],
+      "social": [
+        "safiya",
+        "tariq",
+        "khal"
+      ],
+      "core": false,
+      "merchant": "ruhi_water",
+      "desc": "Her family has sold water at the Saffron oasis for four generations. This season the pool tastes of ash and she has begun to ration what used to be free."
+    },
+    {
+      "id": "tariq",
+      "name": "Tariq the Farrier",
+      "shortName": "Tariq",
+      "role": "Dune farrier and horse trader",
+      "origin": "CULT_SARVANDI_EMPIRE",
+      "faction": "FAC_SARVANDI_CARAVANS",
+      "sprite": "npc_hunter",
+      "personality": [
+        "easygoing",
+        "shrewd",
+        "good with animals"
+      ],
+      "values": [
+        "well-shod horses",
+        "fair trades",
+        "the open trail"
+      ],
+      "home": "dune_camp",
+      "schedule": {
+        "dawn": "dune_camp",
+        "day": "dune_ruins",
+        "evening": "dune_camp",
+        "night": "dune_tent"
+      },
+      "knowledgeTags": [
+        "mounts",
+        "dunes",
+        "ruins"
+      ],
+      "social": [
+        "ruhi",
+        "safiya",
+        "khal"
+      ],
+      "core": false,
+      "trains": {
+        "skills": [
+          "SKILL_SURVIVAL_TRACKING"
+        ],
+        "maxLevel": 5,
+        "fee": 26
+      },
+      "desc": "A farrier who keeps a string of field horses at the dune camp. He trades in mounts, shoeing and carefully chosen advice about what lies under the sand."
     }
   ]
 }

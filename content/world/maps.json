@@ -7,7 +7,10 @@
       "outdoor": true,
       "wx": 30,
       "wy": 46,
-      "links": ["stonebridge", "frostmere"],
+      "links": [
+        "stonebridge",
+        "frostmere"
+      ],
       "desc": "A walled border town of wet stone, market noise and careful politics. The garrison holds the north road; the clan envoy drinks at the Gilded Hart."
     },
     {
@@ -17,7 +20,13 @@
       "outdoor": true,
       "wx": 48,
       "wy": 68,
-      "links": ["greyford", "frostmere", "mire"],
+      "links": [
+        "greyford",
+        "frostmere",
+        "mire",
+        "marvona",
+        "saffron_road"
+      ],
       "desc": "A mill, a stone bridge and fields that feed Greyford. The convoy's loss is felt here first: empty carts and anxious harvesters."
     },
     {
@@ -27,7 +36,11 @@
       "outdoor": true,
       "wx": 72,
       "wy": 18,
-      "links": ["greyford", "stonebridge", "barrow_hollow"],
+      "links": [
+        "greyford",
+        "stonebridge",
+        "barrow_hollow"
+      ],
       "desc": "Pine, snow and old stone. The Pinewatch camp crouches under the ridge while the burned convoy lies below, its tracks pointing the wrong way."
     },
     {
@@ -37,7 +50,10 @@
       "outdoor": true,
       "wx": 88,
       "wy": 40,
-      "links": ["frostmere"],
+      "links": [
+        "frostmere",
+        "veylcrest"
+      ],
       "desc": "A hill of standing stones and a sealed barrow older than the border. Odrin Vale keeps his hermitage here and listens to the dead."
     },
     {
@@ -47,8 +63,113 @@
       "outdoor": true,
       "wx": 44,
       "wy": 90,
-      "links": ["stonebridge"],
+      "links": [
+        "stonebridge"
+      ],
       "desc": "Reeds, stinking water and stilt paths that only locals trust. The Mire Hollow Band hides in the caves, and Red Cass knows every way in."
+    },
+    {
+      "id": "veylcrest",
+      "name": "Veylcrest Academy",
+      "region": "Crownspine Mountains",
+      "outdoor": true,
+      "wx": 90,
+      "wy": 20,
+      "links": [
+        "barrow_hollow",
+        "crownspine_pass"
+      ],
+      "desc": "The Mountain Academy of Magic above the tree line. Bells, chalk wards and old arguments echo under the Wardstone."
+    },
+    {
+      "id": "marvona",
+      "name": "Marvona Arena Ward",
+      "region": "Sestaran Empire",
+      "outdoor": true,
+      "wx": 55,
+      "wy": 86,
+      "links": [
+        "stonebridge",
+        "brass_gate"
+      ],
+      "desc": "A Sestaran frontier city of sand, iron gates and roaring crowds. The Iron Ring decides reputations here."
+    },
+    {
+      "id": "saffron_road",
+      "name": "Saffron Road Caravanserai",
+      "region": "Sarvandi Frontier",
+      "outdoor": true,
+      "wx": 18,
+      "wy": 82,
+      "links": [
+        "stonebridge",
+        "saffron_dunes"
+      ],
+      "desc": "A caravan yard where Saffron Road merchants water beasts, trade rumours and count knives before sleeping."
+    },
+    {
+      "id": "crownspine_pass",
+      "name": "Crownspine Pass",
+      "region": "Crownspine Mountains",
+      "outdoor": true,
+      "wx": 84,
+      "wy": 8,
+      "links": [
+        "veylcrest",
+        "wardstone_depths"
+      ],
+      "desc": "A switchback snow pass below the Academy: frozen pond, wind shrine, a palisade camp and the cave mouth of the old Wardstone mine."
+    },
+    {
+      "id": "wardstone_depths",
+      "name": "The Wardstone Depths",
+      "region": "Crownspine Mountains",
+      "outdoor": false,
+      "wx": 80,
+      "wy": 10,
+      "links": [
+        "crownspine_pass"
+      ],
+      "desc": "Cave halls beneath Veylcrest where the Wardstone was quarried. The ice gallery hides a deep basin and a sealed vault."
+    },
+    {
+      "id": "brass_gate",
+      "name": "Brass Gate Road",
+      "region": "Sestaran Empire",
+      "outdoor": true,
+      "wx": 62,
+      "wy": 78,
+      "links": [
+        "marvona",
+        "sunken_aqueduct",
+        "saffron_dunes"
+      ],
+      "desc": "The old Brass Gate road: a sun-bleached oasis, a road-smith's wayhouse, ruined gate pillars and the stair down to the aqueduct."
+    },
+    {
+      "id": "sunken_aqueduct",
+      "name": "The Sunken Aqueduct",
+      "region": "Sestaran Empire",
+      "outdoor": false,
+      "wx": 60,
+      "wy": 80,
+      "links": [
+        "brass_gate"
+      ],
+      "desc": "Marble halls and cisterns that once carried the river Vessa to the frontier. Deserters and the Kindled camp in its flooded galleries."
+    },
+    {
+      "id": "saffron_dunes",
+      "name": "Saffron Dunes",
+      "region": "Sarvandi Frontier",
+      "outdoor": true,
+      "wx": 12,
+      "wy": 90,
+      "links": [
+        "saffron_road",
+        "brass_gate"
+      ],
+      "desc": "Sand, an oasis pool with a deep centre and an island shrine, a raider tent and the ruins of an old water-scribes' station."
     }
   ],
   "startMap": "greyford",

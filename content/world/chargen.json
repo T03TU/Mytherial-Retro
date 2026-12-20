@@ -1,35 +1,98 @@
 {
   "appearance": {
     "genders": [
-      { "id": "woman", "name": "Woman" },
-      { "id": "man", "name": "Man" },
-      { "id": "unbound", "name": "Unbound" }
+      {
+        "id": "woman",
+        "name": "Woman"
+      },
+      {
+        "id": "man",
+        "name": "Man"
+      },
+      {
+        "id": "unbound",
+        "name": "Unbound"
+      }
     ],
     "faces": [
-      { "id": "weathered", "name": "Weathered" },
-      { "id": "young", "name": "Young" },
-      { "id": "sharp", "name": "Sharp" },
-      { "id": "round", "name": "Round" }
+      {
+        "id": "weathered",
+        "name": "Weathered"
+      },
+      {
+        "id": "young",
+        "name": "Young"
+      },
+      {
+        "id": "sharp",
+        "name": "Sharp"
+      },
+      {
+        "id": "round",
+        "name": "Round"
+      }
     ],
     "hairs": [
-      { "id": "cropped", "name": "Cropped" },
-      { "id": "braided", "name": "Braided" },
-      { "id": "shorn", "name": "Shorn" },
-      { "id": "long", "name": "Long" },
-      { "id": "topknot", "name": "Topknot" }
+      {
+        "id": "cropped",
+        "name": "Cropped"
+      },
+      {
+        "id": "braided",
+        "name": "Braided"
+      },
+      {
+        "id": "shorn",
+        "name": "Shorn"
+      },
+      {
+        "id": "long",
+        "name": "Long"
+      },
+      {
+        "id": "topknot",
+        "name": "Topknot"
+      }
     ],
     "skins": [
-      { "id": "pale", "name": "Pale" },
-      { "id": "russet", "name": "Russet" },
-      { "id": "olive", "name": "Olive" },
-      { "id": "deep", "name": "Deep" },
-      { "id": "ashen", "name": "Ashen" }
+      {
+        "id": "pale",
+        "name": "Pale"
+      },
+      {
+        "id": "russet",
+        "name": "Russet"
+      },
+      {
+        "id": "olive",
+        "name": "Olive"
+      },
+      {
+        "id": "deep",
+        "name": "Deep"
+      },
+      {
+        "id": "ashen",
+        "name": "Ashen"
+      }
     ],
     "builds": [
-      { "id": "lithe", "name": "Lithe" },
-      { "id": "sturdy", "name": "Sturdy" },
-      { "id": "tall", "name": "Tall" },
-      { "id": "wiry", "name": "Wiry" }
+      {
+        "id": "lithe",
+        "name": "Lithe"
+      },
+      {
+        "id": "sturdy",
+        "name": "Sturdy"
+      },
+      {
+        "id": "tall",
+        "name": "Tall"
+      },
+      {
+        "id": "wiry",
+        "name": "Wiry"
+      }
     ]
   },
   "origins": [
@@ -40,9 +103,18 @@
       "desc": "You grew up under the King's peace: stone walls, toll roads, and the garrison's law. The border is a far-off rumour until now.",
       "intro": "The road north is cold and the King's writ is thin out here. Greyford's gate looms through the rain, and somewhere beyond it a convoy burns.",
       "factionDeltas": [
-        { "faction": "FAC_GREYFORD_GARRISON", "delta": 8 },
-        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 5 },
-        { "faction": "FAC_PINEWATCH_CLAN", "delta": -4 }
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 5
+        },
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": -4
+        }
       ]
     },
     {
@@ -52,132 +124,1570 @@
       "desc": "You grew up between pine and snow, where a promise is worth more than a coin and a blood feud can outlive a chief. The King's roads are strange ground.",
       "intro": "South of the pines the air turns thick and the stone walls close in. Greyford smells of smoke, wet wool and old grievances. The clan envoy is waiting.",
       "factionDeltas": [
-        { "faction": "FAC_PINEWATCH_CLAN", "delta": 10 },
-        { "faction": "FAC_GREYFORD_GARRISON", "delta": -5 },
-        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 3 }
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": -5
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 3
+        }
+      ]
+    },
+    {
+      "id": "sestara",
+      "culture": "CULT_SESTARAN_EMPIRE",
+      "name": "Sestaran Empire",
+      "desc": "You come from sun-baked stone, loud arenas and old laws. In the Empire, a name is a coin and the crowd is a god.",
+      "intro": "Sestara's roads are straight and its games are cruel. You leave with dust on your boots and the roar of the Sunbowl still in your ears.",
+      "factionDeltas": [
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_GLADIATOR_GUILDS",
+          "delta": 6
+        },
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": 2
+        }
+      ]
+    },
+    {
+      "id": "oronthos",
+      "culture": "CULT_ORONTHOS",
+      "name": "Oronthos",
+      "desc": "You were raised in a city that measures worth by discipline. Comfort is suspicious; the shield wall is honest.",
+      "intro": "The iron hills of Oronthos teach one lesson: stand, or be carried. You carry that lesson into softer lands.",
+      "factionDeltas": [
+        {
+          "faction": "FAC_ORONTHOS_CITY",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": -2
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 1
+        }
+      ]
+    },
+    {
+      "id": "sarvand",
+      "culture": "CULT_SARVANDI_EMPIRE",
+      "name": "Sarvandi Empire",
+      "desc": "You grew up among gardens, caravan roads and courtly words where courtesy is armour and water is power.",
+      "intro": "The Saffron Road taught you patience and price. Far from Haravan's gardens, every road still feels like a negotiation.",
+      "factionDeltas": [
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 3
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 1
+        }
+      ]
+    },
+    {
+      "id": "lanyu",
+      "culture": "CULT_LANYU_EMPIRE",
+      "name": "Lanyu Empire",
+      "desc": "You come from canal cities, exam halls and old guilds where a written seal can move more than a sword.",
+      "intro": "The Azure River remembers every debt. You leave its banks with ink on your fingers and a careful eye for order.",
+      "factionDeltas": [
+        {
+          "faction": "FAC_LANYU_GUILDS",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 4
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 1
+        }
+      ]
+    },
+    {
+      "id": "tsukimori",
+      "culture": "CULT_TSUKIMORI_SHOGUNATE",
+      "name": "Tsukimori Shogunate",
+      "desc": "You were raised under cedar eaves and clan duty, where reputation is a blade you carry sheathed.",
+      "intro": "The Season Courts taught you to bow before you cut. Beyond the Jade Strait, your name must be earned again.",
+      "factionDeltas": [
+        {
+          "faction": "FAC_TSUKIMORI_SHOGUNATE",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 2
+        },
+        {
+          "faction": "FAC_LANYU_GUILDS",
+          "delta": 2
+        }
+      ]
+    },
+    {
+      "id": "collective",
+      "culture": "CULT_COLLECTIVE_STATE",
+      "name": "Collective State",
+      "desc": "You come from town halls, book-houses and stubborn arguments where every voice counts and no decision is quick.",
+      "intro": "In the Collective, a person is their word and their tally. You bring both to lands ruled by crowns and chiefs.",
+      "factionDeltas": [
+        {
+          "faction": "FAC_COLLECTIVE_ASSEMBLY",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 3
+        },
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": 1
+        }
+      ]
+    },
+    {
+      "id": "kaweora",
+      "culture": "CULT_KAWEORA_ISLES",
+      "name": "Kaweora Isles",
+      "desc": "You grew up by star-path and tide, where canoes are kin and a horizon is an invitation.",
+      "intro": "The sea taught you to read what others miss. Inland roads feel narrow, but the stars above them are the same.",
+      "factionDeltas": [
+        {
+          "faction": "FAC_KAWEORA_VOYAGERS",
+          "delta": 14
+        },
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 2
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 1
+        }
       ]
     }
   ],
   "backgrounds": [
     {
+      "factionDeltas": [
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 3
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "mira",
+          "delta": 6
+        }
+      ],
       "id": "commoner",
       "origin": "west",
       "name": "Commoner",
       "desc": "A woodcutter and field-hand with a strong back, a plain axe, and no patience for lords. You know how villages talk when they are afraid.",
       "kitText": "Woodcutter's axe, hunting bow, patched clothes, bread, 22 gold",
-      "items": ["simple_clothes", "woodcutter_axe", "bread"],
+      "items": [
+        "simple_clothes",
+        "woodcutter_axe",
+        "bread"
+      ],
       "gold": 22,
-      "unlockWeapons": ["axe", "bow"],
+      "unlockWeapons": [
+        "axe",
+        "bow"
+      ],
       "arrows": 12,
       "armor": 0,
-      "skills": ["SKILL_TWO_HANDED_AXES", "SKILL_SPEECH_TRADE"],
-      "relationships": [{ "npc": "mira", "delta": 6 }],
-      "factionDeltas": [
-        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 10 },
-        { "faction": "FAC_PINEWATCH_CLAN", "delta": 3 }
+      "skills": [
+        "SKILL_TWO_HANDED_AXES",
+        "SKILL_SPEECH_TRADE"
       ],
       "lead": "Oswin Reed at Stonebridge Mill needs help after the convoy attack disrupted supplies.",
       "leadHint": "Ask for Oswin at the mill in Stonebridge Hamlet, south of Greyford."
     },
     {
+      "factionDeltas": [
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": 3
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "bram",
+          "delta": 12
+        }
+      ],
       "id": "merchant",
       "origin": "west",
       "name": "Travelling Merchant",
       "desc": "You have bargained in six ports and been cheated in seven. A missing manifest smells like profit, or a knife in the dark.",
       "kitText": "Travel cloak, dagger, merchant's ledger, trade bundle, 55 gold",
-      "items": ["travel_cloak", "dagger", "merchant_ledger", "trade_goods_bundle"],
+      "items": [
+        "travel_cloak",
+        "dagger",
+        "merchant_ledger",
+        "trade_goods_bundle"
+      ],
       "gold": 55,
-      "unlockWeapons": ["sword", "bow"],
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
       "arrows": 10,
       "armor": 0,
-      "skills": ["SKILL_SPEECH_TRADE", "SKILL_SNEAK_INFILTRATION"],
-      "relationships": [{ "npc": "bram", "delta": 12 }],
-      "factionDeltas": [
-        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 8 },
-        { "faction": "FAC_GREYFORD_GARRISON", "delta": 3 }
+      "skills": [
+        "SKILL_SPEECH_TRADE",
+        "SKILL_SNEAK_INFILTRATION"
       ],
       "lead": "A missing cargo manifest suggests the ambush was not a simple raid.",
       "leadHint": "Bram Hollow at the Greyford smithy trades in more than iron."
     },
     {
+      "factionDeltas": [
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": -3
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "elric",
+          "delta": 20
+        }
+      ],
       "id": "soldier",
       "origin": "west",
       "name": "Former Soldier",
       "desc": "You served the King until the orders stopped making sense. You still know a formed line from a rout, and a lie from a bad report.",
       "kitText": "Worn gambeson, arming sword, round shield, old insignia, 35 gold",
-      "items": ["worn_gambeson", "arming_sword", "small_round_shield", "old_insignia"],
+      "items": [
+        "worn_gambeson",
+        "arming_sword",
+        "small_round_shield",
+        "old_insignia"
+      ],
       "gold": 35,
-      "unlockWeapons": ["sword", "bow"],
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
       "arrows": 12,
       "armor": 2,
-      "skills": ["SKILL_SWORD_SHIELD", "SKILL_SURVIVAL_TRACKING"],
-      "relationships": [{ "npc": "elric", "delta": 20 }],
-      "factionDeltas": [
-        { "faction": "FAC_GREYFORD_GARRISON", "delta": 12 },
-        { "faction": "FAC_PINEWATCH_CLAN", "delta": -3 }
+      "skills": [
+        "SKILL_SWORD_SHIELD",
+        "SKILL_SURVIVAL_TRACKING"
       ],
       "lead": "Captain Elric asks you to inspect the ambush site before panic spreads.",
       "leadHint": "Report to Captain Elric Vane at the Greyford market or garrison hall."
     },
     {
+      "factionDeltas": [
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 4
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "odrin",
+          "delta": 10
+        }
+      ],
+      "id": "hedge_scholar",
+      "origin": "west",
+      "name": "Hedge Scholar",
+      "desc": "You learned letters in a shrine school and signs from a wandering mage. The Academy's tower is a rumour you intend to make real.",
+      "kitText": "Travel cloak, spell primer, herb poultice, dagger, 30 gold",
+      "items": [
+        "travel_cloak",
+        "spell_tome",
+        "herb_poultice",
+        "dagger"
+      ],
+      "gold": 30,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 8,
+      "armor": 0,
+      "skills": [
+        "SKILL_SCHOLARSHIP_LORE",
+        "SKILL_VEIL_MAGIC"
+      ],
+      "lead": "Odrin Vale knows the old roads to Veylcrest and the barrow-signs that scare scholars.",
+      "leadHint": "Seek Odrin Vale at the Hollow Hermitage near the Old Barrow."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 2
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "ylva",
+          "delta": 12
+        }
+      ],
       "id": "hunter",
       "origin": "north",
       "name": "Hunter",
       "desc": "You read snow, mud and fear the way priests read books. The tracks near Frostmere are wrong, and wrong tracks mean a lie.",
       "kitText": "Fur cloak, hunting bow, skinning knife, snares, 28 gold",
-      "items": ["fur_cloak", "hunting_bow", "skinning_knife", "snare_traps"],
+      "items": [
+        "fur_cloak",
+        "hunting_bow",
+        "skinning_knife",
+        "snare_traps"
+      ],
       "gold": 28,
-      "unlockWeapons": ["bow", "axe"],
+      "unlockWeapons": [
+        "bow",
+        "axe"
+      ],
       "arrows": 30,
       "armor": 0,
-      "skills": ["SKILL_ARCHERY", "SKILL_SURVIVAL_TRACKING"],
-      "relationships": [{ "npc": "ylva", "delta": 12 }],
-      "factionDeltas": [
-        { "faction": "FAC_PINEWATCH_CLAN", "delta": 12 },
-        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 2 }
+      "skills": [
+        "SKILL_ARCHERY",
+        "SKILL_SURVIVAL_TRACKING"
       ],
       "lead": "Tracks near Frostmere Ridge do not match a clan raiding party.",
       "leadHint": "Find Ylva Storm-Eye on the ridge or at the Pinewatch camp."
     },
     {
+      "factionDeltas": [
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 5
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 5
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "jorin",
+          "delta": 15
+        }
+      ],
       "id": "sailor",
       "origin": "north",
       "name": "Sailor",
       "desc": "River and sea taught you rope, currents and when a man is lying about cargo. Jorin Pike owes you a favour, or you owe him one.",
       "kitText": "Seafarer's garb, hand axe, rope, river charm, 30 gold",
-      "items": ["seafarers_garb", "hand_axe", "rope", "river_charm"],
+      "items": [
+        "seafarers_garb",
+        "hand_axe",
+        "rope",
+        "river_charm"
+      ],
       "gold": 30,
-      "unlockWeapons": ["axe", "bow"],
+      "unlockWeapons": [
+        "axe",
+        "bow"
+      ],
       "arrows": 10,
       "armor": 0,
-      "skills": ["SKILL_TWO_HANDED_AXES", "SKILL_SNEAK_INFILTRATION"],
-      "relationships": [{ "npc": "jorin", "delta": 15 }],
-      "factionDeltas": [
-        { "faction": "FAC_PINEWATCH_CLAN", "delta": 5 },
-        { "faction": "FAC_TOWNFOLK_GREYFORD", "delta": 5 }
+      "skills": [
+        "SKILL_TWO_HANDED_AXES",
+        "SKILL_SNEAK_INFILTRATION"
       ],
       "lead": "Jorin Pike hints the stolen goods moved by river, not by clan trail.",
       "leadHint": "Jorin works the Greyford river dock by day; at night he sleeps in the dock shack."
     },
     {
+      "factionDeltas": [
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 16
+        },
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": -4
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "hrold",
+          "delta": 20
+        }
+      ],
       "id": "retainer",
       "origin": "north",
       "name": "Clan Retainer",
       "desc": "You carried a shield for a Pinewatch chief. Now Envoy Hrold needs a neutral witness with a strong arm before the border drinks blood.",
       "kitText": "Clan tunic, round shield, bearded axe, clan token, 40 gold",
-      "items": ["clan_tunic", "round_shield", "bearded_axe", "clan_token"],
+      "items": [
+        "clan_tunic",
+        "round_shield",
+        "bearded_axe",
+        "clan_token"
+      ],
       "gold": 40,
-      "unlockWeapons": ["axe", "sword", "bow"],
+      "unlockWeapons": [
+        "axe",
+        "sword",
+        "bow"
+      ],
       "arrows": 12,
       "armor": 1,
-      "skills": ["SKILL_SWORD_SHIELD", "SKILL_SPEECH_TRADE"],
-      "relationships": [{ "npc": "hrold", "delta": 20 }],
-      "factionDeltas": [
-        { "faction": "FAC_PINEWATCH_CLAN", "delta": 16 },
-        { "faction": "FAC_GREYFORD_GARRISON", "delta": -4 }
+      "skills": [
+        "SKILL_SWORD_SHIELD",
+        "SKILL_SPEECH_TRADE"
       ],
       "lead": "Envoy Hrold Fenrick needs a neutral witness to prevent a blood feud.",
       "leadHint": "Hrold takes the evening air at the Gilded Hart when he is not at the Pinewatch camp."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 4
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "hrold",
+          "delta": 8
+        }
+      ],
+      "id": "skald",
+      "origin": "north",
+      "name": "Skald",
+      "desc": "You carry stories, songs and old names. In the north a good word can stop a blade; a bad one can start a feud.",
+      "kitText": "Fur cloak, dagger, travel ration, river charm, 26 gold",
+      "items": [
+        "fur_cloak",
+        "dagger",
+        "travel_ration",
+        "river_charm"
+      ],
+      "gold": 26,
+      "unlockWeapons": [
+        "axe",
+        "bow"
+      ],
+      "arrows": 8,
+      "armor": 0,
+      "skills": [
+        "SKILL_SCHOLARSHIP_LORE",
+        "SKILL_SPEECH_TRADE"
+      ],
+      "lead": "Songs travel faster than soldiers. The Marches need a witness with a memory.",
+      "leadHint": "Listen at the Gilded Hart and the Pinewatch fires; both sides fear a bad story."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_GLADIATOR_GUILDS",
+          "delta": 14
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 4
+        }
+      ],
+      "relationships": [],
+      "id": "gladiator",
+      "origin": "sestara",
+      "name": "Gladiator",
+      "desc": "You learned to fight for crowds and survive for yourself. The sand remembers every mistake.",
+      "kitText": "Worn gambeson, arming sword, round shield, arena token, 28 gold",
+      "items": [
+        "worn_gambeson",
+        "arming_sword",
+        "small_round_shield",
+        "arena_token"
+      ],
+      "gold": 28,
+      "unlockWeapons": [
+        "sword",
+        "axe"
+      ],
+      "arrows": 0,
+      "armor": 2,
+      "skills": [
+        "SKILL_SWORD_SHIELD",
+        "SKILL_SURVIVAL_TRACKING"
+      ],
+      "lead": "Arena coin spends everywhere. A fighter's name opens doors in Sestara and enemies in Oronthos.",
+      "leadHint": "Find the arena board in Sestara or take a bout at the Iron Ring in Marvona."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": -6
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 4
+        }
+      ],
+      "relationships": [],
+      "id": "legion_deserter",
+      "origin": "sestara",
+      "name": "Legion Deserter",
+      "desc": "You marched for the Empire until the orders turned rotten. You kept the shield and left the banner.",
+      "kitText": "Worn gambeson, round shield, hand axe, travel ration, 24 gold",
+      "items": [
+        "worn_gambeson",
+        "round_shield",
+        "hand_axe",
+        "travel_ration"
+      ],
+      "gold": 24,
+      "unlockWeapons": [
+        "sword",
+        "axe"
+      ],
+      "arrows": 8,
+      "armor": 2,
+      "skills": [
+        "SKILL_POLEARMS",
+        "SKILL_SWORD_SHIELD"
+      ],
+      "lead": "The Empire collects debts. The borderlands collect runaways.",
+      "leadHint": "A deserter's discipline is useful in Greyford, but keep your story straight."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_GLADIATOR_GUILDS",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 4
+        }
+      ],
+      "relationships": [],
+      "id": "arena_physician",
+      "origin": "sestara",
+      "name": "Arena Physician",
+      "desc": "You stitched fighters between bouts and learned how bodies break and mend.",
+      "kitText": "Travel cloak, healer's kit, herb poultice, dagger, 32 gold",
+      "items": [
+        "travel_cloak",
+        "healer_kit",
+        "herb_poultice",
+        "dagger"
+      ],
+      "gold": 32,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 6,
+      "armor": 0,
+      "skills": [
+        "SKILL_COOKING_HERBALISM",
+        "SKILL_ALCHEMY"
+      ],
+      "lead": "The arena teaches anatomy. The Academy teaches what comes after.",
+      "leadHint": "Carry remedies and you will never lack for conversation."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 8
+        }
+      ],
+      "relationships": [],
+      "id": "sun_scholar",
+      "origin": "sestara",
+      "name": "Sun Scholar",
+      "desc": "You studied law, stars and old scripts in a city that worships order. Magic is just another system to learn.",
+      "kitText": "Travel cloak, spell primer, merchant ledger, bread, 34 gold",
+      "items": [
+        "travel_cloak",
+        "spell_tome",
+        "merchant_ledger",
+        "bread"
+      ],
+      "gold": 34,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 6,
+      "armor": 0,
+      "skills": [
+        "SKILL_SCHOLARSHIP_LORE",
+        "SKILL_SPEECH_TRADE"
+      ],
+      "lead": "The Mountain Academy takes minds like yours, if you can find the road.",
+      "leadHint": "Ask scholars about Veylcrest and the Concord of the Veil."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_ORONTHOS_CITY",
+          "delta": 16
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": -2
+        }
+      ],
+      "relationships": [],
+      "id": "hoplite",
+      "origin": "oronthos",
+      "name": "Hoplite",
+      "desc": "You were trained to hold a line and trust the person beside you. The world feels undisciplined.",
+      "kitText": "Worn gambeson, round shield, arming sword, travel ration, 30 gold",
+      "items": [
+        "worn_gambeson",
+        "round_shield",
+        "arming_sword",
+        "travel_ration"
+      ],
+      "gold": 30,
+      "unlockWeapons": [
+        "sword",
+        "axe"
+      ],
+      "arrows": 0,
+      "armor": 2,
+      "skills": [
+        "SKILL_POLEARMS",
+        "SKILL_SWORD_SHIELD"
+      ],
+      "lead": "A shield-hand is welcome where roads are dangerous.",
+      "leadHint": "Mercenary work and guard contracts pay well in border towns."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_ORONTHOS_CITY",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 4
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "bram",
+          "delta": 8
+        }
+      ],
+      "id": "blacksmith_apprentice",
+      "origin": "oronthos",
+      "name": "Smith's Apprentice",
+      "desc": "Iron answers honestly. People do not. You prefer iron.",
+      "kitText": "Simple clothes, hand axe, iron ingot, leather strips, 24 gold",
+      "items": [
+        "simple_clothes",
+        "hand_axe",
+        "iron_ingot",
+        "leather_strips"
+      ],
+      "gold": 24,
+      "unlockWeapons": [
+        "axe",
+        "sword"
+      ],
+      "arrows": 0,
+      "armor": 1,
+      "skills": [
+        "SKILL_CRAFTING_SMITHING",
+        "SKILL_TWO_HANDED_AXES"
+      ],
+      "lead": "A forge is a forge. Bram Hollow will respect good work.",
+      "leadHint": "Bring ore or ingots to a smithy and make yourself useful."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_ORONTHOS_CITY",
+          "delta": -10
+        },
+        {
+          "faction": "FAC_MIRE_HOLLOW_BAND",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "exile",
+      "origin": "oronthos",
+      "name": "Exile",
+      "desc": "The city cast you out for a choice you still defend. You travel light and watch your back.",
+      "kitText": "Travel cloak, dagger, rope, bread, 20 gold",
+      "items": [
+        "travel_cloak",
+        "dagger",
+        "rope",
+        "bread"
+      ],
+      "gold": 20,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 10,
+      "armor": 0,
+      "skills": [
+        "SKILL_SNEAK_INFILTRATION",
+        "SKILL_SURVIVAL_TRACKING"
+      ],
+      "lead": "Exiles hear things citizens never do.",
+      "leadHint": "The Mire and the road both shelter people with pasts."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_ORONTHOS_CITY",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "agora_medic",
+      "origin": "oronthos",
+      "name": "Agoga Medic",
+      "desc": "You kept trainees alive through bruises, breaks and bad pride.",
+      "kitText": "Healer kit, linen wrap, travel cloak, dagger, 28 gold",
+      "items": [
+        "healer_kit",
+        "linen_wrap",
+        "travel_cloak",
+        "dagger"
+      ],
+      "gold": 28,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 6,
+      "armor": 0,
+      "skills": [
+        "SKILL_COOKING_HERBALISM",
+        "SKILL_POLEARMS"
+      ],
+      "lead": "A medic sees the truth of a fight after the boasting ends.",
+      "leadHint": "Healers are trusted in camps, towns and arenas alike."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 14
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "caravan_guard",
+      "origin": "sarvand",
+      "name": "Caravan Guard",
+      "desc": "You guarded wagons through dust, bandits and polite lies. The road pays those who keep it.",
+      "kitText": "Travel cloak, arming sword, round shield, travel ration, 36 gold",
+      "items": [
+        "travel_cloak",
+        "arming_sword",
+        "small_round_shield",
+        "travel_ration"
+      ],
+      "gold": 36,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 12,
+      "armor": 1,
+      "skills": [
+        "SKILL_SWORD_SHIELD",
+        "SKILL_SURVIVAL_TRACKING"
+      ],
+      "lead": "Caravan roads carry news before kings do.",
+      "leadHint": "Merchants and guards hear rumours first."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 4
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "edda",
+          "delta": 8
+        }
+      ],
+      "id": "herbalist",
+      "origin": "sarvand",
+      "name": "Herbalist",
+      "desc": "Gardens and desert both teach medicine. You know which leaf helps and which smiles before it kills.",
+      "kitText": "Herb poultice, healer kit, dagger, travel cloak, 28 gold",
+      "items": [
+        "herb_poultice",
+        "healer_kit",
+        "dagger",
+        "travel_cloak"
+      ],
+      "gold": 28,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_COOKING_HERBALISM",
+        "SKILL_ALCHEMY"
+      ],
+      "lead": "Remedies buy trust faster than steel.",
+      "leadHint": "Herb-craft is welcome at shrines, camps and kitchens."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 6
+        }
+      ],
+      "relationships": [],
+      "id": "water_scribe",
+      "origin": "sarvand",
+      "name": "Water Scribe",
+      "desc": "You kept canal counts and water shares. Numbers can start wars more quietly than swords.",
+      "kitText": "Merchant ledger, spell primer, dagger, bread, 32 gold",
+      "items": [
+        "merchant_ledger",
+        "spell_tome",
+        "dagger",
+        "bread"
+      ],
+      "gold": 32,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_SCHOLARSHIP_LORE",
+        "SKILL_SPEECH_TRADE"
+      ],
+      "lead": "Ledgers reveal lies when people won't.",
+      "leadHint": "Follow paper, cargo and water-rights."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "desert_scout",
+      "origin": "sarvand",
+      "name": "Desert Scout",
+      "desc": "You can read wind, stone and distance. Empty land is never empty to you.",
+      "kitText": "Travel cloak, hunting bow, rope, travel ration, 26 gold",
+      "items": [
+        "travel_cloak",
+        "hunting_bow",
+        "rope",
+        "travel_ration"
+      ],
+      "gold": 26,
+      "unlockWeapons": [
+        "bow",
+        "sword"
+      ],
+      "arrows": 24,
+      "armor": 0,
+      "skills": [
+        "SKILL_ARCHERY",
+        "SKILL_SURVIVAL_TRACKING"
+      ],
+      "lead": "A good scout sees trouble before it has a name.",
+      "leadHint": "Tracks and weather are the same language everywhere."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_LANYU_GUILDS",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_SESTARAN_EMPIRE",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "canal_guard",
+      "origin": "lanyu",
+      "name": "Canal Guard",
+      "desc": "You kept order on busy water where smugglers smile and officials count twice.",
+      "kitText": "Worn gambeson, arming sword, rope, travel ration, 30 gold",
+      "items": [
+        "worn_gambeson",
+        "arming_sword",
+        "rope",
+        "travel_ration"
+      ],
+      "gold": 30,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 10,
+      "armor": 1,
+      "skills": [
+        "SKILL_SWORD_SHIELD",
+        "SKILL_SPEECH_TRADE"
+      ],
+      "lead": "Order is a habit. Habits travel.",
+      "leadHint": "Watch cargo, docks and paperwork."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_LANYU_GUILDS",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 3
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "bram",
+          "delta": 6
+        }
+      ],
+      "id": "artisan",
+      "origin": "lanyu",
+      "name": "Artisan",
+      "desc": "Your hands know lacquer, wood and metal. Craft is a kind of patience made visible.",
+      "kitText": "Simple clothes, hand axe, iron ingot, leather strips, 28 gold",
+      "items": [
+        "simple_clothes",
+        "hand_axe",
+        "iron_ingot",
+        "leather_strips"
+      ],
+      "gold": 28,
+      "unlockWeapons": [
+        "axe",
+        "sword"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_CRAFTING_SMITHING",
+        "SKILL_SCHOLARSHIP_LORE"
+      ],
+      "lead": "Good craft earns honest coin in any kingdom.",
+      "leadHint": "A smithy or bench can turn scraps into leverage."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_LANYU_GUILDS",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 10
+        }
+      ],
+      "relationships": [],
+      "id": "exam_candidate",
+      "origin": "lanyu",
+      "name": "Exam Candidate",
+      "desc": "You studied for posts and seals until your eyes burned. The world is the harder exam.",
+      "kitText": "Travel cloak, spell primer, merchant ledger, bread, 24 gold",
+      "items": [
+        "travel_cloak",
+        "spell_tome",
+        "merchant_ledger",
+        "bread"
+      ],
+      "gold": 24,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_SCHOLARSHIP_LORE",
+        "SKILL_VEIL_MAGIC"
+      ],
+      "lead": "The Academy respects study. So do careful mages.",
+      "leadHint": "Seek teachers, books and tests; magic likes discipline."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_LANYU_GUILDS",
+          "delta": 4
+        },
+        {
+          "faction": "FAC_MIRE_HOLLOW_BAND",
+          "delta": 4
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "jorin",
+          "delta": 10
+        }
+      ],
+      "id": "river_smuggler",
+      "origin": "lanyu",
+      "name": "River Smuggler",
+      "desc": "You moved goods past tolls and questions. You know every kind of lock, including the human one.",
+      "kitText": "Seafarer's garb, dagger, rope, trade goods, 40 gold",
+      "items": [
+        "seafarers_garb",
+        "dagger",
+        "rope",
+        "trade_goods_bundle"
+      ],
+      "gold": 40,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 8,
+      "armor": 0,
+      "skills": [
+        "SKILL_SNEAK_INFILTRATION",
+        "SKILL_SPEECH_TRADE"
+      ],
+      "lead": "Smugglers know which roads are lies.",
+      "leadHint": "Follow the cargo and the people paid to forget it."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_TSUKIMORI_SHOGUNATE",
+          "delta": 2
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "ronin",
+      "origin": "tsukimori",
+      "name": "Ronin",
+      "desc": "You lost a lord but kept your skill. A name can be rebuilt, one choice at a time.",
+      "kitText": "Travel cloak, arming sword, rope, travel ration, 22 gold",
+      "items": [
+        "travel_cloak",
+        "arming_sword",
+        "rope",
+        "travel_ration"
+      ],
+      "gold": 22,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 10,
+      "armor": 1,
+      "skills": [
+        "SKILL_SWORD_SHIELD",
+        "SKILL_SURVIVAL_TRACKING"
+      ],
+      "lead": "A masterless blade can still choose the right cause.",
+      "leadHint": "Watch for people who need steel without cruelty."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_TSUKIMORI_SHOGUNATE",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 6
+        }
+      ],
+      "relationships": [],
+      "id": "shrine_acolyte",
+      "origin": "tsukimori",
+      "name": "Shrine Acolyte",
+      "desc": "You tended bells, offerings and quiet fears. The unseen is not always unkind.",
+      "kitText": "Simple clothes, herb poultice, spell primer, dagger, 20 gold",
+      "items": [
+        "simple_clothes",
+        "herb_poultice",
+        "spell_tome",
+        "dagger"
+      ],
+      "gold": 20,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_VEIL_MAGIC",
+        "SKILL_COOKING_HERBALISM"
+      ],
+      "lead": "Signs and spirits leave traces for those trained to look.",
+      "leadHint": "Old shrines and barrows speak in the same hush."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_TSUKIMORI_SHOGUNATE",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_PINEWATCH_CLAN",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "scout",
+      "origin": "tsukimori",
+      "name": "Border Scout",
+      "desc": "You watched mountain passes and counted strangers before they counted you.",
+      "kitText": "Travel cloak, hunting bow, rope, travel ration, 28 gold",
+      "items": [
+        "travel_cloak",
+        "hunting_bow",
+        "rope",
+        "travel_ration"
+      ],
+      "gold": 28,
+      "unlockWeapons": [
+        "bow",
+        "sword"
+      ],
+      "arrows": 28,
+      "armor": 0,
+      "skills": [
+        "SKILL_ARCHERY",
+        "SKILL_SNEAK_INFILTRATION"
+      ],
+      "lead": "Patience and distance keep scouts alive.",
+      "leadHint": "A quiet approach solves problems steel makes worse."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_TSUKIMORI_SHOGUNATE",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_LANYU_GUILDS",
+          "delta": 4
+        }
+      ],
+      "relationships": [],
+      "id": "artisan_poet",
+      "origin": "tsukimori",
+      "name": "Artisan Poet",
+      "desc": "You made beautiful things and dangerous observations. Courts fear both.",
+      "kitText": "Travel cloak, merchant ledger, dagger, bread, 30 gold",
+      "items": [
+        "travel_cloak",
+        "merchant_ledger",
+        "dagger",
+        "bread"
+      ],
+      "gold": 30,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_SCHOLARSHIP_LORE",
+        "SKILL_SPEECH_TRADE"
+      ],
+      "lead": "A poem can carry truth where a messenger cannot.",
+      "leadHint": "Words are a social weapon. Use them carefully."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_COLLECTIVE_ASSEMBLY",
+          "delta": 14
+        },
+        {
+          "faction": "FAC_GREYFORD_GARRISON",
+          "delta": 4
+        }
+      ],
+      "relationships": [],
+      "id": "militia",
+      "origin": "collective",
+      "name": "Militia Volunteer",
+      "desc": "You drilled in a town square because nobody else would. The Collective survives on people like you.",
+      "kitText": "Worn gambeson, round shield, hand axe, travel ration, 26 gold",
+      "items": [
+        "worn_gambeson",
+        "round_shield",
+        "hand_axe",
+        "travel_ration"
+      ],
+      "gold": 26,
+      "unlockWeapons": [
+        "axe",
+        "sword"
+      ],
+      "arrows": 8,
+      "armor": 1,
+      "skills": [
+        "SKILL_POLEARMS",
+        "SKILL_SWORD_SHIELD"
+      ],
+      "lead": "Common cause is still cause.",
+      "leadHint": "Towns and garrisons respect someone who stands the watch."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_COLLECTIVE_ASSEMBLY",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 6
+        }
+      ],
+      "relationships": [],
+      "id": "bookkeeper",
+      "origin": "collective",
+      "name": "Book-House Keeper",
+      "desc": "You taught letters and kept tallies. You know that a missing number is a kind of crime scene.",
+      "kitText": "Merchant ledger, spell primer, bread, dagger, 24 gold",
+      "items": [
+        "merchant_ledger",
+        "spell_tome",
+        "bread",
+        "dagger"
+      ],
+      "gold": 24,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_SCHOLARSHIP_LORE",
+        "SKILL_SPEECH_TRADE"
+      ],
+      "lead": "Theft leaves marks on paper before it leaves blood on roads.",
+      "leadHint": "Read manifests, ledgers and notices."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_COLLECTIVE_ASSEMBLY",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 4
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "edda",
+          "delta": 6
+        }
+      ],
+      "id": "field_medic",
+      "origin": "collective",
+      "name": "Field Medic",
+      "desc": "When winter bites, neat theory dies. You learned what works.",
+      "kitText": "Healer kit, herb poultice, warm cloak, dagger, 28 gold",
+      "items": [
+        "healer_kit",
+        "herb_poultice",
+        "warm_cloak",
+        "dagger"
+      ],
+      "gold": 28,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_COOKING_HERBALISM",
+        "SKILL_SURVIVAL_TRACKING"
+      ],
+      "lead": "A medic hears confessions no priest gets.",
+      "leadHint": "Help first. Ask questions while the bandage sets."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_COLLECTIVE_ASSEMBLY",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_TOWNFOLK_GREYFORD",
+          "delta": 3
+        }
+      ],
+      "relationships": [
+        {
+          "npc": "bram",
+          "delta": 6
+        }
+      ],
+      "id": "tinkerer",
+      "origin": "collective",
+      "name": "Tinkerer",
+      "desc": "You fix mills, locks, carts and bad ideas. A tool is a problem that decided to cooperate.",
+      "kitText": "Iron ingot, leather strips, hand axe, rope, 26 gold",
+      "items": [
+        "iron_ingot",
+        "leather_strips",
+        "hand_axe",
+        "rope"
+      ],
+      "gold": 26,
+      "unlockWeapons": [
+        "axe",
+        "bow"
+      ],
+      "arrows": 6,
+      "armor": 0,
+      "skills": [
+        "SKILL_CRAFTING_SMITHING",
+        "SKILL_SNEAK_INFILTRATION"
+      ],
+      "lead": "Broken things tell you who touched them last.",
+      "leadHint": "Crafting and infiltration both reward careful hands."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_KAWEORA_VOYAGERS",
+          "delta": 16
+        },
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 4
+        }
+      ],
+      "relationships": [],
+      "id": "navigator",
+      "origin": "kaweora",
+      "name": "Navigator",
+      "desc": "You read stars, swells and cloud edges. Landmarks are polite; the sky is precise.",
+      "kitText": "Travel cloak, hunting bow, rope, travel ration, 30 gold",
+      "items": [
+        "travel_cloak",
+        "hunting_bow",
+        "rope",
+        "travel_ration"
+      ],
+      "gold": 30,
+      "unlockWeapons": [
+        "bow",
+        "sword"
+      ],
+      "arrows": 20,
+      "armor": 0,
+      "skills": [
+        "SKILL_SURVIVAL_TRACKING",
+        "SKILL_SCHOLARSHIP_LORE"
+      ],
+      "lead": "The world's roads are wider than maps admit.",
+      "leadHint": "Travel, weather and stars are your native tongue."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_KAWEORA_VOYAGERS",
+          "delta": 8
+        },
+        {
+          "faction": "FAC_MIRE_HOLLOW_BAND",
+          "delta": 2
+        }
+      ],
+      "relationships": [],
+      "id": "canoe_raider",
+      "origin": "kaweora",
+      "name": "Canoe Raider",
+      "desc": "You struck fast, took what you needed and left before the shore woke up. Not every fight is a war.",
+      "kitText": "Seafarer's garb, hand axe, rope, dagger, 28 gold",
+      "items": [
+        "seafarers_garb",
+        "hand_axe",
+        "rope",
+        "dagger"
+      ],
+      "gold": 28,
+      "unlockWeapons": [
+        "axe",
+        "sword"
+      ],
+      "arrows": 8,
+      "armor": 0,
+      "skills": [
+        "SKILL_TWO_HANDED_AXES",
+        "SKILL_SNEAK_INFILTRATION"
+      ],
+      "lead": "Speed and surprise are old magic.",
+      "leadHint": "Hit hard, move fast, don't get greedy."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_KAWEORA_VOYAGERS",
+          "delta": 12
+        },
+        {
+          "faction": "FAC_MOUNTAIN_ACADEMY",
+          "delta": 4
+        }
+      ],
+      "relationships": [],
+      "id": "tide_healer",
+      "origin": "kaweora",
+      "name": "Tide Healer",
+      "desc": "Salt, herbs and song can close wounds that panic keeps open.",
+      "kitText": "Healer kit, herb poultice, travel cloak, bread, 24 gold",
+      "items": [
+        "healer_kit",
+        "herb_poultice",
+        "travel_cloak",
+        "bread"
+      ],
+      "gold": 24,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 0,
+      "armor": 0,
+      "skills": [
+        "SKILL_COOKING_HERBALISM",
+        "SKILL_VEIL_MAGIC"
+      ],
+      "lead": "Healing is a voyage too: from hurt back to whole.",
+      "leadHint": "A calm hand is useful in every port."
+    },
+    {
+      "factionDeltas": [
+        {
+          "faction": "FAC_KAWEORA_VOYAGERS",
+          "delta": 10
+        },
+        {
+          "faction": "FAC_SARVANDI_CARAVANS",
+          "delta": 6
+        }
+      ],
+      "relationships": [],
+      "id": "beach_trader",
+      "origin": "kaweora",
+      "name": "Beach Trader",
+      "desc": "You swapped shells, salt and stories across islands. Value is what people agree on before sunset.",
+      "kitText": "Trade goods, merchant ledger, dagger, travel cloak, 44 gold",
+      "items": [
+        "trade_goods_bundle",
+        "merchant_ledger",
+        "dagger",
+        "travel_cloak"
+      ],
+      "gold": 44,
+      "unlockWeapons": [
+        "sword",
+        "bow"
+      ],
+      "arrows": 6,
+      "armor": 0,
+      "skills": [
+        "SKILL_SPEECH_TRADE",
+        "SKILL_CRAFTING_SMITHING"
+      ],
+      "lead": "Trade is the friendliest kind of spying.",
+      "leadHint": "Buy low, listen hard, sell when the rumour turns."
     }
   ]
 }

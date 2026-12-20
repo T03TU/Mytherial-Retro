@@ -75,6 +75,8 @@ export interface Settings {
   musicVolume: number; // 0..1
   invertY: boolean;
   showFps: boolean;
+  /** Strong glyph outline + high-contrast text colours (default on). */
+  textContrast: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -83,6 +85,7 @@ export const DEFAULT_SETTINGS: Settings = {
   musicVolume: 0.65,
   invertY: false,
   showFps: false,
+  textContrast: true,
 };
 
 export function loadSettings(prefix = "mytherial_retro_"): Settings {

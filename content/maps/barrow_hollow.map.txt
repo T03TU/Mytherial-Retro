@@ -28,6 +28,8 @@ D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:112 light:0.55 zone:hermitage
 player_start 6 25 angle:270
 spawn_point 6 25 id:from_frostmere angle:270
 portal 6 27 to:frostmere spawn:from_barrow
+spawn_point 10 24 id:from_veylcrest angle:0
+portal 11 24 to:veylcrest spawn:from_barrow
 interact 22 8 id:barrow_tablet
 interact 22 14 id:barrow_seal
 chest 20 8
@@ -42,6 +44,8 @@ torch 23 14
 torch 32 19
 brazier 30 20
 bones 23 10
+
+interact 12 25 id:fence_mire
 
 [map]
 ############################################

@@ -71,6 +71,18 @@ barrel 31 4
 torch 36 23
 torch 38 22
 
+interact 36 21 id:pay_bounty
+
+interact 22 15 id:bounty_board
+
+interact 8 19 id:underworld_contact
+
+interact 7 14 id:stable_horse
+
+interact 26 13 id:realm_chancery
+interact 20 14 id:travel_guide
+interact 10 14 id:mount_board
+
 [map]
 ################################################
 ######################.....#####################
@@ -79,25 +91,25 @@ torch 38 22
 ######################.....####...#bbbbbb#....##
 ######ttttttt#....####.....####...#bbbbbb#....##
 ######ttttttt#....####.....####...Dbbbbbb#....##
-######tttttttD.............####...#bbbbb##D#####
-ww####ttttttt#....#,,,,,,,,,,,#...#bbbbb#hhhh###
+######tttttttD.............####...#bbbbb#.D#####
+ww####ttttttt#....#,,,,,,,,,,,##..#bbbbb#hhhh###
 ww####ttttttt#....#,,,,,,,,,,,#...#######hhhh###
 wwg###########....#,,,,,,,,,,,#...g######hhhh###
-wwg#######.............................#########
-ww...#####.............................#########
-ww...#SSS#.............................#########
-ww...#SSSD.............................#########
-ww...#SSS##........,,,,,,,,,...###gggggggggggg##
+wwg#######....g........................#########
+ww...#####....,,,,,,,,,,,,,,,,,,,,,....#########
+ww..g#SSS#..............,..............#########
+ww...#SSSD......,,,,....,..............#########
+ww...#SSS##.....,,,,,,,,,,,,...###gggggggggggg##
 ww....................,,,,,,...###gggggggggggg##
-ww#####...#...gggggggg.....#...###gggggggggggg##
-ww#kkkD...#...gggggggg.....g...###gggggggggggg##
-ww#kkk#...#...gggggggg.....g...###gggggggggggg##
-ww#kkk######..gggggggg.....###D###########gggg##
-ww#####ssss#..gggggggg.....#ddddd#yyyyyyy#....##
-wwggg#sssss#..gggggggg.....#ddddd#yyyyyyy#....##
-wwggg#sssssD..gggggggg.....#ddddd#yyyyyyyD....##
-wwggg#sssss#..gggggggg.....#ddddd#yyyyyyy#....##
-wwggg#sssss#..gggggggg.....#ddddd#yyyyyyy#....##
+ww#####...#...gggggggg..,..#...###gggggggggggg##
+ww#kkkD...#...gggggggg..,..g...###gggggggggggg##
+ww#kkk#...#...gggggggg..,..g...###gggggggggggg##
+ww#kkk######..gggggggg..,..###D###########gggg##
+ww#####ssss#..gggggggg.....gddddd#gyyyyyy#....##
+wwggg#sssss#..gggggggg.....gddddd#gyyyyyy#....##
+wwggg#sssssD..gggggggg.....gddddd#gyyyyyyD....##
+wwggg#sssss#..gggggggg.....gddddd#gyyyyyy#....##
+wwggg#sssss#..gggggggg.....gddddd#gyyyyyy#....##
 ##ggg#######..gggggggg.....###############....##
 ###########...................................##
 ###########...##################################

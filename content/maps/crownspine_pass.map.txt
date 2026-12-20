@@ -1,0 +1,82 @@
+# name: crownspine_pass
+# title: Crownspine Pass
+# mood: snow
+# sky: sky_marches
+# par: 980
+
+// MYTHERIAL RETRO — M3 Crownspine Mountains map. See docs/engine-architecture.md section 3.
+
+[zones]
+rock = wall:wall_snow_rock
+pine = wall:wall_pine
+camp = wall:wall_palisade
+tent = wall:wall_wood
+shrine = wall:wall_barrow
+
+[legend]
+s = floor:floor_snow ceil:ceil_dark floorH:0 ceilH:256 light:0.93 zone:rock sky
+r = floor:floor_snow_path ceil:ceil_dark floorH:0 ceilH:256 light:0.96 zone:rock sky
+p = floor:floor_pine ceil:ceil_dark floorH:0 ceilH:256 light:0.86 zone:pine sky
+a = floor:floor_dirt ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:camp sky
+f = floor:floor_ice ceil:ceil_dark floorH:-8 ceilH:256 light:0.96 zone:rock sky
+q = floor:floor_flag ceil:ceil_dark floorH:0 ceilH:256 light:0.9 zone:shrine sky
+H = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:104 light:0.58 zone:tent
+D = floor:floor_wood ceil:ceil_wood floorH:0 ceilH:100 light:0.55 zone:tent door:door_wood
+
+[things]
+player_start 4 15 angle:0
+spawn_point 4 15 id:from_veylcrest angle:0
+portal 2 15 to:veylcrest spawn:from_crownspine
+spawn_point 38 5 id:from_wardstone_depths angle:180
+portal 40 5 to:wardstone_depths spawn:from_crownspine_pass
+interact 11 15 id:sign_crownspine_pass
+interact 8 8 id:pass_windshrine
+interact 24 23 id:pass_cookfire
+interact 27 14 id:pass_survey_pack
+interact 38 7 id:pass_survey_notes
+ghoul 5 14
+ghoul 12 12
+ghoul 38 17
+spider 28 13
+spider 32 15
+skeleton 34 9
+cultist 27 6
+chest 26 20
+barrel 25 24
+barrel 12 24
+brazier 21 23
+brazier 25 21
+torch 10 20
+bones 5 9
+
+[map]
+############################################
+############################################
+##ssssssssssssssssssssss#######sssssssssss##
+##ssssssssssssssssssssss###########sssssss##
+##ss######sppppppppssssssssssss####sssssss##
+##ss######sppppppppssssssssssssssssssrrrrr##
+##ss######sppppppppssssssssssssssssssrssss##
+##ssssqqqqsppppppppssssssssssssssssssrssss##
+##ssssqqqqssssssssssrrrrrrrrrrrrrrrrrrssss##
+##ssssqqqqssssssssssrsssssssssssssssssssss##
+##ssssssssssssssssssrsssssssssssssssssssss##
+##sssppppsssssssssssrssssspppppppppsssssss##
+##sssppppsssssssssssrssssspppppppppsssssss##
+##sssppppsssssssssssrssssspppppppppsssssss##
+##ssssssssssssssssssrssssspppppppppsssssss##
+##rrrrrrrrrrrrrrrrrrrrrrsspppppppppsssssss##
+##sssssssssssssssssssssrsspppppppppsssssss##
+##sssssssssssssssssssssrssssssssssssssssss##
+##sssssssssaaaaaaaaaaaaraaaassssssssssssss##
+##sssssssssaa#######aaaraaaassssssssssssss##
+##ssffffffsaa#HHHHH#aaaaaaaass###########s##
+##ssffffffsaa#HHHHH#aaaaaaaass###########s##
+##ssffffffsaa#HHHHH#aaaaaaaass###########s##
+##ssffffffsaa###D###aaaaaaaass###########s##
+##sssssssssaaaaaaaaaaaaaaaaasspppppppppsss##
+##sssssssssaaaaaaaaaaaaaaaaasspppppppppsss##
+##sssssssssaaaaaaaaaaaaaaaaasspppppppppsss##
+##ssssssssssssssssssssssssssssssssssssssss##
+############################################
+############################################

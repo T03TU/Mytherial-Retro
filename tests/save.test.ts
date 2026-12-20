@@ -156,7 +156,7 @@ test("SaveStore writes, reads, lists and removes slots", () => {
 test("settings persist through defaults, save and load", () => {
   installMockStorage();
   assert.deepEqual(loadSettings(), DEFAULT_SETTINGS);
-  const s: Settings = { mouseSensitivity: 0.24, sfxVolume: 0.5, musicVolume: 0.3, invertY: true, showFps: true };
+  const s: Settings = { mouseSensitivity: 0.24, sfxVolume: 0.5, musicVolume: 0.3, invertY: true, showFps: true, textContrast: false };
   saveSettings(s);
   assert.deepEqual(loadSettings(), s);
   // Partial/old settings merge with defaults.

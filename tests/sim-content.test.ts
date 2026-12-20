@@ -2,20 +2,27 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { loadWorldContent } from "./helpers.ts";
 import { SKILL_IDS } from "../src/sim/content.ts";
+import { FACTION_INFO } from "../src/sim/factions.ts";
 
 const content = loadWorldContent();
 
-test("M2 world content loads and exposes the promised cast, maps and kits", () => {
-  assert.equal(content.npcList.length, 30);
-  assert.equal(content.npcList.filter((n) => n.core).length, 12);
-  assert.equal(content.locationList.length, 47);
-  assert.equal(content.itemList.length, 58);
-  assert.equal(content.chargen.origins.length, 2);
-  assert.equal(content.chargen.backgrounds.length, 6);
-  assert.equal(content.maps.maps.length, 5);
-  assert.equal(content.scenario.evidence.length, 11);
+test("M3 world content loads and exposes the promised cast, maps and kits", () => {
+  assert.equal(content.npcList.length, 50);
+  assert.equal(content.npcList.filter((n) => n.core).length, 18);
+  assert.equal(content.locationList.length, 86);
+  assert.equal(content.itemList.length, 71);
+  assert.equal(content.chargen.origins.length, 9);
+  assert.equal(content.chargen.backgrounds.length, 36);
+  assert.equal(content.maps.maps.length, 13);
+  assert.equal(content.scenario.evidence.length, 14);
   assert.equal(content.scenario.outcomes.length, 5);
-  assert.equal(content.scenario.quests.length, 6);
+  assert.equal(content.scenario.quests.length, 11);
+  for (const id of ["crownspine_pass", "wardstone_depths", "brass_gate", "sunken_aqueduct", "saffron_dunes"]) {
+    assert.ok(content.mapInfo[id], `regional map ${id} is registered`);
+  }
+  for (const id of ["FAC_SESTARAN_EMPIRE", "FAC_MOUNTAIN_ACADEMY", "FAC_SARVANDI_CARAVANS", "FAC_ASH_KINDLED"]) {
+    assert.ok(FACTION_INFO[id as keyof typeof FACTION_INFO], `faction ${id} has info`);
+  }
   assert.equal(content.scenario.quests[0]!.steps.length, content.scenario.beats.length);
 
   const originIds = new Set(content.chargen.origins.map((o) => o.id));
@@ -38,7 +45,7 @@ test("every NPC has authored dialogue and valid schedule homes", () => {
     const homeMap = content.locations[npc.home]!.map;
     assert.ok(content.mapInfo[homeMap], `${npc.id} home map exists`);
   }
-  // The twelve core cast all have outcome-reactive entry variants.
+  // The original twelve core cast all have outcome-reactive entry variants.
   const core = content.npcList.filter((n) => n.core);
   const reactive = core.filter((n) =>
     content.dialogues[n.id]!.entry.some((e) => e.cond?.outcome || e.cond?.outcomeAny),

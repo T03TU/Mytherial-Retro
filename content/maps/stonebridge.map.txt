@@ -32,6 +32,10 @@ spawn_point 30 22 id:from_mire angle:180
 portal 21 1 to:frostmere spawn:from_stonebridge
 portal 1 14 to:greyford spawn:from_stonebridge
 portal 31 23 to:mire spawn:from_stonebridge
+spawn_point 20 22 id:from_marvona angle:270
+spawn_point 8 22 id:from_saffron angle:270
+portal 20 23 to:marvona spawn:from_stonebridge
+portal 8 23 to:saffron_road spawn:from_stonebridge
 interact 17 11 id:stonebridge_well
 brazier 14 9
 brazier 19 12
@@ -47,12 +51,16 @@ barrel 33 12
 torch 16 14
 bones 32 17
 
+interact 18 15 id:sign_stonebridge_road
+
+interact 16 12 id:swim_lessons
+
 [map]
 ########################################
 #####################r##################
 ##gggggggggggggggggggrggggggggggggggggg#
 ##ggggg#######gggggggr#######gggggggggg#
-##ggggg#eeeee#gggggggr#ooooo########ggg#
+##ggggg#eeeee#gggggggr#ooooo#######gggg#
 ##ggggg#eeeee#gggggggr#ooooo##mmmmm#ggg#
 ##ggggg#eeeee#gggggggrDooooo##mmmmm#ggg#
 ##ggggg#eeeee#gggggggr#ooooo##mmmmm#ggg#
